@@ -1,0 +1,17 @@
+{
+  "name": "Lore-Clock // Multi-Show & Film Dossiers",
+  "short_name": "Lore-Clock",
+  "description": "Interactive, spoiler-safe countdown clock, conspiracy board, and dual-timeline dossiers.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07090f",
+  "theme_color": "#facc15",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
