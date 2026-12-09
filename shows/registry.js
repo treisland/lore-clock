@@ -19,6 +19,15 @@ window.LORE_CATALOG = [
     isExternal: false,
   },
   {
+    id: "evil",
+    medium: "tv",
+    title: "EVIL",
+    subtitle: "Complete Series Archive & Papal Assessor Casebook (4 Seasons)",
+    coverImage: "images/evil/kristen-bouchard.jpg",
+    tags: ["supernatural", "mystery", "horror", "church", "completed", "archive"],
+    isExternal: false,
+  },
+  {
     id: "avengers-doomsday",
     medium: "film",
     title: "AVENGERS: DOOMSDAY",
