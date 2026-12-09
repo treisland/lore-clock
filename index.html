@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#facc15" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <title>LORE-CLOCK // Multi-Show &amp; Film Countdown Dossiers</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -10,7 +13,7 @@
     href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/treisland/clock-engine@v1.4.0/engine.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/treisland/clock-engine@feat/conspiracy-board/engine.css" />
   <link rel="stylesheet" href="themes.css" />
 </head>
 <body>
@@ -19,7 +22,7 @@
   <script src="shows/yellowjackets.js"></script>
   <script src="shows/from.js"></script>
   <script src="shows/registry.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@v1.4.0/engine.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@feat/conspiracy-board/engine.js"></script>
   <script>
     ClockHub.init({
       storagePrefix: "loreclock",
@@ -53,6 +56,11 @@
       cardOpenHint: "OPEN DOSSIER ↵",
       customLabel: "CUSTOM WATCH PARTY",
     });
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
   </script>
 </body>
 </html>
