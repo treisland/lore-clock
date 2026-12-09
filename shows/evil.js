@@ -52,7 +52,7 @@ window.LORE_SHOWS.evil = {
     {
       id: "kristen-bouchard",
       image: "images/evil/kristen-bouchard.jpg",
-      imagePos: "center top",
+      imagePos: "center 30%",
       iconKey: "brain",
       type: "investigator",
       categoryLabel: "ASSESSOR DOSSIER",
@@ -74,7 +74,7 @@ window.LORE_SHOWS.evil = {
     {
       id: "david-acosta",
       image: "images/evil/david-acosta.jpg",
-      imagePos: "center top",
+      imagePos: "center 30%",
       iconKey: "cross",
       type: "investigator",
       categoryLabel: "ASSESSOR DOSSIER",
@@ -96,7 +96,7 @@ window.LORE_SHOWS.evil = {
     {
       id: "ben-shakir",
       image: "images/evil/ben-shakir.jpg",
-      imagePos: "center top",
+      imagePos: "center 30%",
       iconKey: "flask",
       type: "investigator",
       categoryLabel: "ASSESSOR DOSSIER",
@@ -118,7 +118,7 @@ window.LORE_SHOWS.evil = {
     {
       id: "leland-townsend",
       image: "images/evil/leland-townsend.jpg",
-      imagePos: "center top",
+      imagePos: "center 30%",
       iconKey: "horn",
       type: "antagonist",
       categoryLabel: "DF // ANTAGONIST",
@@ -140,7 +140,7 @@ window.LORE_SHOWS.evil = {
     {
       id: "sister-andrea",
       image: "images/evil/sister-andrea.jpg",
-      imagePos: "center top",
+      imagePos: "center 30%",
       iconKey: "cross",
       type: "investigator",
       categoryLabel: "ALLY DOSSIER",
@@ -162,7 +162,7 @@ window.LORE_SHOWS.evil = {
     {
       id: "sheryl-luria",
       image: "images/evil/sheryl-luria.jpg",
-      imagePos: "center top",
+      imagePos: "center 30%",
       iconKey: "sigil",
       type: "antagonist",
       categoryLabel: "DF // ANTAGONIST",
@@ -184,7 +184,7 @@ window.LORE_SHOWS.evil = {
     {
       id: "george-incubus",
       image: "images/evil/george.jpg",
-      imagePos: "center top",
+      imagePos: "center 30%",
       iconKey: "horn",
       type: "case",
       categoryLabel: "ENTITY DOSSIER",
