@@ -55,6 +55,7 @@ window.LORE_SHOWS.yellowjackets = {
     {
       id: "shauna-shipman",
       image: "images/yellowjackets/shauna-shipman.jpg",
+      imagePos: "center 12%",
       iconKey: "journal",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER",
@@ -97,6 +98,7 @@ window.LORE_SHOWS.yellowjackets = {
     {
       id: "taissa-turner",
       image: "images/yellowjackets/taissa-turner.jpg",
+      imagePos: "center 12%",
       iconKey: "eye",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER",
@@ -118,6 +120,7 @@ window.LORE_SHOWS.yellowjackets = {
     {
       id: "wilderness-symbol",
       image: "images/yellowjackets/wilderness-symbol.jpg",
+      imagePos: "center center",
       iconKey: "symbol",
       type: "mystery",
       categoryLabel: "MYSTERY & SYMBOL",
@@ -139,6 +142,7 @@ window.LORE_SHOWS.yellowjackets = {
     {
       id: "misty-quigley",
       image: "images/yellowjackets/misty-quigley.jpg",
+      imagePos: "center 12%",
       iconKey: "misty",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER",
@@ -160,6 +164,7 @@ window.LORE_SHOWS.yellowjackets = {
     {
       id: "natalie-scatorccio",
       image: "images/yellowjackets/natalie-scatorccio.jpg",
+      imagePos: "center 12%",
       iconKey: "antler",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER",
@@ -181,6 +186,7 @@ window.LORE_SHOWS.yellowjackets = {
     {
       id: "lottie-matthews",
       image: "images/yellowjackets/lottie-matthews.jpg",
+      imagePos: "center 12%",
       iconKey: "honey",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER",
@@ -223,6 +229,7 @@ window.LORE_SHOWS.yellowjackets = {
     {
       id: "the-cabin",
       image: "images/yellowjackets/the-cabin.jpg",
+      imagePos: "center center",
       iconKey: "cabin",
       type: "mystery",
       categoryLabel: "MYSTERY & SYMBOL",
@@ -286,6 +293,7 @@ window.LORE_SHOWS.yellowjackets = {
     {
       id: "van-palmer",
       image: "images/yellowjackets/van-palmer.jpg",
+      imagePos: "center 12%",
       iconKey: "cassette",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER",

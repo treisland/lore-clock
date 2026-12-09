@@ -51,6 +51,7 @@ window.LORE_SHOWS.from = {
     {
       id: "boyd-stevens",
       image: "images/from/boyd-stevens.jpg",
+      imagePos: "center 12%",
       iconKey: "talisman",
       type: "townsperson",
       categoryLabel: "TOWNSPERSON DOSSIER",
@@ -93,6 +94,7 @@ window.LORE_SHOWS.from = {
     {
       id: "tabitha-matthews",
       image: "images/from/tabitha-matthews.jpg",
+      imagePos: "center 12%",
       iconKey: "lighthouse",
       type: "townsperson",
       categoryLabel: "TOWNSPERSON DOSSIER",
@@ -114,6 +116,7 @@ window.LORE_SHOWS.from = {
     {
       id: "jade-herrera",
       image: "images/from/jade-herrera.jpg",
+      imagePos: "center 12%",
       iconKey: "symbol",
       type: "townsperson",
       categoryLabel: "TOWNSPERSON DOSSIER",
@@ -135,6 +138,7 @@ window.LORE_SHOWS.from = {
     {
       id: "victor-kavanaugh",
       image: "images/from/victor-kavanaugh.jpg",
+      imagePos: "center 12%",
       iconKey: "tree",
       type: "townsperson",
       categoryLabel: "TOWNSPERSON DOSSIER",
@@ -156,6 +160,7 @@ window.LORE_SHOWS.from = {
     {
       id: "donna-raines",
       image: "images/from/donna-raines.jpg",
+      imagePos: "center 12%",
       iconKey: "talisman",
       type: "townsperson",
       categoryLabel: "TOWNSPERSON DOSSIER",
@@ -177,6 +182,7 @@ window.LORE_SHOWS.from = {
     {
       id: "the-talismans",
       image: "images/from/the-talismans.jpg",
+      imagePos: "center center",
       iconKey: "talisman",
       type: "mystery",
       categoryLabel: "MYSTERY & ARTIFACT",
@@ -219,6 +225,7 @@ window.LORE_SHOWS.from = {
     {
       id: "farway-trees",
       image: "images/from/farway-trees.jpg",
+      imagePos: "center center",
       iconKey: "tree",
       type: "mystery",
       categoryLabel: "MYSTERY & ANOMALY",
@@ -282,6 +289,7 @@ window.LORE_SHOWS.from = {
     {
       id: "the-bottle-tree",
       image: "images/from/the-bottle-tree.jpg",
+      imagePos: "center center",
       iconKey: "bottle",
       type: "mystery",
       categoryLabel: "MYSTERY & ARTIFACT",
