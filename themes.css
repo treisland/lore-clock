@@ -57,3 +57,34 @@ html[data-theme="from-musicbox"] {
   --accent-gold: #e2e8f0;
   --accent-gold-glow: rgba(226, 232, 240, 0.35);
 }
+
+/* EVIL Themes */
+html[data-theme="evil-church"] {
+  --bg-void: #07060a;
+  --accent-red: #dc2626;
+  --accent-red-glow: rgba(220, 38, 38, 0.58);
+  --accent-primary: #f59e0b;
+  --accent-primary-glow: rgba(245, 158, 11, 0.45);
+  --accent-gold: #e2e8f0;
+  --accent-gold-glow: rgba(226, 232, 240, 0.35);
+}
+
+html[data-theme="evil-sigil"] {
+  --bg-void: #0a0806;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.55);
+  --accent-primary: #eab308;
+  --accent-primary-glow: rgba(234, 179, 8, 0.45);
+  --accent-gold: #10b981;
+  --accent-gold-glow: rgba(16, 185, 129, 0.4);
+}
+
+html[data-theme="evil-static"] {
+  --bg-void: #05070d;
+  --accent-red: #f43f5e;
+  --accent-red-glow: rgba(244, 63, 94, 0.55);
+  --accent-primary: #38bdf8;
+  --accent-primary-glow: rgba(56, 189, 248, 0.45);
+  --accent-gold: #cbd5e1;
+  --accent-gold-glow: rgba(203, 213, 225, 0.35);
+}
