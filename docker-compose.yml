@@ -1,0 +1,7 @@
+services:
+  lore-clock:
+    build: .
+    container_name: lore-clock
+    ports:
+      - "8080:80"
+    restart: unless-stopped
