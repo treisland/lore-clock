@@ -1,7 +1,7 @@
 # AGENTS.md — Lore-Clock Authoring & Architecture Rules
 
 ## Architecture
-- `lore-clock` is a static multi-show/film hub powered by `clock-engine` (loaded via `cdn.jsdelivr.net/gh/treisland/clock-engine@v1.3.0/` in `index.html`).
+- `lore-clock` is a static multi-show/film hub powered by `clock-engine` (loaded via `cdn.jsdelivr.net/gh/treisland/clock-engine@v1.7.0/` in `index.html`).
 - Core UI logic and styling live in `clock-engine`, **not** in this repository. Keep show-specific data in `shows/*.js`, themes in `themes.css`, and images in `images/<show>/`.
 
 ## Content & Lore Rules

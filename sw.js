@@ -1,4 +1,4 @@
-const CACHE_NAME = "lore-clock-v2";
+const CACHE_NAME = "lore-clock-v3";
 const ASSETS = [
   "./",
   "./index.html",
@@ -7,6 +7,7 @@ const ASSETS = [
   "./icon.svg",
   "./shows/yellowjackets.js",
   "./shows/from.js",
+  "./shows/evil.js",
   "./shows/registry.js",
 ];
 
