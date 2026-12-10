@@ -68,7 +68,7 @@ window.LORE_SHOWS.halloween = {
   dossiers: [
     {
       id: "halloween-1978",
-      image: "images/halloween/halloween-1978.svg",
+      image: "images/halloween/halloween-1978.jpg",
       imagePos: "center center",
       iconKey: "pumpkin",
       type: "timeline",
@@ -116,7 +116,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "michael-myers",
-      image: "images/halloween/michael-myers.svg",
+      image: "images/halloween/michael-myers.jpg",
       imagePos: "center 12%",
       iconKey: "shape",
       type: "character",
@@ -164,7 +164,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "laurie-strode",
-      image: "images/halloween/laurie-strode.svg",
+      image: "images/halloween/laurie-strode.jpg",
       imagePos: "center 12%",
       iconKey: "knife",
       type: "character",
@@ -212,7 +212,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "sam-loomis",
-      image: "images/halloween/sam-loomis.svg",
+      image: "images/halloween/sam-loomis.jpg",
       imagePos: "center 12%",
       iconKey: "timeline",
       type: "character",
@@ -260,7 +260,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "myers-house",
-      image: "images/halloween/myers-house.svg",
+      image: "images/halloween/myers-house.jpg",
       imagePos: "center center",
       iconKey: "house",
       type: "location",
@@ -308,7 +308,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "smiths-grove",
-      image: "images/halloween/smiths-grove.svg",
+      image: "images/halloween/smiths-grove.jpg",
       imagePos: "center center",
       iconKey: "hospital",
       type: "location",
@@ -333,7 +333,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "haddonfield-memorial",
-      image: "images/halloween/haddonfield-memorial.svg",
+      image: "images/halloween/haddonfield-memorial.jpg",
       imagePos: "center center",
       iconKey: "hospital",
       type: "timeline",
@@ -358,7 +358,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "silver-shamrock",
-      image: "images/halloween/silver-shamrock.svg",
+      image: "images/halloween/silver-shamrock.jpg",
       imagePos: "center center",
       iconKey: "shamrock",
       type: "location",
@@ -406,7 +406,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "jamie-lloyd",
-      image: "images/halloween/jamie-lloyd.svg",
+      image: "images/halloween/jamie-lloyd.jpg",
       imagePos: "center 12%",
       iconKey: "rune",
       type: "character",
@@ -431,7 +431,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "cult-of-thorn",
-      image: "images/halloween/cult-of-thorn.svg",
+      image: "images/halloween/cult-of-thorn.jpg",
       imagePos: "center center",
       iconKey: "rune",
       type: "timeline",
@@ -479,7 +479,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "tommy-doyle",
-      image: "images/halloween/tommy-doyle.svg",
+      image: "images/halloween/tommy-doyle.jpg",
       imagePos: "center 12%",
       iconKey: "pumpkin",
       type: "character",
@@ -504,7 +504,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "keri-tate-h20",
-      image: "images/halloween/keri-tate-h20.svg",
+      image: "images/halloween/keri-tate-h20.jpg",
       imagePos: "center center",
       iconKey: "knife",
       type: "timeline",
@@ -552,7 +552,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "dangertainment-house",
-      image: "images/halloween/dangertainment-house.svg",
+      image: "images/halloween/dangertainment-house.jpg",
       imagePos: "center center",
       iconKey: "house",
       type: "timeline",
@@ -577,7 +577,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "reboot-haddonfield",
-      image: "images/halloween/reboot-haddonfield.svg",
+      image: "images/halloween/reboot-haddonfield.jpg",
       imagePos: "center center",
       iconKey: "shape",
       type: "timeline",
@@ -602,7 +602,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "karen-nelson",
-      image: "images/halloween/karen-nelson.svg",
+      image: "images/halloween/karen-nelson.jpg",
       imagePos: "center 12%",
       iconKey: "house",
       type: "character",
@@ -627,7 +627,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "allyson-nelson",
-      image: "images/halloween/allyson-nelson.svg",
+      image: "images/halloween/allyson-nelson.jpg",
       imagePos: "center 12%",
       iconKey: "knife",
       type: "character",
@@ -675,7 +675,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "frank-hawkins",
-      image: "images/halloween/frank-hawkins.svg",
+      image: "images/halloween/frank-hawkins.jpg",
       imagePos: "center 12%",
       iconKey: "timeline",
       type: "character",
@@ -700,7 +700,7 @@ window.LORE_SHOWS.halloween = {
     },
     {
       id: "corey-cunningham",
-      image: "images/halloween/corey-cunningham.svg",
+      image: "images/halloween/corey-cunningham.jpg",
       imagePos: "center 12%",
       iconKey: "shape",
       type: "character",
