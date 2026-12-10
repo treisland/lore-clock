@@ -324,3 +324,33 @@ html[data-theme="reggie-turf"] {
   --accent-gold: #facc15;
   --accent-gold-glow: rgba(250, 204, 21, 0.42);
 }
+
+/* HALLOWEEN Themes */
+html[data-theme="hall-classic"] {
+  --bg-void: #060608;
+  --accent-red: #dc2626;
+  --accent-red-glow: rgba(220, 38, 38, 0.58);
+  --accent-primary: #f97316;
+  --accent-primary-glow: rgba(249, 115, 22, 0.48);
+  --accent-gold: #fbbf24;
+  --accent-gold-glow: rgba(251, 191, 36, 0.42);
+}
+html[data-theme="hall-thorn"] {
+  --bg-void: #090507;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.6);
+  --accent-primary: #e11d48;
+  --accent-primary-glow: rgba(225, 29, 72, 0.48);
+  --accent-gold: #a855f7;
+  --accent-gold-glow: rgba(168, 85, 247, 0.42);
+}
+html[data-theme="hall-ends"] {
+  --bg-void: #04060b;
+  --accent-red: #f43f5e;
+  --accent-red-glow: rgba(244, 63, 94, 0.55);
+  --accent-primary: #38bdf8;
+  --accent-primary-glow: rgba(56, 189, 248, 0.45);
+  --accent-gold: #f97316;
+  --accent-gold-glow: rgba(249, 115, 22, 0.42);
+}
+

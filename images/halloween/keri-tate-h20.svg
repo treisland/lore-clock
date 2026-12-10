@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#1a1209"/>
+      <stop offset="100%" stop-color="#07080c"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <g opacity="0.14" stroke="#fbbf24" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="120" y1="0" x2="120" y2="500"/><line x1="680" y1="0" x2="680" y2="500"/>
+  </g>
+  <path d="M445 120 L355 290 L385 295 L455 135 Z" fill="#fbbf24" opacity="0.78"/><rect x="358" y="290" width="22" height="55" rx="4" transform="rotate(10 369 317)" fill="#e2e8f0" opacity="0.6"/>
+  <text x="400" y="390" text-anchor="middle" fill="#f8fafc" font-family="monospace, sans-serif" font-size="26" font-weight="700" letter-spacing="4">HILLCREST BREACH</text>
+  <text x="400" y="424" text-anchor="middle" fill="#fbbf24" font-family="monospace, sans-serif" font-size="13" letter-spacing="3" opacity="0.9">SUMMER GLEN // 1998</text>
+</svg>

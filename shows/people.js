@@ -1664,5 +1664,109 @@ window.LORE_PEOPLE = [
       "Director",
       "Executive Producer"
     ]
+  },
+  {
+    "id": "john-carpenter",
+    "name": "John Carpenter",
+    "image": "images/people/john-carpenter.jpg",
+    "bio": "Master horror filmmaker and composer who co-created Halloween (1978), directed the original film, and scored its iconic theme.",
+    "roles": [
+      "Creator",
+      "Director",
+      "Writer"
+    ]
+  },
+  {
+    "id": "debra-hill",
+    "name": "Debra Hill",
+    "image": "images/people/debra-hill.jpg",
+    "bio": "Pioneering screenwriter and producer who co-created Halloween (1978) with John Carpenter and shaped the early franchise.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "jamie-lee-curtis",
+    "name": "Jamie Lee Curtis",
+    "image": "images/people/jamie-lee-curtis.jpg",
+    "bio": "Academy Award-winning actress who originated the role of Laurie Strode in Halloween (1978) and returned across multiple timelines through Halloween Ends.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "donald-pleasence",
+    "name": "Donald Pleasence",
+    "image": "images/people/donald-pleasence.jpg",
+    "bio": "Acclaimed British actor who portrayed Dr. Sam Loomis across five classic Halloween installments from 1978 through 1995.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "nick-castle",
+    "name": "Nick Castle",
+    "image": "images/people/nick-castle.jpg",
+    "bio": "Filmmaker and performer who originated the physical presence of Michael Myers (The Shape) in Halloween (1978) and returned for cameo appearances in the Blumhouse trilogy.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "david-gordon-green",
+    "name": "David Gordon Green",
+    "image": "images/people/david-gordon-green.jpg",
+    "bio": "Filmmaker who directed and co-wrote the Blumhouse Halloween trilogy (2018–2022), returning the series to a direct continuation of the 1978 original.",
+    "roles": [
+      "Director",
+      "Writer"
+    ]
+  },
+  {
+    "id": "danny-mcbride",
+    "name": "Danny McBride",
+    "image": "images/people/danny-mcbride.jpg",
+    "bio": "Screenwriter, actor, and producer who co-wrote the Blumhouse Halloween trilogy alongside David Gordon Green.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "judy-greer",
+    "name": "Judy Greer",
+    "image": "images/people/judy-greer.jpg",
+    "bio": "American actress who portrays Karen Nelson, Laurie Strode's daughter, in Halloween (2018) and Halloween Kills.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "andi-matichak",
+    "name": "Andi Matichak",
+    "image": "images/people/andi-matichak.jpg",
+    "bio": "American actress who stars as Allyson Nelson, Laurie Strode's granddaughter, across the 2018–2022 Halloween trilogy.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "danielle-harris",
+    "name": "Danielle Harris",
+    "image": "images/people/danielle-harris.jpg",
+    "bio": "Horror icon who portrayed Jamie Lloyd in Halloween 4 and 5, and later played Annie Brackett in the 2007 and 2009 reboot films.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "rob-zombie",
+    "name": "Rob Zombie",
+    "image": "images/people/rob-zombie.jpg",
+    "bio": "Filmmaker and musician who wrote and directed the 2007 reimagining of Halloween and its 2009 sequel.",
+    "roles": [
+      "Director",
+      "Writer"
+    ]
   }
 ];

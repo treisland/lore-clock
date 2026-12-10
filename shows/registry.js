@@ -117,4 +117,15 @@ window.LORE_CATALOG = [
     tags: ["comedy", "mockumentary", "sports", "football", "nbc"],
     isExternal: false,
   },
+  {
+    id: "halloween",
+    medium: "film",
+    title: "HALLOWEEN",
+    subtitle: "Franchise Archive & 5-Timeline Continuity Dossiers (1978–2022)",
+    coverImage: "images/halloween/films/halloween-1978.jpg",
+    coverPos: "center center",
+    trailerUrl: "https://www.youtube.com/watch?v=T5ke9IPTIJQ",
+    tags: ["horror", "slasher", "film", "haddonfield", "michael-myers", "archive"],
+    isExternal: false,
+  },
 ];
