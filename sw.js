@@ -1,7 +1,8 @@
-const CACHE_NAME = "lore-clock-v19";
+const CACHE_NAME = "lore-clock-v20";
 const ASSETS = [
   "./",
   "./index.html",
+  "./auth-sync.js",
   "./themes.css",
   "./manifest.json",
   "./icon.svg",

@@ -144,30 +144,12 @@
         ],
       },
     });
-    (async function bootSessionAndStudio() {
-      const apiBase = window.LORE_API_BASE || "";
-      try {
-        const res = await fetch(`${apiBase}/api/me`, { credentials: "include" });
-        if (!res.ok) return;
-        const data = await res.json();
-        window.LORE_SESSION = data;
-        if (data && (data.role === "curator" || data.role === "admin")) {
-          const link = document.createElement("link");
-          link.rel = "stylesheet";
-          link.href = `${apiBase}/admin/studio.css`;
-          document.head.appendChild(link);
-          const script = document.createElement("script");
-          script.src = `${apiBase}/admin/studio.js`;
-          script.defer = true;
-          document.body.appendChild(script);
-        }
-      } catch {}
-    })();
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
         navigator.serviceWorker.register("./sw.js").catch(() => {});
       });
     }
   </script>
+  <script src="auth-sync.js"></script>
 </body>
 </html>
