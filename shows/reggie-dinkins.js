@@ -11,6 +11,7 @@ window.LORE_SHOWS["reggie-dinkins"] = {
   statusPill: "SEASON 2 AIRING // CAMERAS ROLLING IN NEW JERSEY",
   eyebrow: "DISGRACED NFL LEGEND // SPORTS MOCKUMENTARY DOSSIER",
   subtitle: "Season 2 Episode Countdown & Dinkins Comeback Documentary Briefing",
+  synopsis: "Disgraced former NFL running back Reggie Dinkins attempts to rehabilitate his shattered reputation and secure a long-shot Hall of Fame bid by inviting an eccentric documentary crew into his New Jersey home. Between chaotic family dynamics, dubious business schemes, and relentless cameras, every step toward redemption goes hilariously off-script.",
   meterLabel: "ROAD TO EPISODE 2x06",
   coverImage: "images/reggie-dinkins/cover.jpg",
   coverPos: "center center",

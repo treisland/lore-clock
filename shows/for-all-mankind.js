@@ -11,6 +11,7 @@ window.LORE_SHOWS["for-all-mankind"] = {
   statusPill: "ORBITAL TELEMETRY // MARS COLONY ACTIVE",
   eyebrow: "EARTH – SHACKLETON CRATER – MELAS CHASMA",
   subtitle: "Season 6 Countdown & Alternate-History Spaceflight Dossier",
+  synopsis: "In an alternate timeline where the Soviet Union beats the United States to the Moon in 1969, the global space race never ends—accelerating decades of breakthroughs across lunar bases, nuclear propulsion, and Mars colonization. Across generations of NASA astronauts, engineers, and rival agencies, humanity's push outward reshapes geopolitics on Earth and beyond.",
   meterLabel: "ROAD TO SEASON 6",
   coverImage: "images/for-all-mankind/cover.jpg",
   tags: ["sci-fi", "alternate-history", "space", "nasa", "mars", "apollo"],

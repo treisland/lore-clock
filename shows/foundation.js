@@ -11,6 +11,7 @@ window.LORE_SHOWS.foundation = {
   statusPill: "SELDON PLAN ACTIVE // THIRD CRISIS",
   eyebrow: "TRANTOR – TERMINUS – IGNIS // 1,000-YEAR INTERREGNUM",
   subtitle: "Season 4 Countdown & Imperial Collapse Briefing",
+  synopsis: "Mathematician Hari Seldon uses predictive psychohistory to prove that the twelve-thousand-year-old Galactic Empire—ruled by a genetic dynasty of Cleon clones—is doomed to fall into thirty millennia of darkness. To shorten the coming interregnum, Seldon establishes the Foundation on the galaxy's edge to preserve human knowledge through successive Crises.",
   meterLabel: "ROAD TO SEASON 4",
   coverImage: "images/foundation/cover.jpg",
   tags: ["sci-fi", "space-opera", "empire", "psychohistory", "foundation", "galaxy"],

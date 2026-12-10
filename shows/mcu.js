@@ -21,6 +21,7 @@ window.LORE_SHOWS.mcu = {
   statusPill: "ARCHIVE ACTIVE // 4 CONTINUITY THREADS",
   eyebrow: "EARTH-616 & THE MULTIVERSE // 2008 – 2027",
   subtitle: "Connected Universe Continuity & Multiversal Intelligence Archive",
+  synopsis: "Spanning Earth-616 and the branching realities monitored by the Time Variance Authority, this archive traces the interconnected sagas of Earth's Mightiest Heroes, cosmic guardians, and street-level defenders. Follow four major continuity threads from the Infinity Saga through the rising multiversal incursions.",
   coverImage: "images/avengers-doomsday/sacred_timeline_shatter_1796778531543.jpg",
   trailerUrl: "https://www.youtube.com/watch?v=irVNGjRFZGk",
   tags: ["marvel", "mcu", "universe", "multiverse", "avengers", "tva", "archive"],

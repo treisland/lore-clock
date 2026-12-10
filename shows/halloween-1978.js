@@ -21,6 +21,7 @@ window.LORE_SHOWS["halloween-1978"] = {
   statusPill: "CASE FILE: 1978 // THE NIGHT HE CAME HOME",
   eyebrow: "HADDONFIELD, ILLINOIS // OCTOBER 31, 1978",
   subtitle: "1978 Incident Archive & Lampkin Lane Case Dossiers",
+  synopsis: "Fifteen years after murdering his sister on Halloween night in 1963, Michael Myers escapes Smith's Grove Sanitarium and returns to his quiet hometown of Haddonfield, Illinois. While psychiatrist Dr. Sam Loomis races to warn local authorities, high school babysitter Laurie Strode becomes the target of the relentless masked killer.",
   coverImage: "images/halloween/films/halloween-1978.jpg",
   trailerUrl: "https://www.youtube.com/watch?v=T5ke9IPTIJQ",
   tags: ["horror", "slasher", "film", "1978", "haddonfield", "michael-myers", "archive"],

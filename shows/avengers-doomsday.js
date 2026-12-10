@@ -12,6 +12,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
   statusPill: "TIMELINE: SACRED-616 // INCURSION ALERT",
   eyebrow: "EARTH-616 & MULTIVERSAL CONVERGENCE",
   subtitle: "In-Universe Tactical Countdown & Post-Endgame Intelligence Briefing",
+  synopsis: "As multiversal incursions accelerate across Earth-616 and neighboring realities, Earth's fractured heroes, the Fantastic Four, and X-Men allies face a catastrophic convergence engineered by Victor Von Doom. With timelines collapsing under TVA watch, scattered factions must unite before reality itself is rewritten.",
   meterLabel: "MULTIVERSAL INCURSION PROXIMITY",
   coverImage: "images/avengers-doomsday/doctor-doom.webp",
   trailerUrl: "https://www.youtube.com/watch?v=irVNGjRFZGk",
