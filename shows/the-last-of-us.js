@@ -11,6 +11,7 @@ window.LORE_SHOWS["the-last-of-us"] = {
   statusPill: "WHEN YOU'RE LOST IN THE DARKNESS // LOOK FOR THE LIGHT",
   eyebrow: "OUTBREAK DAY 2003 – PRESENT // QZ CORRIDORS & THE WEST",
   subtitle: "Season 3 Countdown & Post-Outbreak Survival Briefing",
+  synopsis: "Twenty years after a mutated Cordyceps fungal pandemic collapses modern civilization, hardened smuggler Joel Miller is tasked with escorting Ellie—a teenager immune to the infection—across a fractured, faction-ruled America. Between infected zones, FEDRA quarantines, and rival survivor groups, every mile tests what remains of their humanity.",
   meterLabel: "ROAD TO SEASON 3",
   coverImage: "images/the-last-of-us/cover.jpg",
   tags: ["survival", "post-apocalyptic", "drama", "cordyceps", "factions"],

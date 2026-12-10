@@ -21,6 +21,7 @@ window.LORE_SHOWS["halloween-3-1982"] = {
   statusPill: "BROADCAST ALERT // SAMHAIN COUNTDOWN",
   eyebrow: "SANTA MIRA, CALIFORNIA // OCTOBER 1982",
   subtitle: "Silver Shamrock Conspiracy & Samhain Broadcast Dossiers",
+  synopsis: "When a terrified man clutching a Halloween mask is murdered inside his Northern California hospital, emergency room doctor Dan Challis and the victim's daughter investigate the small factory town of Santa Mira. There, they uncover Silver Shamrock Novelties' sinister plan to trigger an ancient Samhain ritual via a nationwide television broadcast.",
   coverImage: "images/halloween/films/halloween-3-1982.jpg",
   trailerUrl: "https://www.youtube.com/watch?v=T5ke9IPTIJQ",
   tags: ["horror", "sci-fi", "anthology", "film", "1982", "silver-shamrock", "santa-mira"],

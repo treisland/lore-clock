@@ -17,6 +17,7 @@ window.LORE_SHOWS["<slug>"] = {
   statusPill: "ARCHIVE ACTIVE // SPOILER GUARD READY",
   eyebrow: "SECTOR // TIMELINE SPAN",
   subtitle: "Season Countdown & In-Universe Intelligence Briefing",
+  synopsis: "A concise, spoiler-safe 2-3 sentence premise introducing the setting, central conflict, and stakes before diving into the dossiers.",
   meterLabel: "ROAD TO NEXT CHAPTER",
   coverImage: "images/<slug>/cover.jpg",
   coverPos: "center center", // "center 12%" for portraits, "center center" for posters/scenes

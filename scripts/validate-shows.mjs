@@ -224,9 +224,14 @@ function validate() {
       continue;
     }
 
-    // 1. Cover image
+    // 1. Cover image & synopsis
     checkImageExists(show.coverImage, `[${showId}] coverImage`, errors);
     checkImageExists(catEntry.coverImage, `[${showId}] registry.coverImage`, errors);
+    if (!show.synopsis || typeof show.synopsis !== "string" || !show.synopsis.trim()) {
+      errors.push(`[${showId}] Missing synopsis`);
+    } else {
+      checkLeaks(show.synopsis, `[${showId}] synopsis`, errors);
+    }
 
     // 2. Themes
     for (const theme of show.themes || []) {

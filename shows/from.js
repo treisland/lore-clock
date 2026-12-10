@@ -11,6 +11,7 @@ window.LORE_SHOWS.from = {
   statusPill: "NIGHTFALL CURFEW // HANG THE TALISMANS",
   eyebrow: "UNMAPPED TOWNSHIP // FARWAY TREES & THE FOREST",
   subtitle: "Final Season Countdown & Township Mystery Briefing",
+  synopsis: "Travelers from across the country find themselves inexplicably trapped in a nightmarish, unmapped township where every road loops back into town. By day, Sheriff Boyd Stevens and the residents fight to maintain order; by night, they bar every window behind ancient stone talismans to survive the smiling creatures emerging from the surrounding forest.",
   meterLabel: "ROAD TO SEASON 5",
   coverImage: "images/from/boyd-stevens.jpg",
   tags: ["horror", "mystery", "sci-fi", "monsters", "township", "puzzle box"],

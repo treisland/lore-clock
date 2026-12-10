@@ -20,6 +20,7 @@ window.LORE_SHOWS.halloween = {
   statusPill: "ARCHIVE ACTIVE // 5 CONTINUITY BRANCHES",
   eyebrow: "HADDONFIELD, ILLINOIS // OCTOBER 31",
   subtitle: "Franchise Continuity Archive & Haddonfield Case Dossiers",
+  synopsis: "Tracing the terrifying legacy of Michael Myers—the masked Shape who escaped Smith's Grove Sanitarium on Halloween night 1978—this franchise archive maps all five branching continuity timelines across Haddonfield and beyond, from Laurie Strode's lifelong stand to Dr. Sam Loomis's pursuit and the Silver Shamrock anthology.",
   coverImage: "images/halloween/cover.svg",
   trailerUrl: "https://www.youtube.com/watch?v=T5ke9IPTIJQ",
   tags: ["horror", "slasher", "film", "haddonfield", "michael-myers", "archive"],

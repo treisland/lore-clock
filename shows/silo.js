@@ -11,6 +11,7 @@ window.LORE_SHOWS.silo = {
   statusPill: "IT VAULT ACTIVE // SAFEGUARD MONITORED",
   eyebrow: "SILO 18 & SILO 17 // 144 SUBTERRANEAN LEVELS",
   subtitle: "Season 4 Countdown & Down Deep Intelligence Briefing",
+  synopsis: "In a toxic, ruined future, ten thousand citizens live inside a 144-level subterranean Silo governed by the strict rules of the Pact, forbidden to speak of the outside world. When engineer Juliette Nichols investigates a series of suspicious deaths, she uncovers buried relics and a dangerous conspiracy at the heart of IT and Judicial.",
   meterLabel: "ROAD TO SEASON 4",
   coverImage: "images/silo/cover.jpg",
   tags: ["sci-fi", "dystopia", "mystery", "silo", "underground", "rebellion"],

@@ -11,6 +11,7 @@ window.LORE_SHOWS.yellowjackets = {
   statusPill: "FLIGHT 2525 // IT WANTS BLOOD",
   eyebrow: "1996 CANADIAN ROCKIES & PRESENT DAY",
   subtitle: "Final Season Countdown & Dual-Timeline Survivor Briefing",
+  synopsis: "In 1996, a championship New Jersey girls' soccer team survives a plane crash deep in the remote Canadian wilderness and descends into fractured clans over nineteen brutal months. Twenty-five years later, the adult survivors try to rebuild normal lives while blackmail, trauma, and the lingering pull of the Wilderness threaten to expose what they did to stay alive.",
   meterLabel: "FINAL SEASON PROGRESSION",
   coverImage: "images/yellowjackets/shauna-shipman.jpg",
   tags: ["survival", "mystery", "horror", "90s", "dual timeline", "wilderness"],

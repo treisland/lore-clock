@@ -11,6 +11,7 @@ window.LORE_SHOWS.severance = {
   statusPill: "WORK IS MYSTERIOUS AND IMPORTANT",
   eyebrow: "KIER, PE // LUMON BUILDING 501 — SUB-LEVEL SEVERED FLOOR",
   subtitle: "Season 3 Countdown & Macrodata Refinement Intelligence Briefing",
+  synopsis: "At Lumon Industries, employees undergo a surgical 'severance' procedure that splits their work memories from their personal lives, creating an Innie and an Outie with zero knowledge of each other. Inside the Macrodata Refinement department, Mark Scout and his team begin questioning what Lumon is actually building beneath the Severed Floor.",
   meterLabel: "ROAD TO SEASON 3",
   coverImage: "images/severance/cover.jpg",
   tags: ["sci-fi", "thriller", "mystery", "corporate", "dystopia", "lumon"],
