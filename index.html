@@ -61,6 +61,41 @@
       folders: window.LORE_FOLDERS,
       people: window.LORE_PEOPLE,
       items: window.LORE_SHOWS,
+      dataSource: {
+        async fetchShow(slug) {
+          const apiBase = window.LORE_API_BASE || "";
+          const params = new URLSearchParams(window.location.search);
+          const qs = params.get("preview") === "draft" ? "?preview=draft" : "";
+          const res = await fetch(`${apiBase}/api/shows/${encodeURIComponent(slug)}${qs}`, {
+            credentials: "include",
+          });
+          if (!res.ok) return null;
+          const payload = await res.json();
+          if (!payload || !payload.show) return null;
+          const lensByDossier = new Map();
+          (payload.lensCards || []).forEach((l) => {
+            const arr = lensByDossier.get(l.dossierId) || [];
+            arr.push(l);
+            lensByDossier.set(l.dossierId, arr);
+          });
+          const connBySource = new Map();
+          (payload.connections || []).forEach((c) => {
+            const arr = connBySource.get(c.sourceId) || [];
+            arr.push(c.targetId);
+            connBySource.set(c.sourceId, arr);
+          });
+          return {
+            ...payload.show,
+            id: payload.show.slug,
+            dossiers: (payload.dossiers || []).map((d) => ({
+              ...d,
+              image: d.imageUrl,
+              lens: lensByDossier.get(d.id) || [],
+              connections: connBySource.get(d.id) || [],
+            })),
+          };
+        },
+      },
       defaultItem: "yellowjackets",
       gateMode: "spoiler",
       gateDefault: 4,
@@ -109,6 +144,25 @@
         ],
       },
     });
+    (async function bootSessionAndStudio() {
+      const apiBase = window.LORE_API_BASE || "";
+      try {
+        const res = await fetch(`${apiBase}/api/me`, { credentials: "include" });
+        if (!res.ok) return;
+        const data = await res.json();
+        window.LORE_SESSION = data;
+        if (data && (data.role === "curator" || data.role === "admin")) {
+          const link = document.createElement("link");
+          link.rel = "stylesheet";
+          link.href = `${apiBase}/admin/studio.css`;
+          document.head.appendChild(link);
+          const script = document.createElement("script");
+          script.src = `${apiBase}/admin/studio.js`;
+          script.defer = true;
+          document.body.appendChild(script);
+        }
+      } catch {}
+    })();
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
         navigator.serviceWorker.register("./sw.js").catch(() => {});
