@@ -2,7 +2,8 @@
 (function () {
   "use strict";
 
-  const apiBase = window.LORE_API_BASE || "";
+  const isLocalHost = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+  const apiBase = window.LORE_API_BASE ?? (isLocalHost && location.port !== "3001" ? "http://localhost:3001" : "");
   const PREFIX = "loreclock";
 
   function injectStyles() {
@@ -104,7 +105,7 @@
     document.head.appendChild(style);
   }
 
-  async function socialSignIn(provider) {
+  async function socialSignIn(provider, modalEl) {
     try {
       const res = await fetch(`${apiBase}/api/auth/sign-in/social`, {
         method: "POST",
@@ -115,11 +116,23 @@
           callbackURL: window.location.href,
         }),
       });
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
       if (data && data.url) {
         window.location.href = data.url;
+        return;
       }
-    } catch {}
+      const errEl = modalEl && modalEl.querySelector("#lc-auth-err");
+      if (errEl) {
+        errEl.textContent = data.message || data.error || `OAuth provider "${provider}" is not configured in .env yet.`;
+        errEl.style.display = "block";
+      }
+    } catch (err) {
+      const errEl = modalEl && modalEl.querySelector("#lc-auth-err");
+      if (errEl) {
+        errEl.textContent = `Cannot reach ${apiBase || "API"} (${err.message})`;
+        errEl.style.display = "block";
+      }
+    }
   }
 
   async function signOut() {
@@ -182,13 +195,14 @@
       modal.innerHTML = `
         <h3>SIGN IN // LORE-CLOCK</h3>
         <p>Sync your watchlists, pinned dossiers, Spoiler Guard, and Conspiracy Board layouts across devices.</p>
+        <div id="lc-auth-err" style="display:none;margin-bottom:12px;padding:8px 10px;border-radius:6px;background:rgba(239,68,68,0.16);border:1px solid rgba(239,68,68,0.45);color:#fca5a5;font-size:12px;"></div>
         <button class="lc-auth-btn" data-provider="discord">Continue with Discord</button>
         <button class="lc-auth-btn" data-provider="google">Continue with Google</button>
         <button class="lc-auth-btn" data-provider="github">Continue with GitHub</button>
         <button class="lc-auth-btn" data-close="1" style="opacity:0.7;">Cancel</button>
       `;
       modal.querySelectorAll("[data-provider]").forEach((btn) => {
-        btn.onclick = () => socialSignIn(btn.getAttribute("data-provider"));
+        btn.onclick = () => socialSignIn(btn.getAttribute("data-provider"), modal);
       });
     } else {
       modal.innerHTML = `
