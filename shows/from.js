@@ -69,6 +69,36 @@ window.LORE_SHOWS.from = {
       intelValue: "12 Stone Talismans & Nocturnal Curfew",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["the-talismans", "donna-raines", "music-box-curse"],
+      lens: [
+        {
+          "label": "DISCOVERY",
+          "title": "THE STONE TALISMANS",
+          "value": "Found the rune-carved stones inside a forest alcove, giving the town night-time sanctuary.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "LAW & ORDER",
+          "title": "THE BOX",
+          "value": "Enforces Township survival rules, though his resolve fractures after Abby's death.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "CONTAGION",
+          "title": "MY BLOOD IS YOUR BLOOD",
+          "value": "Inherited Martin's worms in the dungeon and transferred them to slay a creature.",
+          "accent": "emerald",
+          "minSeason": 2
+        },
+        {
+          "label": "LEADERSHIP",
+          "title": "CHALLENGE OF WINTER",
+          "value": "Battles dwindling rations and creeping despair as the town's seasons turn cold.",
+          "accent": "gold",
+          "minSeason": 3
+        }
+      ],
     },
     {
       id: "choosing-day",
@@ -112,6 +142,36 @@ window.LORE_SHOWS.from = {
       intelValue: "Escaped via Lighthouse; Connected to Miranda",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["the-bottle-tree", "victor-kavanaugh", "the-boy-in-white"],
+      lens: [
+        {
+          "label": "EXCAVATION",
+          "title": "THE BASEMENT TUNNELS",
+          "value": "Dug beneath the Matthews house and uncovered the subterranean lair of the creatures.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "VISIONS",
+          "title": "ANGKHOOEY CHILDREN",
+          "value": "Haunted by pale, imprisoned children pleading for rescue inside the stone tower.",
+          "accent": "emerald",
+          "minSeason": 2
+        },
+        {
+          "label": "BREACH",
+          "title": "CAMDEN, MAINE",
+          "value": "Ejected from the lighthouse into the outside world—before being pulled right back in.",
+          "accent": "gold",
+          "minSeason": 3
+        },
+        {
+          "label": "REVELATION",
+          "title": "SOUL MEMORY",
+          "value": "Uncovers a shared past life in the Township alongside Jade Herrera.",
+          "accent": "emerald",
+          "minSeason": 3
+        }
+      ],
     },
     {
       id: "jade-herrera",
@@ -134,6 +194,29 @@ window.LORE_SHOWS.from = {
       intelValue: "Decoded the Bottle Tree Musical Scale",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["the-bottle-tree", "tabitha-matthews", "victor-kavanaugh"],
+      lens: [
+        {
+          "label": "OBSESSION",
+          "title": "THE THREE-ROOT SYMBOL",
+          "value": "Decodes the repeating rune seen in Christopher's journal and the tunnel ceiling.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "INVESTIGATION",
+          "title": "RADIO TOWER & BOTTLES",
+          "value": "Engineered the Colony House radio array and cracked the Bottle Tree's musical cipher.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "REVELATION",
+          "title": "CHRISTOPHER'S ECHO",
+          "value": "Realizes his visions trace back to an earlier incarnation who tried to save the children.",
+          "accent": "crimson",
+          "minSeason": 3
+        }
+      ],
     },
     {
       id: "victor-kavanaugh",
@@ -156,6 +239,36 @@ window.LORE_SHOWS.from = {
       intelValue: "Peach Truck Maps & Childhood Drawings",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["farway-trees", "the-boy-in-white", "tabitha-matthews"],
+      lens: [
+        {
+          "label": "LONGEVITY",
+          "title": "FIRST SURVIVOR",
+          "value": "Endured decades alone in the Township after the original massacre in his childhood.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "ARCHIVE",
+          "title": "CRAYON DRAWINGS",
+          "value": "Maps shifting trees, Farway portals, and buried memories across hundreds of sketches.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "CONFIDANT",
+          "title": "THE BOY IN WHITE",
+          "value": "Guided through survival by the elusive child apparition when no one else survived.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "TRAUMA",
+          "title": "JASPER THE DOLL",
+          "value": "Recovers repressed memories of Miranda and Christopher from the night the town fell.",
+          "accent": "crimson",
+          "minSeason": 3
+        }
+      ],
     },
     {
       id: "donna-raines",
@@ -200,6 +313,29 @@ window.LORE_SHOWS.from = {
       intelValue: "Must Hang Indoors; Doors & Windows Sealed",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["boyd-stevens", "nocturnal-creatures"],
+      lens: [
+        {
+          "label": "INSCRIPTION",
+          "title": "TREE & SUN RUNES",
+          "value": "Twelve carved river stones etched with twin figures beneath a sun and moon.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "PROTOCOL",
+          "title": "SEALED THRESHOLDS",
+          "value": "Must hang inside an enclosed structure with all doors and windows shut to repel creatures.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "VULNERABILITY",
+          "title": "INVITATION & TRICKERY",
+          "value": "Protection fails instantly if a resident opens a window or invites a creature inside.",
+          "accent": "crimson",
+          "minSeason": 1
+        }
+      ],
     },
     {
       id: "nocturnal-creatures",
@@ -308,5 +444,484 @@ window.LORE_SHOWS.from = {
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["jade-herrera", "tabitha-matthews", "farway-trees"],
     },
+  ],
+  seasons: [
+    {
+      "season": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Long Day's Journey Into Night",
+          "airdate": "2022-02-20",
+          "summary": "The Matthews family RV is detoured by a fallen tree into a cursed town with no exit. As night falls, Boyd Stevens races to shelter the newcomers before smiling nocturnal creatures emerge.",
+          "dossiers": [
+            "boyd-stevens",
+            "nocturnal-creatures",
+            "the-talismans"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "The Way Things Are Now",
+          "airdate": "2022-02-20",
+          "summary": "At Colony House, Tabitha and Julie confront the strict rules of survival after dark. In the wrecked RV, Boyd and Kristi treat Ethan's wound while the creatures test their talisman seal.",
+          "dossiers": [
+            "donna-raines",
+            "the-talismans",
+            "nocturnal-creatures",
+            "tabitha-matthews"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "Choosing Day",
+          "airdate": "2022-02-20",
+          "summary": "The Matthews family faces Choosing Day to decide between Township and Colony House. Jade refuses to believe the town is real, while Boyd enforces a grim punishment.",
+          "dossiers": [
+            "choosing-day",
+            "boyd-stevens",
+            "jade-herrera",
+            "donna-raines"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "A Rock and a Farway",
+          "airdate": "2022-02-27",
+          "summary": "Ethan follows Victor into the woods and learns about the mysterious Farway Trees. Father Khatri urges Boyd to lead, while Jade begins seeing impossible visions.",
+          "dossiers": [
+            "victor-kavanaugh",
+            "farway-trees",
+            "boyd-stevens",
+            "jade-herrera"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Silhouettes",
+          "airdate": "2022-03-06",
+          "summary": "Jim and Tabitha investigate the town's impossible geometry for a way home. Jade obsesses over a recurring symbol as Boyd seeks answers beyond the treeline.",
+          "dossiers": [
+            "jade-herrera",
+            "tabitha-matthews",
+            "boyd-stevens"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "Book 74",
+          "airdate": "2022-03-13",
+          "summary": "Boyd prepares an expedition into the deep forest, sparking tension with Kenny. Jade recruits Jim for an electrical experiment while Tabitha discovers something unsettling beneath her basement.",
+          "dossiers": [
+            "boyd-stevens",
+            "jade-herrera",
+            "tabitha-matthews"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "All Good Things...",
+          "airdate": "2022-03-20",
+          "summary": "Colony House celebrates the one-year anniversary of Fatima's arrival—until a creature tricks a resident into opening a window, turning the sanctuary into a slaughterhouse.",
+          "dossiers": [
+            "donna-raines",
+            "nocturnal-creatures",
+            "the-talismans",
+            "victor-kavanaugh"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "Broken Windows, Open Doors",
+          "airdate": "2022-03-27",
+          "summary": "Reeling from the Colony House breach, Jim rallies survivors to construct a radio tower on the roof. Boyd resolves to venture into the forest with Sara to find where the creatures sleep.",
+          "dossiers": [
+            "boyd-stevens",
+            "donna-raines",
+            "nocturnal-creatures"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "Into the Woods",
+          "airdate": "2022-04-03",
+          "summary": "Boyd and Sara push deeper into the forest than anyone has gone, encountering spider-webbed ruins and an unseen force dragging their tent. Back in town, the radio tower nears completion.",
+          "dossiers": [
+            "boyd-stevens",
+            "the-boy-in-white",
+            "farway-trees"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "Oh, the Places We'll Go",
+          "airdate": "2022-04-10",
+          "summary": "Jim's radio tower reaches an ominous voice that knows Tabitha is digging. Beneath the Matthews house, Tabitha falls into the creatures' subterranean tunnels and meets Victor.",
+          "dossiers": [
+            "tabitha-matthews",
+            "victor-kavanaugh",
+            "nocturnal-creatures",
+            "boyd-stevens"
+          ]
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "title": "Season 2",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Strangers in a Strange Land",
+          "airdate": "2023-04-23",
+          "summary": "A full coach bus of unwitting travelers arrives in town just as dusk falls, straining Donna and Kenny's control. Underground, Victor guides Tabitha through the creatures' sleeping labyrinth.",
+          "dossiers": [
+            "donna-raines",
+            "victor-kavanaugh",
+            "tabitha-matthews",
+            "nocturnal-creatures"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "The Kindness of Strangers",
+          "airdate": "2023-04-30",
+          "summary": "Trapped in the diner overnight, residents and bus newcomers endure the creatures' siege until dawn. Meanwhile, Boyd is trapped in a stone chimney and pulled up by a chained prisoner named Martin.",
+          "dossiers": [
+            "boyd-stevens",
+            "music-box-curse",
+            "donna-raines",
+            "nocturnal-creatures"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "Tether",
+          "airdate": "2023-05-07",
+          "summary": "Boyd escapes the vanished ruins carrying strange worms beneath his skin. In the woods, Kenny and Ellis make a horrifying discovery near the bar.",
+          "dossiers": [
+            "boyd-stevens",
+            "music-box-curse",
+            "victor-kavanaugh"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "This Way Gone",
+          "airdate": "2023-05-14",
+          "summary": "As Boyd's blood condition worsens, Sara's quiet return to town ignites outrage. Jim shares a disturbing suspicion that the town is an engineered experiment.",
+          "dossiers": [
+            "boyd-stevens",
+            "donna-raines",
+            "jade-herrera"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Lullaby",
+          "airdate": "2023-05-21",
+          "summary": "Victor and Jade strike an uneasy bargain to uncover the origin of the three-root symbol. Residents confront Sara over the deaths she caused.",
+          "dossiers": [
+            "victor-kavanaugh",
+            "jade-herrera",
+            "boyd-stevens"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "Pas de Deux",
+          "airdate": "2023-05-28",
+          "summary": "Fears of a food shortage spark panic at Colony House. At the clinic, Boyd transfers his blood-borne curse into the creature Smiley—killing it for the first time.",
+          "dossiers": [
+            "boyd-stevens",
+            "nocturnal-creatures",
+            "donna-raines"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "Belly of the Beast",
+          "airdate": "2023-06-04",
+          "summary": "Boyd and Kristi perform an autopsy on the slain creature to learn what fuels them. Meanwhile, a phantom music box melody begins haunting survivors in their waking dreams.",
+          "dossiers": [
+            "boyd-stevens",
+            "nocturnal-creatures",
+            "music-box-curse"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "Forest for the Trees",
+          "airdate": "2023-06-11",
+          "summary": "The music box curse strikes in sleep, threatening to claim three chosen victims if Boyd cannot break the cycle. Jade traces the symbol into the dark tunnels.",
+          "dossiers": [
+            "music-box-curse",
+            "boyd-stevens",
+            "jade-herrera"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "Ball of Magic Fire",
+          "airdate": "2023-06-18",
+          "summary": "Terrified residents refuse to sleep as the cicada-borne music box terrorizes the town. Boyd races to decipher how to destroy the entity before it claims Julie, Marielle, and Randall.",
+          "dossiers": [
+            "music-box-curse",
+            "boyd-stevens",
+            "donna-raines"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "Once Upon a Time...",
+          "airdate": "2023-06-25",
+          "summary": "Boyd shatters the music box inside the ruined dungeon, freeing the town from the cicada curse. At the lighthouse, the Boy in White pushes Tabitha from the tower—and she wakes up in a Maine hospital.",
+          "dossiers": [
+            "music-box-curse",
+            "boyd-stevens",
+            "tabitha-matthews",
+            "the-boy-in-white"
+          ]
+        }
+      ]
+    },
+    {
+      "season": 3,
+      "title": "Season 3",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Shatter",
+          "airdate": "2024-09-22",
+          "summary": "Winter descends on the Township for the first time in memory, spoiling crops and testing Boyd's leadership. The creatures turn psychological, using livestock to lure Boyd into a cruel trap.",
+          "dossiers": [
+            "boyd-stevens",
+            "donna-raines",
+            "nocturnal-creatures"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "When We Go",
+          "airdate": "2024-09-29",
+          "summary": "The town mourns a devastating loss as Fatima's pregnancy takes an alarming turn. In Camden, Maine, Tabitha meets Victor's father Henry and discovers Miranda's paintings.",
+          "dossiers": [
+            "boyd-stevens",
+            "tabitha-matthews",
+            "victor-kavanaugh",
+            "the-bottle-tree"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "Mouse Trap",
+          "airdate": "2024-10-06",
+          "summary": "Kenny leads a foraging party to an abandoned lakeside settlement with strange totems. In Maine, Tabitha sees a replica of the Bottle Tree just before an ambulance crash pulls her back.",
+          "dossiers": [
+            "tabitha-matthews",
+            "the-bottle-tree",
+            "boyd-stevens"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "There and Back Again",
+          "airdate": "2024-10-13",
+          "summary": "An ambulance carrying Tabitha and Henry arrives in the Township at dusk, forcing Boyd into an agonizing choice on the road. Victor confronts buried memories of his past.",
+          "dossiers": [
+            "tabitha-matthews",
+            "boyd-stevens",
+            "victor-kavanaugh",
+            "nocturnal-creatures"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "The Light of Day",
+          "airdate": "2024-10-20",
+          "summary": "Victor faces painful relics from the original town massacre. Residents question Boyd's judgment after the ambulance ambush, while Tabitha shares what she saw in the outside world.",
+          "dossiers": [
+            "victor-kavanaugh",
+            "boyd-stevens",
+            "tabitha-matthews"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "Scar Tissue",
+          "airdate": "2024-10-27",
+          "summary": "Fatima's cravings grow darker as she and Ellis hide the truth of her condition. Tensions fracture the Matthews home while Jade studies the numbered notes inside the Bottle Tree.",
+          "dossiers": [
+            "the-bottle-tree",
+            "jade-herrera",
+            "boyd-stevens"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "These Fragile Lives",
+          "airdate": "2024-11-03",
+          "summary": "Jade follows clues from the Bottle Tree into the woods, while Julie and Randall investigate the stone ruins. Suspicion mounts around Fatima after a sudden tragedy at Colony House.",
+          "dossiers": [
+            "the-bottle-tree",
+            "jade-herrera",
+            "donna-raines"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "Thresholds",
+          "airdate": "2024-11-10",
+          "summary": "Accusations fly in the aftermath of Tillie's death as Victor recovers memories of Jasper the doll. Julie slips through time inside the ruins and witnesses Boyd's past.",
+          "dossiers": [
+            "victor-kavanaugh",
+            "donna-raines",
+            "boyd-stevens"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "Revelations, Chapter One",
+          "airdate": "2024-11-17",
+          "summary": "The entire town searches desperately when Fatima vanishes into the woods. Victor reveals the grim truth behind the Angkhooey children.",
+          "dossiers": [
+            "boyd-stevens",
+            "victor-kavanaugh",
+            "tabitha-matthews"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "Revelations, Chapter Two",
+          "airdate": "2024-11-24",
+          "summary": "Jade plays the Bottle Tree's hidden melody on his violin, unlocking his and Tabitha's shared past lives—as Smiley is reborn beneath the cellar and a yellow-suited stranger slays Jim.",
+          "dossiers": [
+            "the-bottle-tree",
+            "jade-herrera",
+            "tabitha-matthews",
+            "nocturnal-creatures"
+          ]
+        }
+      ]
+    },
+    {
+      "season": 4,
+      "title": "Season 4",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "The Arrival",
+          "airdate": "2026-04-19",
+          "summary": "A sudden newcomer throws the Township into chaos as Jade and Tabitha reel from their Bottle Tree revelation. Boyd confronts the terrifying reality of Smiley's rebirth.",
+          "dossiers": [
+            "boyd-stevens",
+            "jade-herrera",
+            "tabitha-matthews",
+            "nocturnal-creatures"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "Fray",
+          "airdate": "2026-04-26",
+          "summary": "A gruesome discovery rocks the town while Jade and Tabitha struggle with the weight of their shared memory. Boyd tries to hold the community together against rising panic.",
+          "dossiers": [
+            "jade-herrera",
+            "tabitha-matthews",
+            "boyd-stevens"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "Merrily We Go",
+          "airdate": "2026-05-03",
+          "summary": "Boyd intervenes to keep Acosta from spiraling as Julie probes her time-slipping abilities. Tabitha takes a desperate gamble while Victor and Ethan search for answers.",
+          "dossiers": [
+            "boyd-stevens",
+            "tabitha-matthews",
+            "victor-kavanaugh"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "Of Myths and Monsters",
+          "airdate": "2026-05-10",
+          "summary": "An ominous discovery puts Boyd's circle on high alert. Julie tries to harness her temporal slips as the voices in Sara's head return.",
+          "dossiers": [
+            "boyd-stevens",
+            "farway-trees",
+            "the-boy-in-white"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "What a Long Strange Trip It's Been",
+          "airdate": "2026-05-17",
+          "summary": "Boyd and Jade embark on a mind-bending search for answers in the forest, while a supply run to the lakeside settlement takes a chilling turn.",
+          "dossiers": [
+            "boyd-stevens",
+            "jade-herrera",
+            "nocturnal-creatures"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "The Heart Is a Lonely Hunter",
+          "airdate": "2026-05-31",
+          "summary": "Boyd and Jade clash over whether to trust the fragments inside Jade's mind. Disturbing news from the settlement reaches the Township.",
+          "dossiers": [
+            "boyd-stevens",
+            "jade-herrera",
+            "donna-raines"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "Best Laid Plans",
+          "airdate": "2026-06-07",
+          "summary": "As Tabitha and Jade's tangled history comes into focus, another resident unravels. Boyd prepares to test a dangerous theory against the town's rules.",
+          "dossiers": [
+            "tabitha-matthews",
+            "jade-herrera",
+            "boyd-stevens"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "Heavy Is the Head",
+          "airdate": "2026-06-14",
+          "summary": "A high-stakes escape plan takes shape as Boyd weighs how much he is willing to risk to lead everyone home. Victor helps Tabitha and Ethan brace for fallout.",
+          "dossiers": [
+            "boyd-stevens",
+            "victor-kavanaugh",
+            "tabitha-matthews"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "The Calm Before",
+          "airdate": "2026-06-21",
+          "summary": "The Township stands at an unprecedented crossroads as Boyd sets a daring, dangerous plan in motion.",
+          "dossiers": [
+            "boyd-stevens",
+            "donna-raines",
+            "the-talismans"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "If a Tree Falls in the Forest...",
+          "airdate": "2026-06-28",
+          "summary": "Boyd's quest to lead the survivors home reaches a terrifying breaking point, forever altering the fate of the Township.",
+          "dossiers": [
+            "boyd-stevens",
+            "tabitha-matthews",
+            "the-bottle-tree",
+            "nocturnal-creatures"
+          ]
+        }
+      ]
+    }
   ],
 };

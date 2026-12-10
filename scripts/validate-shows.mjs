@@ -1,0 +1,330 @@
+#!/usr/bin/env node
+/**
+ * Validates all shows/*.js and themes.css against AGENTS.md rules,
+ * including dossier integrity, image existence, theme definitions,
+ * LENS cards, seasons/episodes references, and real-world/actor leak checks.
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+import vm from "node:vm";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, "..");
+
+const VALID_ACCENTS = new Set(["emerald", "crimson", "gold"]);
+const REQUIRED_THEME_VARS = [
+  "--bg-void",
+  "--accent-red",
+  "--accent-red-glow",
+  "--accent-primary",
+  "--accent-primary-glow",
+  "--accent-gold",
+  "--accent-gold-glow",
+];
+
+// Common real-world / actor / production leak patterns (case-insensitive)
+const LEAK_PATTERNS = [
+  /\bplayed by\b/i,
+  /\bportrayed by\b/i,
+  /\bstarring\b/i,
+  /\bactor\b/i,
+  /\bactress\b/i,
+  /\bcast member\b/i,
+  /\bshowrunner\b/i,
+  /\bdirected by\b/i,
+  /\bwritten by\b/i,
+  /\bscreenwriter\b/i,
+  /\bcinematograph/i,
+  /\bbehind[- ]the[- ]scenes\b/i,
+  /\bfilming\b/i,
+  /\bpost-production\b/i,
+  /\bbox office\b/i,
+  /\bemmy\b/i,
+  /\bgolden globe\b/i,
+  /\boscar\b/i,
+  /\bacademy award\b/i,
+  /\bmarvel studios\b/i,
+  /\bkevin feige\b/i,
+  /\bmelanie lynskey\b/i,
+  /\bchristina ricci\b/i,
+  /\bjuliette lewis\b/i,
+  /\btawny cypress\b/i,
+  /\bsophie nelisse\b/i,
+  /\bjasmin savoy\b/i,
+  /\bharold perrineau\b/i,
+  /\bkatalina sandino\b/i,
+  /\beion bailey\b/i,
+  /\bkatja herbers\b/i,
+  /\bmike colter\b/i,
+  /\bmichael emerson\b/i,
+  /\baasif mandvi\b/i,
+  /\bkristen bell\b/i,
+  /\bted danson\b/i,
+  /\bwilliam jackson harper\b/i,
+  /\bjameela jamil\b/i,
+  /\bmanny jacinto\b/i,
+  /\bd'arcy carden\b/i,
+  /\brobert downey\b/i,
+  /\bchris evans\b/i,
+  /\banthony mackie\b/i,
+  /\btom hiddleston\b/i,
+  /\bbenedict cumberbatch\b/i,
+  /\btom holland\b/i,
+  /\bpedro pascal\b/i,
+  /\bvanessa kirby\b/i,
+];
+
+function loadLoreData() {
+  const sandbox = { window: { LORE_SHOWS: {}, LORE_CATALOG: [] } };
+  vm.createContext(sandbox);
+
+  const registryPath = path.join(ROOT, "shows", "registry.js");
+  vm.runInContext(fs.readFileSync(registryPath, "utf8"), sandbox, { filename: "registry.js" });
+
+  for (const entry of sandbox.window.LORE_CATALOG) {
+    if (entry.isExternal) continue;
+    const showPath = path.join(ROOT, "shows", `${entry.id}.js`);
+    if (!fs.existsSync(showPath)) {
+      throw new Error(`Missing show file for registry entry "${entry.id}": ${showPath}`);
+    }
+    vm.runInContext(fs.readFileSync(showPath, "utf8"), sandbox, { filename: `${entry.id}.js` });
+  }
+
+  return sandbox.window;
+}
+
+function parseThemesCss() {
+  const css = fs.readFileSync(path.join(ROOT, "themes.css"), "utf8");
+  const themes = new Map();
+  const blockRegex = /html\[data-theme="([^"]+)"\]\s*\{([^}]*)\}/g;
+  let match;
+  while ((match = blockRegex.exec(css)) !== null) {
+    themes.set(match[1], match[2]);
+  }
+  return themes;
+}
+
+function checkImageExists(relPath, context, errors) {
+  if (!relPath || typeof relPath !== "string") {
+    errors.push(`${context}: missing image path`);
+    return;
+  }
+  if (/^https?:\/\//i.test(relPath)) {
+    errors.push(`${context}: external image URL not allowed ("${relPath}")`);
+    return;
+  }
+  const fullPath = path.join(ROOT, relPath);
+  if (!fs.existsSync(fullPath)) {
+    errors.push(`${context}: image not found on disk ("${relPath}")`);
+  }
+}
+
+function checkLeaks(text, context, errors) {
+  if (!text || typeof text !== "string") return;
+  for (const rx of LEAK_PATTERNS) {
+    if (rx.test(text)) {
+      errors.push(`${context}: potential real-world/actor leak matching ${rx}`);
+    }
+  }
+}
+
+function validate() {
+  const errors = [];
+  const warnings = [];
+  const { LORE_CATALOG, LORE_SHOWS } = loadLoreData();
+  const themeBlocks = parseThemesCss();
+
+  for (const catEntry of LORE_CATALOG) {
+    if (catEntry.isExternal) continue;
+    const showId = catEntry.id;
+    const show = LORE_SHOWS[showId];
+    if (!show) {
+      errors.push(`[${showId}] Not registered on window.LORE_SHOWS["${showId}"]`);
+      continue;
+    }
+
+    // 1. Cover image
+    checkImageExists(show.coverImage, `[${showId}] coverImage`, errors);
+    checkImageExists(catEntry.coverImage, `[${showId}] registry.coverImage`, errors);
+
+    // 2. Themes
+    for (const theme of show.themes || []) {
+      const block = themeBlocks.get(theme.id);
+      if (!block) {
+        errors.push(`[${showId}] Theme "${theme.id}" missing in themes.css`);
+      } else {
+        for (const cssVar of REQUIRED_THEME_VARS) {
+          if (!block.includes(cssVar)) {
+            errors.push(`[${showId}] Theme "${theme.id}" missing ${cssVar} in themes.css`);
+          }
+        }
+      }
+    }
+
+    // 3. Categories & Icons
+    const categoryIds = new Set((show.categories || []).map((c) => c.id).filter((id) => id !== "all"));
+    const iconKeys = new Set(Object.keys(show.icons || {}));
+
+    // 4. Dossiers
+    const dossiers = show.dossiers || [];
+    const dossierIds = new Set();
+    for (const d of dossiers) {
+      if (!d.id) {
+        errors.push(`[${showId}] Dossier missing id`);
+        continue;
+      }
+      if (dossierIds.has(d.id)) {
+        errors.push(`[${showId}] Duplicate dossier id "${d.id}"`);
+      }
+      dossierIds.add(d.id);
+    }
+
+    let lensDossierCount = 0;
+
+    for (const d of dossiers) {
+      const ctx = `[${showId}:${d.id}]`;
+
+      if (!categoryIds.has(d.type)) {
+        errors.push(`${ctx} Invalid type "${d.type}" (valid: ${[...categoryIds].join(", ")})`);
+      }
+      if (!iconKeys.has(d.iconKey)) {
+        errors.push(`${ctx} Invalid iconKey "${d.iconKey}"`);
+      }
+      if (!VALID_ACCENTS.has(d.accent)) {
+        errors.push(`${ctx} Invalid accent "${d.accent}"`);
+      }
+      if (!Number.isInteger(d.minSeason) || d.minSeason < 1 || d.minSeason > 4) {
+        errors.push(`${ctx} Invalid minSeason "${d.minSeason}" (must be 1..4)`);
+      }
+
+      if (d.image !== undefined) {
+        checkImageExists(d.image, `${ctx} image`, errors);
+      }
+
+      for (const v of d.variants || []) {
+        if (v.image) checkImageExists(v.image, `${ctx} variant(${v.id}).image`, errors);
+        checkLeaks(v.summary, `${ctx} variant(${v.id}).summary`, errors);
+        checkLeaks(v.briefing, `${ctx} variant(${v.id}).briefing`, errors);
+      }
+
+      for (const conn of d.connections || []) {
+        if (!dossierIds.has(conn)) {
+          errors.push(`${ctx} Invalid connection "${conn}"`);
+        }
+      }
+
+      checkLeaks(d.title, `${ctx} title`, errors);
+      checkLeaks(d.subtitle, `${ctx} subtitle`, errors);
+      checkLeaks(d.summary, `${ctx} summary`, errors);
+      checkLeaks(d.briefing, `${ctx} briefing`, errors);
+      checkLeaks(d.intelValue, `${ctx} intelValue`, errors);
+
+      // LENS validation
+      if (d.lens !== undefined) {
+        if (!Array.isArray(d.lens) || d.lens.length < 3 || d.lens.length > 4) {
+          errors.push(`${ctx} lens must be an array of 3-4 cards (found ${Array.isArray(d.lens) ? d.lens.length : typeof d.lens})`);
+        } else {
+          lensDossierCount++;
+          d.lens.forEach((card, idx) => {
+            const lCtx = `${ctx} lens[${idx}]`;
+            if (!card.label || !card.title || !card.value) {
+              errors.push(`${lCtx} missing label, title, or value`);
+            }
+            if (!VALID_ACCENTS.has(card.accent)) {
+              errors.push(`${lCtx} invalid accent "${card.accent}"`);
+            }
+            if (!Number.isInteger(card.minSeason) || card.minSeason < 1 || card.minSeason > 4) {
+              errors.push(`${lCtx} invalid minSeason "${card.minSeason}"`);
+            }
+            checkLeaks(card.label, `${lCtx}.label`, errors);
+            checkLeaks(card.title, `${lCtx}.title`, errors);
+            checkLeaks(card.value, `${lCtx}.value`, errors);
+          });
+        }
+      }
+    }
+
+    if (lensDossierCount < 4) {
+      errors.push(`[${showId}] Expected at least 4 dossiers with lens arrays, found ${lensDossierCount}`);
+    }
+
+    // 5. Seasons & Episodes validation (for TV shows)
+    if (show.medium === "tv") {
+      if (!Array.isArray(show.seasons) || show.seasons.length === 0) {
+        errors.push(`[${showId}] TV show missing seasons array`);
+      } else {
+        const seenSeasons = new Set();
+        for (const sObj of show.seasons) {
+          const sCtx = `[${showId}:S${sObj.season}]`;
+          if (!Number.isInteger(sObj.season) || sObj.season < 1) {
+            errors.push(`${sCtx} Invalid season number`);
+          }
+          if (seenSeasons.has(sObj.season)) {
+            errors.push(`${sCtx} Duplicate season number`);
+          }
+          seenSeasons.add(sObj.season);
+
+          if (!Array.isArray(sObj.episodes) || sObj.episodes.length === 0) {
+            errors.push(`${sCtx} Missing or empty episodes array`);
+            continue;
+          }
+
+          const seenEps = new Set();
+          for (const ep of sObj.episodes) {
+            const eCtx = `${sCtx}E${String(ep.episode).padStart(2, "0")}`;
+            if (!Number.isInteger(ep.episode) || ep.episode < 1) {
+              errors.push(`${eCtx} Invalid episode number`);
+            }
+            if (seenEps.has(ep.episode)) {
+              errors.push(`${eCtx} Duplicate episode number`);
+            }
+            seenEps.add(ep.episode);
+
+            if (!ep.title || typeof ep.title !== "string") {
+              errors.push(`${eCtx} Missing episode title`);
+            }
+            if (!ep.airdate || !/^\d{4}-\d{2}-\d{2}$/.test(ep.airdate)) {
+              errors.push(`${eCtx} Invalid or missing airdate "${ep.airdate}"`);
+            }
+            if (!ep.summary || typeof ep.summary !== "string") {
+              errors.push(`${eCtx} Missing episode summary`);
+            } else {
+              checkLeaks(ep.summary, `${eCtx} summary`, errors);
+            }
+            if (!Array.isArray(ep.dossiers) || ep.dossiers.length === 0) {
+              errors.push(`${eCtx} Missing or empty dossiers reference array`);
+            } else {
+              for (const did of ep.dossiers) {
+                if (!dossierIds.has(did)) {
+                  errors.push(`${eCtx} Invalid dossier reference "${did}"`);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    const totalEps = (show.seasons || []).reduce((acc, s) => acc + (s.episodes ? s.episodes.length : 0), 0);
+    console.log(
+      `✓ ${showId.padEnd(20)} | dossiers: ${String(dossiers.length).padStart(2)} | lens: ${String(lensDossierCount).padStart(2)} | seasons: ${String((show.seasons || []).length).padStart(2)} | episodes: ${String(totalEps).padStart(3)}`
+    );
+  }
+
+  if (warnings.length > 0) {
+    console.warn("\nWarnings:");
+    for (const w of warnings) console.warn("  !", w);
+  }
+
+  if (errors.length > 0) {
+    console.error(`\nValidation FAILED with ${errors.length} error(s):`);
+    for (const e of errors) console.error("  ✗", e);
+    process.exit(1);
+  }
+
+  console.log("\nAll shows passed validation 100%!");
+}
+
+validate();
