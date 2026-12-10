@@ -3,6 +3,7 @@ window.LORE_SHOWS = window.LORE_SHOWS || {};
 window.LORE_SHOWS["avengers-doomsday"] = {
   id: "avengers-doomsday",
   medium: "film",
+  parentSeriesId: "mcu",
   title: "AVENGERS: DOOMSDAY",
   titleLeft: "AVENGERS ",
   titleRight: "DOOMSDAY",
