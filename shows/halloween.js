@@ -757,6 +757,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween",
           year: 1978,
           runtime: "91 min",
+          image: "images/halloween/films/halloween-1978.jpg",
           summary:
             "Fifteen years after murdering his sister on Halloween night, Michael Myers escapes Smith's Grove Sanitarium and stalks babysitter Laurie Strode across Haddonfield.",
           dossiers: ["halloween-1978", "michael-myers", "laurie-strode", "sam-loomis", "myers-house"],
@@ -766,6 +767,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween II",
           year: 1981,
           runtime: "92 min",
+          image: "images/halloween/films/halloween-2-1981.jpg",
           summary:
             "On the same Halloween night, Myers pursues a wounded Laurie Strode to Haddonfield Memorial Hospital as Dr. Loomis uncovers a hidden sibling bloodline.",
           dossiers: ["haddonfield-memorial", "laurie-strode", "sam-loomis", "michael-myers"],
@@ -775,6 +777,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween 4: The Return of Michael Myers",
           year: 1988,
           runtime: "88 min",
+          image: "images/halloween/films/halloween-4-1988.jpg",
           summary:
             "Awakening from a decade-long coma during an ambulance transfer, Myers returns to Haddonfield to hunt Laurie's orphaned young daughter, Jamie Lloyd.",
           dossiers: ["jamie-lloyd", "michael-myers", "sam-loomis", "smiths-grove"],
@@ -784,6 +787,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween 5: The Revenge of Michael Myers",
           year: 1989,
           runtime: "96 min",
+          image: "images/halloween/films/halloween-5-1989.jpg",
           summary:
             "A psychic link binds mute survivor Jamie Lloyd to her uncle as the mysterious Man in Black shadows Haddonfield and breaks Myers out of jail.",
           dossiers: ["jamie-lloyd", "cult-of-thorn", "myers-house", "sam-loomis"],
@@ -793,6 +797,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween: The Curse of Michael Myers",
           year: 1995,
           runtime: "87 min",
+          image: "images/halloween/films/halloween-6-1995.jpg",
           summary:
             "Six years after Jamie's abduction, adult Tommy Doyle and Dr. Loomis confront the Cult of Thorn beneath Smith's Grove to save Jamie's newborn son.",
           dossiers: ["cult-of-thorn", "tommy-doyle", "jamie-lloyd", "smiths-grove", "sam-loomis"],
@@ -808,6 +813,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween III: Season of the Witch",
           year: 1982,
           runtime: "98 min",
+          image: "images/halloween/films/halloween-3-1982.jpg",
           summary:
             "In a standalone world where the 1978 film exists only as a broadcast movie, Dr. Dan Challis uncovers Silver Shamrock's Stonehenge mask-sacrifice plot in Santa Mira.",
           dossiers: ["silver-shamrock"],
@@ -823,6 +829,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween H20: 20 Years Later",
           year: 1998,
           runtime: "86 min",
+          image: "images/halloween/films/halloween-h20-1998.jpg",
           summary:
             "Bypassing the Thorn era, Laurie Strode lives under the alias Keri Tate at a California boarding school until Michael Myers tracks her down twenty years after 1978.",
           dossiers: ["keri-tate-h20", "laurie-strode", "michael-myers", "haddonfield-memorial"],
@@ -832,6 +839,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween: Resurrection",
           year: 2002,
           runtime: "94 min",
+          image: "images/halloween/films/halloween-resurrection-2002.jpg",
           summary:
             "After eliminating Laurie at Grace Andersen Sanitarium, Myers returns to 45 Lampkin Lane during a live-streamed Dangertainment reality broadcast.",
           dossiers: ["dangertainment-house", "myers-house", "michael-myers", "laurie-strode"],
@@ -847,6 +855,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween",
           year: 2007,
           runtime: "109 min",
+          image: "images/halloween/films/halloween-2007.jpg",
           summary:
             "A standalone reimagining tracing young Michael Myers's violent childhood, seventeen years of mask-making at Smith's Grove, and his hunt for sister Laurie Strode.",
           dossiers: ["reboot-haddonfield", "michael-myers", "laurie-strode", "sam-loomis", "smiths-grove"],
@@ -856,6 +865,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween II",
           year: 2009,
           runtime: "105 min",
+          image: "images/halloween/films/halloween-2-2009.jpg",
           summary:
             "Haunted by visions of his mother and a white horse, a wandering Michael Myers returns to Haddonfield as Laurie Strode spirals under severe post-traumatic stress.",
           dossiers: ["reboot-haddonfield", "michael-myers", "laurie-strode", "sam-loomis"],
@@ -871,6 +881,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween",
           year: 2018,
           runtime: "106 min",
+          image: "images/halloween/films/halloween-2018.jpg",
           summary:
             "Erasing all prior sequels after 1978, Myers escapes a prisoner bus crash forty years later and collides with Laurie Strode, Karen, and Allyson at Laurie's fortified compound.",
           dossiers: ["halloween-1978", "laurie-strode", "karen-nelson", "allyson-nelson", "frank-hawkins"],
@@ -880,6 +891,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween Kills",
           year: 2021,
           runtime: "105 min",
+          image: "images/halloween/films/halloween-kills-2021.jpg",
           summary:
             "Surviving the compound fire, Myers carves through Haddonfield's firefighters and Tommy Doyle's vigilante mob to reach his childhood bedroom window.",
           dossiers: ["michael-myers", "myers-house", "tommy-doyle", "karen-nelson", "frank-hawkins"],
@@ -889,6 +901,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween Ends",
           year: 2022,
           runtime: "111 min",
+          image: "images/halloween/films/halloween-ends-2022.jpg",
           summary:
             "Four years after the 2018 massacre, outcast Corey Cunningham encounters a weakened Myers in the storm drains before Laurie and Allyson end The Shape forever.",
           dossiers: ["corey-cunningham", "allyson-nelson", "laurie-strode", "michael-myers"],
