@@ -593,6 +593,8 @@ window.LORE_SHOWS["the-good-place"] = {
     },
     {
       id: "doug-forcett",
+      image: "images/the-good-place/neighborhood-12358w.jpg",
+      imagePos: "center center",
       iconKey: "scales",
       type: "human",
       categoryLabel: "EARTH PROPHET // ACCOUNTING BENCHMARK",
@@ -636,6 +638,8 @@ window.LORE_SHOWS["the-good-place"] = {
     },
     {
       id: "bad-janet",
+      image: "images/the-good-place/janet.jpg",
+      imagePos: "center 12%",
       iconKey: "flame",
       type: "entity",
       categoryLabel: "BAD PLACE // INFORMATIONAL VESSEL",
@@ -679,6 +683,8 @@ window.LORE_SHOWS["the-good-place"] = {
     },
     {
       id: "derek-hostetler",
+      image: "images/the-good-place/the-final-door.jpg",
+      imagePos: "center center",
       iconKey: "cactus",
       type: "entity",
       categoryLabel: "MEDIUM PLACE // JANET CREATION",
@@ -722,6 +728,8 @@ window.LORE_SHOWS["the-good-place"] = {
     },
     {
       id: "trevor-demon",
+      image: "images/the-good-place/shawn.jpg",
+      imagePos: "center 12%",
       iconKey: "bowtie",
       type: "entity",
       categoryLabel: "BAD PLACE // SABOTEUR",

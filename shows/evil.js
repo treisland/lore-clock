@@ -515,6 +515,8 @@ window.LORE_SHOWS.evil = {
     },
     {
       id: "the-entity",
+      image: "images/evil/assessor-program.jpg",
+      imagePos: "center center",
       iconKey: "cross",
       type: "investigator",
       categoryLabel: "VATICAN INTELLIGENCE",
@@ -558,6 +560,8 @@ window.LORE_SHOWS.evil = {
     },
     {
       id: "grace-ling",
+      image: "images/evil/sigil-map.jpg",
+      imagePos: "center center",
       iconKey: "cross",
       type: "case",
       categoryLabel: "PROPHETIC WITNESS",
@@ -601,6 +605,8 @@ window.LORE_SHOWS.evil = {
     },
     {
       id: "lexis-bouchard",
+      image: "images/evil/lexis-bouchard.jpg",
+      imagePos: "center 12%",
       iconKey: "horn",
       type: "investigator",
       categoryLabel: "BOUCHARD HOUSEHOLD // RSM",
@@ -644,6 +650,8 @@ window.LORE_SHOWS.evil = {
     },
     {
       id: "timothy-antichrist",
+      image: "images/evil/rsm-fertility.jpg",
+      imagePos: "center center",
       iconKey: "flask",
       type: "antagonist",
       categoryLabel: "THE SIXTY // PROJECT TIMOTHY",

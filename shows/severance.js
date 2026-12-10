@@ -50,8 +50,8 @@ window.LORE_SHOWS.severance = {
   dossiers: [
     {
       id: "mark-scout",
-      image: "images/severance/cover.jpg",
-      imagePos: "center center",
+      image: "images/severance/mark-scout.jpg",
+      imagePos: "center 12%",
       iconKey: "badge",
       type: "refiner",
       categoryLabel: "PERSONNEL DOSSIER",
@@ -102,8 +102,8 @@ window.LORE_SHOWS.severance = {
     },
     {
       id: "helly-riggs",
-      image: "images/severance/cover.jpg",
-      imagePos: "center center",
+      image: "images/severance/helly-riggs.jpg",
+      imagePos: "center 12%",
       iconKey: "chip",
       type: "refiner",
       categoryLabel: "PERSONNEL DOSSIER",
@@ -206,8 +206,8 @@ window.LORE_SHOWS.severance = {
     },
     {
       id: "dylan-george",
-      image: "images/severance/cover.jpg",
-      imagePos: "center center",
+      image: "images/severance/dylan-george.jpg",
+      imagePos: "center 12%",
       iconKey: "terminal",
       type: "refiner",
       categoryLabel: "PERSONNEL DOSSIER",
@@ -303,8 +303,8 @@ window.LORE_SHOWS.severance = {
     },
     {
       id: "seth-milchick",
-      image: "images/severance/cover.jpg",
-      imagePos: "center center",
+      image: "images/severance/seth-milchick.jpg",
+      imagePos: "center 12%",
       iconKey: "handbook",
       type: "refiner",
       categoryLabel: "MANAGEMENT DOSSIER",

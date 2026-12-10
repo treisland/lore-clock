@@ -607,6 +607,8 @@ window.LORE_SHOWS.from = {
     },
     {
       id: "fatima-hassan",
+      image: "images/from/fatima-hassan.jpg",
+      imagePos: "center 12%",
       iconKey: "talisman",
       type: "townsperson",
       categoryLabel: "TOWNSPERSON DOSSIER",
@@ -650,6 +652,8 @@ window.LORE_SHOWS.from = {
     },
     {
       id: "sara-myers",
+      image: "images/from/sara-myers.jpg",
+      imagePos: "center 12%",
       iconKey: "symbol",
       type: "townsperson",
       categoryLabel: "TOWNSPERSON DOSSIER",
@@ -693,6 +697,8 @@ window.LORE_SHOWS.from = {
     },
     {
       id: "angkhooey-children",
+      image: "images/from/nocturnal-creatures.jpg",
+      imagePos: "center center",
       iconKey: "lighthouse",
       type: "mystery",
       categoryLabel: "MYSTERY & ORIGIN",
@@ -736,6 +742,8 @@ window.LORE_SHOWS.from = {
     },
     {
       id: "man-in-yellow",
+      image: "images/from/the-boy-in-white.jpg",
+      imagePos: "center 12%",
       iconKey: "creature",
       type: "mystery",
       categoryLabel: "MYSTERY & ENTITY",

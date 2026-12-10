@@ -50,8 +50,8 @@ window.LORE_SHOWS["for-all-mankind"] = {
   dossiers: [
     {
       id: "ed-baldwin",
-      image: "images/for-all-mankind/cover.jpg",
-      imagePos: "center center",
+      image: "images/for-all-mankind/ed-baldwin.jpg",
+      imagePos: "center 12%",
       iconKey: "capsule",
       type: "astronaut",
       categoryLabel: "ASTRONAUT DOSSIER // APOLLO – MARS",
@@ -102,8 +102,8 @@ window.LORE_SHOWS["for-all-mankind"] = {
     },
     {
       id: "margo-madison",
-      image: "images/for-all-mankind/cover.jpg",
-      imagePos: "center center",
+      image: "images/for-all-mankind/margo-madison.jpg",
+      imagePos: "center 12%",
       iconKey: "radar",
       type: "astronaut",
       categoryLabel: "DIRECTOR DOSSIER // MISSION CONTROL",
@@ -147,8 +147,8 @@ window.LORE_SHOWS["for-all-mankind"] = {
     },
     {
       id: "danielle-poole",
-      image: "images/for-all-mankind/cover.jpg",
-      imagePos: "center center",
+      image: "images/for-all-mankind/danielle-poole.jpg",
+      imagePos: "center 12%",
       iconKey: "flag",
       type: "astronaut",
       categoryLabel: "ASTRONAUT DOSSIER // COMMANDER",
@@ -192,8 +192,8 @@ window.LORE_SHOWS["for-all-mankind"] = {
     },
     {
       id: "aleida-rosales",
-      image: "images/for-all-mankind/cover.jpg",
-      imagePos: "center center",
+      image: "images/for-all-mankind/aleida-rosales.jpg",
+      imagePos: "center 12%",
       iconKey: "rocket",
       type: "astronaut",
       categoryLabel: "ENGINEER DOSSIER // FLIGHT DYNAMICS",
@@ -237,8 +237,8 @@ window.LORE_SHOWS["for-all-mankind"] = {
     },
     {
       id: "ellen-waverly",
-      image: "images/for-all-mankind/cover.jpg",
-      imagePos: "center center",
+      image: "images/for-all-mankind/ellen-waverly.jpg",
+      imagePos: "center 12%",
       iconKey: "flag",
       type: "astronaut",
       categoryLabel: "LEADERSHIP DOSSIER // POTUS",
@@ -327,8 +327,8 @@ window.LORE_SHOWS["for-all-mankind"] = {
     },
     {
       id: "kelly-baldwin",
-      image: "images/for-all-mankind/cover.jpg",
-      imagePos: "center center",
+      image: "images/for-all-mankind/kelly-baldwin.jpg",
+      imagePos: "center 12%",
       iconKey: "planet",
       type: "astronaut",
       categoryLabel: "SCIENTIST DOSSIER // ASTROBIOLOGY",
@@ -372,8 +372,8 @@ window.LORE_SHOWS["for-all-mankind"] = {
     },
     {
       id: "tracy-and-gordo-stevens",
-      image: "images/for-all-mankind/cover.jpg",
-      imagePos: "center center",
+      image: "images/for-all-mankind/gordo-stevens.jpg",
+      imagePos: "center 12%",
       iconKey: "atom",
       type: "astronaut",
       categoryLabel: "HERO DOSSIER // JAMESTOWN",

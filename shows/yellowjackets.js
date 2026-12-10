@@ -835,6 +835,8 @@ window.LORE_SHOWS.yellowjackets = {
     },
     {
       id: "jackie-taylor",
+      image: "images/yellowjackets/jackie-taylor.jpg",
+      imagePos: "center 12%",
       iconKey: "queen",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER // FALLEN",
@@ -878,6 +880,8 @@ window.LORE_SHOWS.yellowjackets = {
     },
     {
       id: "coach-ben-scott",
+      image: "images/yellowjackets/coach-ben-scott.jpg",
+      imagePos: "center 12%",
       iconKey: "cabin",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER // DISSENTER",
@@ -921,6 +925,8 @@ window.LORE_SHOWS.yellowjackets = {
     },
     {
       id: "travis-martinez",
+      image: "images/yellowjackets/travis-martinez.jpg",
+      imagePos: "center 12%",
       iconKey: "antler",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER // FALLEN",
@@ -964,6 +970,8 @@ window.LORE_SHOWS.yellowjackets = {
     },
     {
       id: "callie-sadecki",
+      image: "images/yellowjackets/yellowjackets-title.jpg",
+      imagePos: "center center",
       iconKey: "journal",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER // NEXT GENERATION",

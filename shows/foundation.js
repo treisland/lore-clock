@@ -102,8 +102,8 @@ window.LORE_SHOWS.foundation = {
     },
     {
       id: "gaal-dornick",
-      image: "images/foundation/cover.jpg",
-      imagePos: "center center",
+      image: "images/foundation/gaal-dornick.jpg",
+      imagePos: "center 12%",
       iconKey: "mind",
       type: "figure",
       categoryLabel: "ARCHITECT DOSSIER // SECOND FOUNDATION",
@@ -192,8 +192,8 @@ window.LORE_SHOWS.foundation = {
     },
     {
       id: "brother-day-cleon",
-      image: "images/foundation/cover.jpg",
-      imagePos: "center center",
+      image: "images/foundation/brother-day.jpg",
+      imagePos: "center 12%",
       iconKey: "crown",
       type: "figure",
       categoryLabel: "IMPERIAL DOSSIER // GENETIC DYNASTY",
@@ -237,8 +237,8 @@ window.LORE_SHOWS.foundation = {
     },
     {
       id: "demerzel",
-      image: "images/foundation/cover.jpg",
-      imagePos: "center center",
+      image: "images/foundation/demerzel.jpg",
+      imagePos: "center 12%",
       iconKey: "android",
       type: "figure",
       categoryLabel: "IMPERIAL DOSSIER // POSITRONIC",

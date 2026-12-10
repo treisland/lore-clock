@@ -50,8 +50,8 @@ window.LORE_SHOWS["the-last-of-us"] = {
   dossiers: [
     {
       id: "joel-miller",
-      image: "images/the-last-of-us/cover.jpg",
-      imagePos: "center center",
+      image: "images/the-last-of-us/joel-miller.jpg",
+      imagePos: "center 12%",
       iconKey: "guitar",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER",
@@ -102,8 +102,8 @@ window.LORE_SHOWS["the-last-of-us"] = {
     },
     {
       id: "ellie-williams",
-      image: "images/the-last-of-us/cover.jpg",
-      imagePos: "center center",
+      image: "images/the-last-of-us/ellie-williams.jpg",
+      imagePos: "center 12%",
       iconKey: "knife",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER",
@@ -154,8 +154,8 @@ window.LORE_SHOWS["the-last-of-us"] = {
     },
     {
       id: "tommy-miller",
-      image: "images/the-last-of-us/cover.jpg",
-      imagePos: "center center",
+      image: "images/the-last-of-us/tommy-miller.jpg",
+      imagePos: "center 12%",
       iconKey: "shield",
       type: "survivor",
       categoryLabel: "SURVIVOR DOSSIER",

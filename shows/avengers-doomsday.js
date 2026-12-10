@@ -247,6 +247,8 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "loki-god-of-stories",
+      image: "images/avengers-doomsday/sacred_timeline_shatter_1796778531543.jpg",
+      imagePos: "center center",
       imagePos: "center 12%",
       iconKey: "loki",
       type: "character",
@@ -528,6 +530,8 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "thor-odinson",
+      image: "images/avengers-doomsday/captain-marvel-breach.webp",
+      imagePos: "center 15%",
       imagePos: "center 12%",
       iconKey: "mjolnir",
       type: "character",
@@ -574,6 +578,8 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "tva-anchor-crisis",
+      image: "images/avengers-doomsday/tva-anchor-crisis.jpg",
+      imagePos: "center center",
       imagePos: "center center",
       iconKey: "hourglass",
       type: "event",
@@ -620,6 +626,8 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "spiderman-peter",
+      image: "images/avengers-doomsday/spiderman-peter.jpg",
+      imagePos: "center 18%",
       imagePos: "center 12%",
       iconKey: "spider",
       type: "character",
@@ -713,6 +721,8 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "shuri-black-panther",
+      image: "images/avengers-doomsday/tiamut-adamantium.webp",
+      imagePos: "center center",
       imagePos: "center 12%",
       iconKey: "panther",
       type: "character",

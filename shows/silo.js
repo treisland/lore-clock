@@ -50,8 +50,8 @@ window.LORE_SHOWS.silo = {
   dossiers: [
     {
       id: "juliette-nichols",
-      image: "images/silo/cover.jpg",
-      imagePos: "center center",
+      image: "images/silo/juliette-nichols.jpg",
+      imagePos: "center 12%",
       iconKey: "gear",
       type: "resident",
       categoryLabel: "RESIDENT DOSSIER // MECHANICAL",
@@ -102,8 +102,8 @@ window.LORE_SHOWS.silo = {
     },
     {
       id: "bernard-holland",
-      image: "images/silo/cover.jpg",
-      imagePos: "center center",
+      image: "images/silo/bernard-holland.jpg",
+      imagePos: "center 12%",
       iconKey: "vault",
       type: "resident",
       categoryLabel: "RESIDENT DOSSIER // IT",
@@ -147,8 +147,8 @@ window.LORE_SHOWS.silo = {
     },
     {
       id: "robert-sims",
-      image: "images/silo/cover.jpg",
-      imagePos: "center center",
+      image: "images/silo/robert-sims.jpg",
+      imagePos: "center 12%",
       iconKey: "badge",
       type: "resident",
       categoryLabel: "RESIDENT DOSSIER // JUDICIAL",
@@ -237,8 +237,8 @@ window.LORE_SHOWS.silo = {
     },
     {
       id: "martha-walker",
-      image: "images/silo/cover.jpg",
-      imagePos: "center center",
+      image: "images/silo/martha-walker.jpg",
+      imagePos: "center 12%",
       iconKey: "gear",
       type: "resident",
       categoryLabel: "RESIDENT DOSSIER // MECHANICAL",
