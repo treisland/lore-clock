@@ -77,7 +77,7 @@ const LEAK_PATTERNS = [
 ];
 
 function loadLoreData() {
-  const sandbox = { window: { LORE_SHOWS: {}, LORE_CATALOG: [], LORE_PEOPLE: [] } };
+  const sandbox = { window: { LORE_SHOWS: {}, LORE_CATALOG: [], LORE_PEOPLE: [], LORE_FOLDERS: [] } };
   vm.createContext(sandbox);
 
   const peoplePath = path.join(ROOT, "shows", "people.js");
@@ -139,10 +139,35 @@ function checkLeaks(text, context, errors) {
 function validate() {
   const errors = [];
   const warnings = [];
-  const { LORE_CATALOG, LORE_SHOWS, LORE_PEOPLE } = loadLoreData();
+  const { LORE_CATALOG, LORE_SHOWS, LORE_PEOPLE, LORE_FOLDERS } = loadLoreData();
   const themeBlocks = parseThemesCss();
 
-  // 0. People registry validation
+  // 0a. Folders registry validation
+  const folderIds = new Set();
+  if (!Array.isArray(LORE_FOLDERS) || LORE_FOLDERS.length === 0) {
+    errors.push(`[folders] window.LORE_FOLDERS must be a non-empty array`);
+  } else {
+    for (const f of LORE_FOLDERS) {
+      if (!f || typeof f !== "object") {
+        errors.push(`[folders] Entry must be an object`);
+        continue;
+      }
+      if (!f.id || typeof f.id !== "string") {
+        errors.push(`[folders] Entry missing valid id`);
+        continue;
+      }
+      if (folderIds.has(f.id)) {
+        errors.push(`[folders] Duplicate folder id "${f.id}"`);
+      }
+      folderIds.add(f.id);
+      if (!f.label || typeof f.label !== "string") {
+        errors.push(`[folders:${f.id}] Missing valid label`);
+      }
+    }
+    console.log(`✓ folders              | entries: ${String(folderIds.size).padStart(3)}`);
+  }
+
+  // 0b. People registry validation
   const personIds = new Set();
   if (!Array.isArray(LORE_PEOPLE) || LORE_PEOPLE.length === 0) {
     errors.push(`[people] window.LORE_PEOPLE must be a non-empty array`);
@@ -181,6 +206,16 @@ function validate() {
   }
 
   for (const catEntry of LORE_CATALOG) {
+    if (!Array.isArray(catEntry.folders) || catEntry.folders.length === 0) {
+      errors.push(`[${catEntry.id}] Registry entry missing or empty folders array`);
+    } else {
+      for (const fid of catEntry.folders) {
+        if (typeof fid !== "string" || !folderIds.has(fid)) {
+          errors.push(`[${catEntry.id}] Invalid folder reference "${fid}" (not in window.LORE_FOLDERS)`);
+        }
+      }
+    }
+
     if (catEntry.isExternal) continue;
     const showId = catEntry.id;
     const show = LORE_SHOWS[showId];

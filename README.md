@@ -1,83 +1,69 @@
-# LORE-CLOCK // Multi-Show & Film Countdown Dossiers
+# LORE-CLOCK // Multi-Show, Film & Universe Dossier Hub
 
-An interactive, spoiler-safe countdown clock and dual-timeline dossier hub for mystery & lore-heavy TV series and films, powered by [`clock-engine`](https://github.com/treisland/clock-engine).
+An interactive, spoiler-safe countdown clock, conspiracy board, and dossier archive for mystery, sci-fi, horror, comedy, and lore-heavy TV series, films, and connected universes — powered by [`clock-engine`](https://github.com/treisland/clock-engine).
 
-**Live Site:** https://treisland.github.io/lore-clock/
-
-## Included Archives
-- **Yellowjackets** (`?show=yellowjackets`) — Season 4 countdown, WHS Varsity / Wilderness / Sunshine Honey themes, 1996 vs. Present Day dossiers, and Spoiler Guard.
-- **FROM** (`?show=from`) — Season 5 countdown, Township Day / Nightfall / Music Box themes, Township / Colony House / Forest dossiers, and Spoiler Guard.
-- **Avengers: Doomsday** (linked standalone film archive)
-
-## Features
-- **Show & Film Directory**: Quick-switch pills, live **Next Up** countdown digest strip, and searchable directory modal (`ALL`, `TV SERIES`, `FILMS`) with deep-linkable `?show=<id>&card=<id>` URLs.
-- **Compact HUD Mode**: Toggle `COMPACT HUD` to condense the countdown into a single strip and keep dossier cards above the fold.
-- **3D Focus-Zoom Carousel & Chronological Timeline**: Keyboard (`ArrowLeft`/`ArrowRight`, `Enter`, `/`, `?`, `Escape`) and mouse/touch-drag navigation.
-- **Spoiler Guard & Pinned Dossiers**: Filter out later-season spoilers (`Thru S1`–`Thru S3`, `All Seasons`) and star/pin favorite dossiers (`★ PINNED`).
+**Live Site:** https://treisland.github.io/lore-clock/  
+**Full Feature Guide:** [FEATURES.md](FEATURES.md)
 
 ---
 
-## Run Locally
+## Included Archives (15 Titles)
 
-### Option 1: Docker / Docker Compose
+### TV Series (`tv`)
+- **Yellowjackets** (`?show=yellowjackets`) — Season 4 countdown, 1996 vs. Present Day dual-timeline dossiers, 4 seasons / 39 episodes.
+- **FROM** (`?show=from`) — Season 5 countdown, Township / Colony House / Forest dossiers, 4 seasons / 40 episodes.
+- **Silo** (`?show=silo`) — Season 4 countdown, Silo 18 subterranean dossiers, 3 seasons / 30 episodes.
+- **Severance** (`?show=severance`) — Season 3 countdown, Lumon Severed Floor dossiers, 2 seasons / 19 episodes.
+- **The Last of Us** (`?show=the-last-of-us`) — Season 3 countdown, Outbreak Quarantine dossiers, 2 seasons / 16 episodes.
+- **Foundation** (`?show=foundation`) — Season 4 countdown, Psychohistory Galactic dossiers, 3 seasons / 30 episodes.
+- **For All Mankind** (`?show=for-all-mankind`) — Season 6 countdown, Alternate Space Race dossiers, 5 seasons / 50 episodes.
+- **Evil** (`?show=evil`) — Complete 4-season archive (50 episodes), Papal Assessor Casebook.
+- **The Good Place** (`?show=the-good-place`) — Complete 4-season archive (52 episodes), Neighborhood 12358W.
+- **The Fall and Rise of Reggie Dinkins** (`?show=reggie-dinkins`) — Season 2 countdown, Dinkins Comeback Documentary dossiers, 2 seasons / 20 episodes.
+
+### Films (`film`)
+- **Avengers: Doomsday** (`?show=avengers-doomsday`) — Live countdown & Post-Endgame tactical intelligence briefing (linked to `MCU`).
+- **Halloween (1978)** (`?show=halloween-1978`) — Standalone 1978 Haddonfield archive (linked to `Halloween`).
+- **Halloween III: Season of the Witch** (`?show=halloween-3-1982`) — Standalone Santa Mira / Silver Shamrock archive (linked to `Halloween`).
+
+### Universes & Series (`universe`)
+- **Marvel Cinematic Universe** (`?show=mcu`) — Connected Universe hub with 4 narrative threads, mixed-media Watch Guide (`FILM` & `TV SERIES`), and two-way linking to `Avengers: Doomsday`.
+- **Halloween** (`?show=halloween`) — 13-film Franchise Archive across 5 continuity branches (Thorn, Anthology, H20, Reboot, Blumhouse) with official theatrical posters and two-way links.
+
+---
+
+## Highlights
+- **Hub Home Storefront**: Filter by `ALL`, `TV SERIES`, `FILMS`, or `UNIVERSES & SERIES`; browse alphabetically sorted **Curated Genre Folders** (with collapsible `FOLDER SHELVES`); build **Custom User Watchlists** (`localStorage`); and track followed actors/creators in `FOLLOWING`.
+- **4 Exploration Modes**: **3D Carousel**, **Chronological Timeline**, **Conspiracy Board** (with `NETWORK`, `TIMELINE`, `COLUMNS`, and `RING` layouts + drag-to-rearrange persistence + continuity branch highlighting), and **Episodes / Watch Guide**.
+- **In-Universe Lens & 3D Card Flip**: Dive deeper with `Enter` into **In-Universe Lens** (`COMPACT | LIST | GRID`, `600ms` smooth card glide + Lens reveal), or press `R` / click the portrait corner badge to flip character dossiers 180° (`600ms`) to reveal their real-world actor, bio, and follow toggle.
+- **People, Credits & Search**: 193 indexed actors, directors, writers, and creators (`shows/people.js`), `CAST & CREW` modal, `⌘K` / `Ctrl+K` Command Palette (2-column grid), and in-app YouTube Trailer Theater.
+- **Spoiler Guard & Offline PWA**: Season/era-based redaction (`Thru S1`–`S3` or `All`), shareable `?show=...&card=...` links, and service worker offline caching (`sw.js`).
+
+---
+
+## Run Locally & Validate
+
+### Static Server
+```bash
+python3 -m http.server 8767
+# Open http://localhost:8767
+```
+
+### Docker
 ```bash
 docker compose up -d --build
 # Open http://localhost:8080
 ```
-Or build and run with `docker` directly:
-```bash
-docker build -t lore-clock .
-docker run -d -p 8080:80 --name lore-clock lore-clock
-```
 
-### Option 2: Any Static File Server
+### Validate All Show, People & Folder Data
 ```bash
-python -m http.server 8767
-# Open http://localhost:8767
+node scripts/validate-shows.mjs
 ```
 
 ---
 
-## Adding or Updating Cards
-
-Each show's cards live in its own file under `shows/` (for example, `shows/yellowjackets.js` or `shows/from.js`) inside the `dossiers` array.
-
-### Card Template
-```js
-{
-  id: "unique-kebab-id",
-  image: "images/<show>/unique-kebab-id.jpg",
-  imagePos: "center 12%", // "center 12%" for portraits, "center center" for scenes
-  iconKey: "symbol",      // Must match a key in the show's `icons` object
-  type: "mystery",        // Must match a category `id` in the show's `categories`
-  categoryLabel: "MYSTERY & ARTIFACT",
-  title: "CARD TITLE",
-  subtitle: "Short tagline // Sub-location",
-  era: "THE FOREST",      // Used for the Zone / Era dropdown filter
-  status: "UNSOLVED",
-  accent: "emerald",      // "emerald" | "crimson" | "gold"
-  minSeason: 1,           // 1, 2, 3, or 4 (controls Spoiler Guard redaction)
-  timelineDate: "SEASON 1 – PRESENT",
-  chronologyOrder: 4,     // Integer controlling order in TIMELINE view
-  summary: "1–2 sentence overview shown on the carousel card.",
-  briefing: "Longer in-universe lore paragraph shown in the modal.",
-  intelLabel: "KEY ARTIFACT",
-  intelValue: "Short highlight shown at the bottom of the card",
-  appearances: ["Season 1", "Season 2"],
-  connections: ["other-card-id"], // Clickable jump chips in the modal
-}
-```
-
-### Field Guidelines
-- **Spoiler-Free Lore**: Keep all text strictly in-universe—avoid real-world actor names, casting news, or unreleased leaks.
-- **`imagePos`**: Use `"center 12%"` for character portraits so faces aren't cropped, and `"center center"` for landscapes or artifacts.
-- **`connections`**: Every ID in `connections` must match a real `id` in the same show's `dossiers` array.
-
----
-
-## Adding a New Show or Film
-1. **Create `shows/<slug>.js`**: Copy `shows/from.js` as a starting point, register `window.LORE_SHOWS.<slug>`, and define its `themes`, `presets`, `categories`, `icons`, and `dossiers`.
-2. **Add Images**: Place local promotional `.jpg`/`.webp` assets in `images/<slug>/`.
-3. **Register in `shows/registry.js`**: Add an entry to `window.LORE_CATALOG` so it appears in the quick-switch bar and Show/Film Directory.
-4. **Load in `index.html`**: Add `<script src="shows/<slug>.js"></script>` before `engine.js`.
-5. **Add Themes in `themes.css`**: Define `html[data-theme="<theme-id>"]` CSS variables (`--bg-void`, `--accent-red`, `--accent-primary`, `--accent-gold` and their `-glow` counterparts).
+## Authoring Rules
+See [AGENTS.md](AGENTS.md) for strict authoring rules:
+- Keep all `dossiers` copy strictly in-universe (real-world cast/crew belong in `shows/people.js` and `credits`).
+- Store all images locally under `images/<show>/` or `images/people/`.
+- Define matching `html[data-theme="<id>"]` blocks in `themes.css`.
