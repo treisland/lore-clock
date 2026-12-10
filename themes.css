@@ -88,3 +88,34 @@ html[data-theme="evil-static"] {
   --accent-gold: #cbd5e1;
   --accent-gold-glow: rgba(203, 213, 225, 0.35);
 }
+
+/* THE GOOD PLACE Themes */
+html[data-theme="tgp-good"] {
+  --bg-void: #050c09;
+  --accent-red: #f43f5e;
+  --accent-red-glow: rgba(244, 63, 94, 0.52);
+  --accent-primary: #34d399;
+  --accent-primary-glow: rgba(52, 211, 153, 0.45);
+  --accent-gold: #fbbf24;
+  --accent-gold-glow: rgba(251, 191, 36, 0.45);
+}
+
+html[data-theme="tgp-bad"] {
+  --bg-void: #0c0506;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.6);
+  --accent-primary: #f97316;
+  --accent-primary-glow: rgba(249, 115, 22, 0.48);
+  --accent-gold: #facc15;
+  --accent-gold-glow: rgba(250, 204, 21, 0.42);
+}
+
+html[data-theme="tgp-void"] {
+  --bg-void: #070612;
+  --accent-red: #ec4899;
+  --accent-red-glow: rgba(236, 72, 153, 0.52);
+  --accent-primary: #a78bfa;
+  --accent-primary-glow: rgba(167, 139, 250, 0.48);
+  --accent-gold: #38bdf8;
+  --accent-gold-glow: rgba(56, 189, 248, 0.45);
+}
