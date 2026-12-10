@@ -28,6 +28,15 @@ window.LORE_CATALOG = [
     isExternal: false,
   },
   {
+    id: "the-good-place",
+    medium: "tv",
+    title: "THE GOOD PLACE",
+    subtitle: "Complete Series Archive & Neighborhood 12358W Dossier (4 Seasons)",
+    coverImage: "images/the-good-place/eleanor-shellstrop.jpg",
+    tags: ["comedy", "fantasy", "philosophy", "afterlife", "completed", "archive"],
+    isExternal: false,
+  },
+  {
     id: "avengers-doomsday",
     medium: "film",
     title: "AVENGERS: DOOMSDAY",
