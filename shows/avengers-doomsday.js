@@ -973,4 +973,101 @@ window.LORE_SHOWS["avengers-doomsday"] = {
       dossiers: ["fantastic-four", "doctor-doom", "new-avengers-formation"],
     },
   ],
+  credits: {
+    "creators": [],
+    "directors": [
+      {
+        "personId": "anthony-russo",
+        "role": "Director"
+      },
+      {
+        "personId": "joe-russo",
+        "role": "Director"
+      }
+    ],
+    "writers": [
+      {
+        "personId": "stephen-mcfeely",
+        "role": "Screenwriter"
+      },
+      {
+        "personId": "michael-waldron",
+        "role": "Screenwriter"
+      }
+    ],
+    "cast": [
+      {
+        "personId": "robert-downey-jr",
+        "character": "Victor Von Doom / Doctor Doom",
+        "dossierId": "doctor-doom"
+      },
+      {
+        "personId": "anthony-mackie",
+        "character": "Sam Wilson / Captain America",
+        "dossierId": "captain-america-sam"
+      },
+      {
+        "personId": "chris-evans",
+        "character": "Steve Rogers"
+      },
+      {
+        "personId": "pedro-pascal",
+        "character": "Reed Richards / Mister Fantastic",
+        "dossierId": "fantastic-four"
+      },
+      {
+        "personId": "vanessa-kirby",
+        "character": "Sue Storm / Invisible Woman",
+        "dossierId": "fantastic-four"
+      },
+      {
+        "personId": "joseph-quinn",
+        "character": "Johnny Storm / Human Torch",
+        "dossierId": "fantastic-four"
+      },
+      {
+        "personId": "ebon-moss-bachrach",
+        "character": "Ben Grimm / The Thing",
+        "dossierId": "fantastic-four"
+      },
+      {
+        "personId": "benedict-cumberbatch",
+        "character": "Stephen Strange / Doctor Strange",
+        "dossierId": "doctor-strange"
+      },
+      {
+        "personId": "tom-hiddleston",
+        "character": "Loki",
+        "dossierId": "loki-god-of-stories"
+      },
+      {
+        "personId": "chris-hemsworth",
+        "character": "Thor Odinson",
+        "dossierId": "thor-odinson"
+      },
+      {
+        "personId": "tom-holland",
+        "character": "Peter Parker / Spider-Man",
+        "dossierId": "spiderman-peter"
+      },
+      {
+        "personId": "letitia-wright",
+        "character": "Shuri / Black Panther",
+        "dossierId": "shuri-black-panther"
+      },
+      {
+        "personId": "brie-larson",
+        "character": "Carol Danvers / Captain Marvel",
+        "dossierId": "captain-marvel-breach"
+      },
+      {
+        "personId": "sebastian-stan",
+        "character": "Bucky Barnes / Winter Soldier"
+      },
+      {
+        "personId": "florence-pugh",
+        "character": "Yelena Belova"
+      }
+    ]
+  },
 };

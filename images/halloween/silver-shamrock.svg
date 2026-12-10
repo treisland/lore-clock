@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#0d1f14"/>
+      <stop offset="100%" stop-color="#050907"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <g opacity="0.14" stroke="#10b981" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="120" y1="0" x2="120" y2="500"/><line x1="680" y1="0" x2="680" y2="500"/>
+  </g>
+  <circle cx="400" cy="185" r="32" fill="none" stroke="#10b981" stroke-width="3" opacity="0.85"/><circle cx="368" cy="235" r="32" fill="none" stroke="#10b981" stroke-width="3" opacity="0.85"/><circle cx="432" cy="235" r="32" fill="none" stroke="#10b981" stroke-width="3" opacity="0.85"/><path d="M400 245 V310" stroke="#10b981" stroke-width="4" opacity="0.8"/>
+  <text x="400" y="390" text-anchor="middle" fill="#f8fafc" font-family="monospace, sans-serif" font-size="26" font-weight="700" letter-spacing="4">SILVER SHAMROCK</text>
+  <text x="400" y="424" text-anchor="middle" fill="#10b981" font-family="monospace, sans-serif" font-size="13" letter-spacing="3" opacity="0.9">SANTA MIRA // SAMHAIN</text>
+</svg>

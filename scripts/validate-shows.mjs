@@ -77,8 +77,14 @@ const LEAK_PATTERNS = [
 ];
 
 function loadLoreData() {
-  const sandbox = { window: { LORE_SHOWS: {}, LORE_CATALOG: [] } };
+  const sandbox = { window: { LORE_SHOWS: {}, LORE_CATALOG: [], LORE_PEOPLE: [] } };
   vm.createContext(sandbox);
+
+  const peoplePath = path.join(ROOT, "shows", "people.js");
+  if (!fs.existsSync(peoplePath)) {
+    throw new Error(`Missing people registry file: ${peoplePath}`);
+  }
+  vm.runInContext(fs.readFileSync(peoplePath, "utf8"), sandbox, { filename: "people.js" });
 
   const registryPath = path.join(ROOT, "shows", "registry.js");
   vm.runInContext(fs.readFileSync(registryPath, "utf8"), sandbox, { filename: "registry.js" });
@@ -133,8 +139,46 @@ function checkLeaks(text, context, errors) {
 function validate() {
   const errors = [];
   const warnings = [];
-  const { LORE_CATALOG, LORE_SHOWS } = loadLoreData();
+  const { LORE_CATALOG, LORE_SHOWS, LORE_PEOPLE } = loadLoreData();
   const themeBlocks = parseThemesCss();
+
+  // 0. People registry validation
+  const personIds = new Set();
+  if (!Array.isArray(LORE_PEOPLE) || LORE_PEOPLE.length === 0) {
+    errors.push(`[people] window.LORE_PEOPLE must be a non-empty array`);
+  } else {
+    for (const p of LORE_PEOPLE) {
+      if (!p.id || typeof p.id !== "string") {
+        errors.push(`[people] Entry missing valid id`);
+        continue;
+      }
+      if (personIds.has(p.id)) {
+        errors.push(`[people] Duplicate person id "${p.id}"`);
+      }
+      personIds.add(p.id);
+      if (!p.name || typeof p.name !== "string") {
+        errors.push(`[people:${p.id}] Missing name`);
+      }
+      if (!p.bio || typeof p.bio !== "string") {
+        errors.push(`[people:${p.id}] Missing bio`);
+      }
+      if (!Array.isArray(p.roles) || p.roles.length === 0) {
+        errors.push(`[people:${p.id}] Missing or empty roles array`);
+      }
+      if (p.image) {
+        if (!p.image.startsWith("images/people/")) {
+          errors.push(`[people:${p.id}] Portrait must be stored under images/people/ ("${p.image}")`);
+        } else {
+          checkImageExists(p.image, `[people:${p.id}] image`, errors);
+          const fullImg = path.join(ROOT, p.image);
+          if (fs.existsSync(fullImg) && fs.statSync(fullImg).size === 0) {
+            errors.push(`[people:${p.id}] Portrait file is empty ("${p.image}")`);
+          }
+        }
+      }
+    }
+    console.log(`✓ people               | entries: ${String(personIds.size).padStart(3)}`);
+  }
 
   for (const catEntry of LORE_CATALOG) {
     if (catEntry.isExternal) continue;
@@ -250,7 +294,8 @@ function validate() {
       errors.push(`[${showId}] Expected at least 4 dossiers with lens arrays, found ${lensDossierCount}`);
     }
 
-    // 5. Seasons & Episodes validation (for TV shows)
+    // 5. Seasons & Episodes validation (for TV shows) or Installments (for Film series)
+    let totalFilms = 0;
     if (show.medium === "tv") {
       if (!Array.isArray(show.seasons) || show.seasons.length === 0) {
         errors.push(`[${showId}] TV show missing seasons array`);
@@ -305,11 +350,94 @@ function validate() {
           }
         }
       }
+    } else if (show.medium === "film" && Array.isArray(show.installments)) {
+      if (show.installments.length === 0) {
+        errors.push(`[${showId}] Film series has empty installments array`);
+      } else {
+        const branchIds = new Set((show.branches || []).map((b) => b.id));
+        const seenFilms = new Set();
+        for (const group of show.installments) {
+          const bCtx = `[${showId}:${group.branch || "unknown"}]`;
+          if (branchIds.size > 0 && !branchIds.has(group.branch)) {
+            errors.push(`${bCtx} Unknown branch "${group.branch}"`);
+          }
+          if (!group.title || typeof group.title !== "string") {
+            errors.push(`${bCtx} Missing branch title`);
+          }
+          if (!Array.isArray(group.films) || group.films.length === 0) {
+            errors.push(`${bCtx} Missing or empty films array`);
+            continue;
+          }
+          for (const film of group.films) {
+            const fCtx = `${bCtx}#${film.number}`;
+            if (!Number.isInteger(film.number) || film.number < 1) {
+              errors.push(`${fCtx} Invalid film number`);
+            }
+            if (seenFilms.has(film.number)) {
+              errors.push(`${fCtx} Duplicate film number`);
+            }
+            seenFilms.add(film.number);
+            totalFilms++;
+
+            if (!film.title || typeof film.title !== "string") {
+              errors.push(`${fCtx} Missing film title`);
+            }
+            if (!Number.isInteger(film.year) || film.year < 1900) {
+              errors.push(`${fCtx} Invalid or missing film year "${film.year}"`);
+            }
+            if (!film.runtime || typeof film.runtime !== "string") {
+              errors.push(`${fCtx} Missing film runtime`);
+            }
+            if (!film.summary || typeof film.summary !== "string") {
+              errors.push(`${fCtx} Missing film summary`);
+            } else {
+              checkLeaks(film.summary, `${fCtx} summary`, errors);
+            }
+            if (!Array.isArray(film.dossiers) || film.dossiers.length === 0) {
+              errors.push(`${fCtx} Missing or empty dossiers reference array`);
+            } else {
+              for (const did of film.dossiers) {
+                if (!dossierIds.has(did)) {
+                  errors.push(`${fCtx} Invalid dossier reference "${did}"`);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // 6. Credits validation
+    if (!show.credits || typeof show.credits !== "object") {
+      errors.push(`[${showId}] Missing credits object`);
+    } else {
+      for (const group of ["creators", "directors", "writers", "cast"]) {
+        const list = show.credits[group];
+        if (!Array.isArray(list)) {
+          errors.push(`[${showId}] credits.${group} must be an array`);
+          continue;
+        }
+        list.forEach((entry, idx) => {
+          const cCtx = `[${showId}] credits.${group}[${idx}]`;
+          if (!entry.personId || !personIds.has(entry.personId)) {
+            errors.push(`${cCtx} Unknown personId "${entry.personId}"`);
+          }
+          if (entry.dossierId !== undefined && !dossierIds.has(entry.dossierId)) {
+            errors.push(`${cCtx} Unknown dossierId "${entry.dossierId}"`);
+          }
+        });
+      }
     }
 
     const totalEps = (show.seasons || []).reduce((acc, s) => acc + (s.episodes ? s.episodes.length : 0), 0);
+    const totalCredits = show.credits
+      ? ["creators", "directors", "writers", "cast"].reduce((acc, g) => acc + (Array.isArray(show.credits[g]) ? show.credits[g].length : 0), 0)
+      : 0;
+    const timelineMetric = Array.isArray(show.installments)
+      ? `branches: ${String(show.installments.length).padStart(2)} | films: ${String(totalFilms).padStart(5)}`
+      : `seasons: ${String((show.seasons || []).length).padStart(2)} | episodes: ${String(totalEps).padStart(3)}`;
     console.log(
-      `✓ ${showId.padEnd(20)} | dossiers: ${String(dossiers.length).padStart(2)} | lens: ${String(lensDossierCount).padStart(2)} | seasons: ${String((show.seasons || []).length).padStart(2)} | episodes: ${String(totalEps).padStart(3)}`
+      `✓ ${showId.padEnd(20)} | dossiers: ${String(dossiers.length).padStart(2)} | lens: ${String(lensDossierCount).padStart(2)} | ${timelineMetric} | credits: ${String(totalCredits).padStart(2)}`
     );
   }
 

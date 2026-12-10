@@ -1,0 +1,1772 @@
+// Auto-curated Lore-Clock People Registry
+// Portraits sourced from official TVMaze records and stored locally in images/people/
+
+window.LORE_PEOPLE = [
+  {
+    "id": "aasif-mandvi",
+    "name": "Aasif Mandvi",
+    "image": "images/people/aasif-mandvi.jpg",
+    "bio": "Aasif Mandvi is a screen performer featured in the Lore-Clock archive who portrays Ben Shakir in Evil.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "adam-bernstein",
+    "name": "Adam Bernstein",
+    "image": "images/people/adam-bernstein.jpg",
+    "bio": "Adam Bernstein is a television creative featured in the Lore-Clock archive who directed for Silo.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "adam-scott",
+    "name": "Adam Scott",
+    "image": "images/people/adam-scott.jpg",
+    "bio": "American actor and producer known for Parks and Recreation and Big Little Lies. He stars as Mark Scout in Severance and appears as demon Trevor in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "alan-yang",
+    "name": "Alan Yang",
+    "image": "images/people/alan-yang.jpg",
+    "bio": "Alan Yang is a television creative featured in the Lore-Clock archive who wrote for The Good Place.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "alex-graves",
+    "name": "Alex Graves",
+    "image": "images/people/alex-graves.jpg",
+    "bio": "Alex Graves is a television creative featured in the Lore-Clock archive who directed for Foundation.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "ali-abbasi",
+    "name": "Ali Abbasi",
+    "image": "images/people/ali-abbasi.jpg",
+    "bio": "Ali Abbasi is a television creative featured in the Lore-Clock archive who directed for The Last of Us.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "allen-coulter",
+    "name": "Allen Coulter",
+    "image": "",
+    "bio": "Allen Coulter is a television creative featured in the Lore-Clock archive who directed for For All Mankind.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "amber-templemore",
+    "name": "Amber Templemore",
+    "image": "images/people/amber-templemore.jpg",
+    "bio": "Amber Templemore is a television creative featured in the Lore-Clock archive who directed for Silo.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "ameni-rozsa",
+    "name": "Ameni Rozsa",
+    "image": "",
+    "bio": "Ameni Rozsa is a television creative featured in the Lore-Clock archive who wrote for Yellowjackets.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "andrea-martin",
+    "name": "Andrea Martin",
+    "image": "images/people/andrea-martin.jpg",
+    "bio": "Andrea Martin is a screen performer featured in the Lore-Clock archive who portrays Sister Andrea in Evil.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "andres-soto",
+    "name": "Andres Soto",
+    "image": "images/people/andres-soto.jpg",
+    "bio": "Andres Soto is a screen performer featured in the Lore-Clock archive who portrays Adult Travis Martinez in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "andrew-colville",
+    "name": "Andrew Colville",
+    "image": "",
+    "bio": "Andrew Colville is a television creative featured in the Lore-Clock archive who wrote for Severance.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "anna-torv",
+    "name": "Anna Torv",
+    "image": "images/people/anna-torv.jpg",
+    "bio": "Anna Torv is a screen performer featured in the Lore-Clock archive who portrays Tess Servopoulos in The Last of Us.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "anthony-mackie",
+    "name": "Anthony Mackie",
+    "image": "images/people/anthony-mackie.jpg",
+    "bio": "American actor who has portrayed Sam Wilson across multiple Marvel Studios films and series. He leads as Captain America in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "anthony-russo",
+    "name": "Anthony Russo",
+    "image": "images/people/anthony-russo.jpg",
+    "bio": "American filmmaker who co-directs major ensemble blockbusters alongside his brother Joe Russo. Together they return to direct Avengers: Doomsday.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "ashley-lyle",
+    "name": "Ashley Lyle",
+    "image": "",
+    "bio": "Television writer and producer who co-created and co-showruns Yellowjackets. Her work blends psychological horror with dual-timeline character drama.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "avery-konrad",
+    "name": "Avery Konrad",
+    "image": "images/people/avery-konrad.jpg",
+    "bio": "Avery Konrad is a screen performer featured in the Lore-Clock archive who portrays Sara Myers in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "avi-nash",
+    "name": "Avi Nash",
+    "image": "images/people/avi-nash.jpg",
+    "bio": "Avi Nash is a screen performer featured in the Lore-Clock archive who portrays Lukas Kyle in Silo.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "bart-nickerson",
+    "name": "Bart Nickerson",
+    "image": "",
+    "bio": "Writer, director, and producer who co-created and co-showruns Yellowjackets. He has also written and produced for Narcos and The Originals.",
+    "roles": [
+      "Creator",
+      "Director",
+      "Writer"
+    ]
+  },
+  {
+    "id": "bella-ramsey",
+    "name": "Bella Ramsey",
+    "image": "images/people/bella-ramsey.jpg",
+    "bio": "British actress who gained acclaim in Game of Thrones and Hilda. They star opposite Pedro Pascal as Ellie Williams in The Last of Us.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "ben-daniels",
+    "name": "Ben Daniels",
+    "image": "images/people/ben-daniels.jpg",
+    "bio": "Ben Daniels is a screen performer featured in the Lore-Clock archive who portrays General Bel Riose in Foundation.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "ben-nedivi",
+    "name": "Ben Nedivi",
+    "image": "",
+    "bio": "Ben Nedivi is a creative contributor in the Lore-Clock archive who co-created For All Mankind and wrote for For All Mankind.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "ben-stiller",
+    "name": "Ben Stiller",
+    "image": "images/people/ben-stiller.jpg",
+    "bio": "Emmy-winning actor, director, and producer known for Tropic Thunder and Escape at Dannemora. He serves as lead director and executive producer on Severance.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "benedict-cumberbatch",
+    "name": "Benedict Cumberbatch",
+    "image": "images/people/benedict-cumberbatch.jpg",
+    "bio": "Academy Award-nominated British actor known for Sherlock and The Power of the Dog. He reprises his role as Doctor Stephen Strange in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "beth-mccarthy-miller",
+    "name": "Beth McCarthy-Miller",
+    "image": "images/people/beth-mccarthy-miller.jpg",
+    "bio": "Beth McCarthy-Miller is a television creative featured in the Lore-Clock archive who directed for The Good Place.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "brie-larson",
+    "name": "Brie Larson",
+    "image": "images/people/brie-larson.jpg",
+    "bio": "Brie Larson is a screen performer featured in the Lore-Clock archive who portrays Carol Danvers / Captain Marvel in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "britt-lower",
+    "name": "Britt Lower",
+    "image": "images/people/britt-lower.jpg",
+    "bio": "Britt Lower is a screen performer featured in the Lore-Clock archive who portrays Helly R. / Helena Eagan in Severance.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "cassian-bilton",
+    "name": "Cassian Bilton",
+    "image": "images/people/cassian-bilton.jpg",
+    "bio": "Cassian Bilton is a screen performer featured in the Lore-Clock archive who portrays Brother Dawn (Cleon) in Foundation.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "cassie-pappas",
+    "name": "Cassie Pappas",
+    "image": "",
+    "bio": "Cassie Pappas is a television creative featured in the Lore-Clock archive who wrote for Silo.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "catalina-sandino-moreno",
+    "name": "Catalina Sandino Moreno",
+    "image": "images/people/catalina-sandino-moreno.jpg",
+    "bio": "Catalina Sandino Moreno is a screen performer featured in the Lore-Clock archive who portrays Tabitha Matthews in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "chinaza-uche",
+    "name": "Chinaza Uche",
+    "image": "images/people/chinaza-uche.jpg",
+    "bio": "Chinaza Uche is a screen performer featured in the Lore-Clock archive who portrays Paul Billings in Silo.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "chloe-van-landschoot",
+    "name": "Chloe Van Landschoot",
+    "image": "images/people/chloe-van-landschoot.jpg",
+    "bio": "Chloe Van Landschoot is a screen performer featured in the Lore-Clock archive who portrays Kristi Miller in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "chris-evans",
+    "name": "Chris Evans",
+    "image": "images/people/chris-evans.jpg",
+    "bio": "American actor celebrated for his long-running role as Steve Rogers and appearances in Knives Out. He joins the ensemble cast of Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "chris-hemsworth",
+    "name": "Chris Hemsworth",
+    "image": "images/people/chris-hemsworth.jpg",
+    "bio": "Chris Hemsworth is a screen performer featured in the Lore-Clock archive who portrays Thor Odinson in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "christina-ricci",
+    "name": "Christina Ricci",
+    "image": "images/people/christina-ricci.jpg",
+    "bio": "American actress known for iconic gothic and psychological roles since childhood. She stars as adult Misty Quigley in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "christine-lahti",
+    "name": "Christine Lahti",
+    "image": "images/people/christine-lahti.jpg",
+    "bio": "Christine Lahti is a screen performer featured in the Lore-Clock archive who portrays Sheryl Luria in Evil.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "christopher-walken",
+    "name": "Christopher Walken",
+    "image": "images/people/christopher-walken.jpg",
+    "bio": "Christopher Walken is a screen performer featured in the Lore-Clock archive who portrays Burt Goodman in Severance.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "common",
+    "name": "Common",
+    "image": "images/people/common.jpg",
+    "bio": "Common is a screen performer featured in the Lore-Clock archive who portrays Robert Sims in Silo.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "coral-pena",
+    "name": "Coral Peña",
+    "image": "images/people/coral-pena.jpg",
+    "bio": "Coral Peña is a screen performer featured in the Lore-Clock archive who portrays Aleida Rosales in For All Mankind.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "corteon-moore",
+    "name": "Corteon Moore",
+    "image": "images/people/corteon-moore.jpg",
+    "bio": "Corteon Moore is a screen performer featured in the Lore-Clock archive who portrays Ellis Stevens in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "courtney-eaton",
+    "name": "Courtney Eaton",
+    "image": "images/people/courtney-eaton.jpg",
+    "bio": "Courtney Eaton is a screen performer featured in the Lore-Clock archive who portrays Teen Lottie Matthews in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "craig-mazin",
+    "name": "Craig Mazin",
+    "image": "images/people/craig-mazin.jpg",
+    "bio": "Emmy-winning screenwriter and showrunner who created Chernobyl before co-creating The Last of Us. He directs and writes key episodes of the series.",
+    "roles": [
+      "Creator",
+      "Director",
+      "Writer"
+    ]
+  },
+  {
+    "id": "cynthy-wu",
+    "name": "Cynthy Wu",
+    "image": "images/people/cynthy-wu.jpg",
+    "bio": "Cynthy Wu is a screen performer featured in the Lore-Clock archive who portrays Kelly Baldwin in For All Mankind.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "dan-erickson",
+    "name": "Dan Erickson",
+    "image": "",
+    "bio": "American television writer and producer who created and serves as showrunner for Severance. His premise explores corporate identity and memory partitioning.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "darcy-carden",
+    "name": "D'Arcy Carden",
+    "image": "images/people/darcy-carden.jpg",
+    "bio": "D'Arcy Carden is a screen performer featured in the Lore-Clock archive who portrays Janet / Bad Janet in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "david-alpay",
+    "name": "David Alpay",
+    "image": "images/people/david-alpay.jpg",
+    "bio": "David Alpay is a screen performer featured in the Lore-Clock archive who portrays Jade Herrera in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "david-oyelowo",
+    "name": "David Oyelowo",
+    "image": "images/people/david-oyelowo.jpg",
+    "bio": "David Oyelowo is a screen performer featured in the Lore-Clock archive who portrays Sheriff Holston Becker in Silo.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "david-s-goyer",
+    "name": "David S. Goyer",
+    "image": "images/people/david-s-goyer.jpg",
+    "bio": "Screenwriter, director, and producer known for The Dark Knight trilogy and Blade. He co-created and served as showrunner for Foundation.",
+    "roles": [
+      "Creator",
+      "Director",
+      "Writer"
+    ]
+  },
+  {
+    "id": "dichen-lachman",
+    "name": "Dichen Lachman",
+    "image": "images/people/dichen-lachman.jpg",
+    "bio": "Dichen Lachman is a screen performer featured in the Lore-Clock archive who portrays Ms. Casey / Gemma Scout in Severance.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "drew-goddard",
+    "name": "Drew Goddard",
+    "image": "images/people/drew-goddard.jpg",
+    "bio": "Drew Goddard is a television creative featured in the Lore-Clock archive who directed for The Good Place.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "ebon-moss-bachrach",
+    "name": "Ebon Moss-Bachrach",
+    "image": "images/people/ebon-moss-bachrach.jpg",
+    "bio": "Emmy-winning actor known for The Bear and Andor. He portrays Ben Grimm, The Thing, in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "edi-gathegi",
+    "name": "Edi Gathegi",
+    "image": "images/people/edi-gathegi.jpg",
+    "bio": "Edi Gathegi is a screen performer featured in the Lore-Clock archive who portrays Dev Ayesa in For All Mankind.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "eion-bailey",
+    "name": "Eion Bailey",
+    "image": "images/people/eion-bailey.jpg",
+    "bio": "Eion Bailey is a screen performer featured in the Lore-Clock archive who portrays Jim Matthews in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "elizabeth-saunders",
+    "name": "Elizabeth Saunders",
+    "image": "images/people/elizabeth-saunders.jpg",
+    "bio": "Elizabeth Saunders is a screen performer featured in the Lore-Clock archive who portrays Donna Raines in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "ella-purnell",
+    "name": "Ella Purnell",
+    "image": "images/people/ella-purnell.jpg",
+    "bio": "Ella Purnell is a screen performer featured in the Lore-Clock archive who portrays Jackie Taylor in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "eva-sorhaug",
+    "name": "Eva Sørhaug",
+    "image": "images/people/eva-sorhaug.jpg",
+    "bio": "Eva Sørhaug is a television creative featured in the Lore-Clock archive who directed for Yellowjackets.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "florence-pugh",
+    "name": "Florence Pugh",
+    "image": "images/people/florence-pugh.jpg",
+    "bio": "Florence Pugh is a screen performer featured in the Lore-Clock archive who portrays Yelena Belova in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "fred-golan",
+    "name": "Fred Golan",
+    "image": "",
+    "bio": "Fred Golan is a television creative featured in the Lore-Clock archive who wrote for Silo.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "gabriel-luna",
+    "name": "Gabriel Luna",
+    "image": "images/people/gabriel-luna.jpg",
+    "bio": "Gabriel Luna is a screen performer featured in the Lore-Clock archive who portrays Tommy Miller in The Last of Us.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "gloria-muzio",
+    "name": "Gloria Muzio",
+    "image": "",
+    "bio": "Gloria Muzio is a television creative featured in the Lore-Clock archive who directed for Evil.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "graham-yost",
+    "name": "Graham Yost",
+    "image": "images/people/graham-yost.jpg",
+    "bio": "Canadian-American screenwriter and showrunner behind Justified and Speed. He created and developed Silo for television.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "halley-wegryn-gross",
+    "name": "Halley Wegryn Gross",
+    "image": "images/people/halley-wegryn-gross.jpg",
+    "bio": "Halley Wegryn Gross is a television creative featured in the Lore-Clock archive who wrote for The Last of Us.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "harold-perrineau",
+    "name": "Harold Perrineau",
+    "image": "images/people/harold-perrineau.jpg",
+    "bio": "American actor known for Lost, Oz, and Romeo + Juliet. In From, he anchors the ensemble as Sheriff Boyd Stevens.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "harriet-walter",
+    "name": "Harriet Walter",
+    "image": "images/people/harriet-walter.jpg",
+    "bio": "Harriet Walter is a screen performer featured in the Lore-Clock archive who portrays Martha Walker in Silo.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "isabela-merced",
+    "name": "Isabela Merced",
+    "image": "images/people/isabela-merced.jpg",
+    "bio": "Isabela Merced is a screen performer featured in the Lore-Clock archive who portrays Dina in The Last of Us.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jack-bender",
+    "name": "Jack Bender",
+    "image": "images/people/jack-bender.jpg",
+    "bio": "Jack Bender is a television creative featured in the Lore-Clock archive who directed for From.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "jameela-jamil",
+    "name": "Jameela Jamil",
+    "image": "images/people/jameela-jamil.jpg",
+    "bio": "Jameela Jamil is a screen performer featured in the Lore-Clock archive who portrays Tahani Al-Jamil in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jamie-travis",
+    "name": "Jamie Travis",
+    "image": "images/people/jamie-travis.jpg",
+    "bio": "Jamie Travis is a television creative featured in the Lore-Clock archive who directed for Yellowjackets.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "jane-espenson",
+    "name": "Jane Espenson",
+    "image": "images/people/jane-espenson.jpg",
+    "bio": "Jane Espenson is a television creative featured in the Lore-Clock archive who wrote for Foundation.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "jared-harris",
+    "name": "Jared Harris",
+    "image": "images/people/jared-harris.jpg",
+    "bio": "British actor celebrated for Chernobyl, Mad Men, and The Crown. He portrays psychohistory architect Hari Seldon in Foundation.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jasmin-savoy-brown",
+    "name": "Jasmin Savoy Brown",
+    "image": "images/people/jasmin-savoy-brown.jpg",
+    "bio": "Jasmin Savoy Brown is a screen performer featured in the Lore-Clock archive who portrays Teen Taissa Turner in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jason-mantzoukas",
+    "name": "Jason Mantzoukas",
+    "image": "images/people/jason-mantzoukas.jpg",
+    "bio": "Jason Mantzoukas is a screen performer featured in the Lore-Clock archive who portrays Derek Hostetler in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jeff-pinkner",
+    "name": "Jeff Pinkner",
+    "image": "images/people/jeff-pinkner.jpg",
+    "bio": "Jeff Pinkner is a television creative featured in the Lore-Clock archive who wrote for From.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "jeff-renfroe",
+    "name": "Jeff Renfroe",
+    "image": "images/people/jeff-renfroe.jpg",
+    "bio": "Jeff Renfroe is a television creative featured in the Lore-Clock archive who directed for From.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "jen-statsky",
+    "name": "Jen Statsky",
+    "image": "images/people/jen-statsky.jpg",
+    "bio": "Jen Statsky is a television creative featured in the Lore-Clock archive who wrote for The Good Place.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "jen-tullock",
+    "name": "Jen Tullock",
+    "image": "images/people/jen-tullock.jpg",
+    "bio": "Jen Tullock is a screen performer featured in the Lore-Clock archive who portrays Devon Scout-Hale in Severance.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jessica-blaire",
+    "name": "Jessica Blaire",
+    "image": "",
+    "bio": "Jessica Blaire is a television creative featured in the Lore-Clock archive who wrote for Silo.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "jodi-balfour",
+    "name": "Jodi Balfour",
+    "image": "images/people/jodi-balfour.jpg",
+    "bio": "Jodi Balfour is a screen performer featured in the Lore-Clock archive who portrays Ellen Waverly Wilson in For All Mankind.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "joe-russo",
+    "name": "Joe Russo",
+    "image": "images/people/joe-russo.jpg",
+    "bio": "American filmmaker who co-directs alongside his brother Anthony Russo on Captain America and Avengers entries. He co-directs Avengers: Doomsday.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "joel-kinnaman",
+    "name": "Joel Kinnaman",
+    "image": "images/people/joel-kinnaman.jpg",
+    "bio": "Swedish-American actor known for The Killing and Altered Carbon. He leads For All Mankind as veteran NASA astronaut Ed Baldwin.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "john-dahl",
+    "name": "John Dahl",
+    "image": "images/people/john-dahl.jpg",
+    "bio": "John Dahl is a television creative featured in the Lore-Clock archive who directed for For All Mankind.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "john-griffin",
+    "name": "John Griffin",
+    "image": "images/people/john-griffin.jpg",
+    "bio": "John Griffin is a creative contributor in the Lore-Clock archive who co-created From and wrote for From.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "john-turturro",
+    "name": "John Turturro",
+    "image": "images/people/john-turturro.jpg",
+    "bio": "Acclaimed character actor and filmmaker known for collaborations with the Coen Brothers and Spike Lee. He portrays senior refiner Irving Bailiff in Severance.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jonathan-lisco",
+    "name": "Jonathan Lisco",
+    "image": "images/people/jonathan-lisco.jpg",
+    "bio": "Jonathan Lisco is a television creative featured in the Lore-Clock archive who wrote for Yellowjackets.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "joseph-quinn",
+    "name": "Joseph Quinn",
+    "image": "images/people/joseph-quinn.jpg",
+    "bio": "British actor recognized for Stranger Things and Gladiator II. He joins Avengers: Doomsday as Johnny Storm, the Human Torch.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "josh-friedman",
+    "name": "Josh Friedman",
+    "image": "",
+    "bio": "Josh Friedman is a creative contributor in the Lore-Clock archive who co-created Foundation and wrote for Foundation.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "juliette-lewis",
+    "name": "Juliette Lewis",
+    "image": "images/people/juliette-lewis.jpg",
+    "bio": "Academy Award-nominated actress and musician recognized for intense, unconventional performances. She portrays adult Natalie Scatorccio in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "kaitlyn-dever",
+    "name": "Kaitlyn Dever",
+    "image": "images/people/kaitlyn-dever.jpg",
+    "bio": "Kaitlyn Dever is a screen performer featured in the Lore-Clock archive who portrays Abby Anderson in The Last of Us.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "karyn-kusama",
+    "name": "Karyn Kusama",
+    "image": "images/people/karyn-kusama.jpg",
+    "bio": "Karyn Kusama is a television creative featured in the Lore-Clock archive who directed for Yellowjackets.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "katja-herbers",
+    "name": "Katja Herbers",
+    "image": "images/people/katja-herbers.jpg",
+    "bio": "Dutch actress known for Westworld and Manhattan. She stars in Evil as forensic psychologist Dr. Kristen Bouchard.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "kevin-alves",
+    "name": "Kevin Alves",
+    "image": "images/people/kevin-alves.jpg",
+    "bio": "Kevin Alves is a screen performer featured in the Lore-Clock archive who portrays Teen Travis Martinez in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "kristen-bell",
+    "name": "Kristen Bell",
+    "image": "images/people/kristen-bell.jpg",
+    "bio": "American actress and singer known for Veronica Mars and Frozen. She stars as Eleanor Shellstrop in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "krys-marshall",
+    "name": "Krys Marshall",
+    "image": "images/people/krys-marshall.jpg",
+    "bio": "Krys Marshall is a screen performer featured in the Lore-Clock archive who portrays Danielle Poole in For All Mankind.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "kurt-fuller",
+    "name": "Kurt Fuller",
+    "image": "images/people/kurt-fuller.jpg",
+    "bio": "Kurt Fuller is a screen performer featured in the Lore-Clock archive who portrays Dr. Kurt Boggs in Evil.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "laura-birn",
+    "name": "Laura Birn",
+    "image": "images/people/laura-birn.jpg",
+    "bio": "Laura Birn is a screen performer featured in the Lore-Clock archive who portrays Lady Demerzel in Foundation.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "lauren-ambrose",
+    "name": "Lauren Ambrose",
+    "image": "images/people/lauren-ambrose.jpg",
+    "bio": "Lauren Ambrose is a screen performer featured in the Lore-Clock archive who portrays Adult Vanessa 'Van' Palmer in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "leah-harvey",
+    "name": "Leah Harvey",
+    "image": "images/people/leah-harvey.jpg",
+    "bio": "Leah Harvey is a screen performer featured in the Lore-Clock archive who portrays Salvor Hardin in Foundation.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "lee-pace",
+    "name": "Lee Pace",
+    "image": "images/people/lee-pace.jpg",
+    "bio": "American actor known for Halt and Catch Fire, Pushing Daisies, and Guardians of the Galaxy. In Foundation, he plays the formidable Emperor Brother Day.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "letitia-wright",
+    "name": "Letitia Wright",
+    "image": "images/people/letitia-wright.jpg",
+    "bio": "Letitia Wright is a screen performer featured in the Lore-Clock archive who portrays Shuri / Black Panther in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "li-jun-li",
+    "name": "Li Jun Li",
+    "image": "images/people/li-jun-li.jpg",
+    "bio": "Li Jun Li is a screen performer featured in the Lore-Clock archive who portrays Grace Ling in Evil.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "liv-hewson",
+    "name": "Liv Hewson",
+    "image": "images/people/liv-hewson.jpg",
+    "bio": "Liv Hewson is a screen performer featured in the Lore-Clock archive who portrays Teen Vanessa 'Van' Palmer in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "lou-llobell",
+    "name": "Lou Llobell",
+    "image": "images/people/lou-llobell.jpg",
+    "bio": "Lou Llobell is a screen performer featured in the Lore-Clock archive who portrays Gaal Dornick in Foundation.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "maddy-crocco",
+    "name": "Maddy Crocco",
+    "image": "images/people/maddy-crocco.jpg",
+    "bio": "Maddy Crocco is a screen performer featured in the Lore-Clock archive who portrays Lexis Bouchard in Evil.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "manny-jacinto",
+    "name": "Manny Jacinto",
+    "image": "images/people/manny-jacinto.jpg",
+    "bio": "Manny Jacinto is a screen performer featured in the Lore-Clock archive who portrays Jason Mendoza / Jianyu Li in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "marc-evan-jackson",
+    "name": "Marc Evan Jackson",
+    "image": "images/people/marc-evan-jackson.jpg",
+    "bio": "Marc Evan Jackson is a screen performer featured in the Lore-Clock archive who portrays Shawn in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "maribeth-monroe",
+    "name": "Maribeth Monroe",
+    "image": "images/people/maribeth-monroe.jpg",
+    "bio": "Maribeth Monroe is a screen performer featured in the Lore-Clock archive who portrays Mindy St. Claire in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "marti-matulis",
+    "name": "Marti Matulis",
+    "image": "images/people/marti-matulis.jpg",
+    "bio": "Marti Matulis is a screen performer featured in the Lore-Clock archive who portrays George the Incubus in Evil.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "matt-wolpert",
+    "name": "Matt Wolpert",
+    "image": "",
+    "bio": "Matt Wolpert is a creative contributor in the Lore-Clock archive who co-created For All Mankind and wrote for For All Mankind.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "maya-rudolph",
+    "name": "Maya Rudolph",
+    "image": "images/people/maya-rudolph.jpg",
+    "bio": "Maya Rudolph is a screen performer featured in the Lore-Clock archive who portrays Judge Gen (Hydrogen) in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "megan-amram",
+    "name": "Megan Amram",
+    "image": "images/people/megan-amram.jpg",
+    "bio": "Megan Amram is a television creative featured in the Lore-Clock archive who wrote for The Good Place.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "melanie-lynskey",
+    "name": "Melanie Lynskey",
+    "image": "images/people/melanie-lynskey.jpg",
+    "bio": "New Zealand actress acclaimed for dramatic and darkly comedic roles across film and television. In Yellowjackets, she portrays adult Shauna Shipman.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "merle-dandridge",
+    "name": "Merle Dandridge",
+    "image": "images/people/merle-dandridge.jpg",
+    "bio": "Merle Dandridge is a screen performer featured in the Lore-Clock archive who portrays Marlene in The Last of Us.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "michael-chernus",
+    "name": "Michael Chernus",
+    "image": "images/people/michael-chernus.jpg",
+    "bio": "Michael Chernus is a screen performer featured in the Lore-Clock archive who portrays Ricken Lazlo Hale in Severance.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "michael-dinner",
+    "name": "Michael Dinner",
+    "image": "images/people/michael-dinner.jpg",
+    "bio": "Michael Dinner is a television creative featured in the Lore-Clock archive who directed for Silo.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "michael-dorman",
+    "name": "Michael Dorman",
+    "image": "images/people/michael-dorman.jpg",
+    "bio": "Michael Dorman is a screen performer featured in the Lore-Clock archive who portrays Gordo Stevens in For All Mankind.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "michael-emerson",
+    "name": "Michael Emerson",
+    "image": "images/people/michael-emerson.jpg",
+    "bio": "Emmy-winning actor celebrated for Lost and Person of Interest. In Evil, he plays manipulative occult psychologist Dr. Leland Townsend.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "michael-mckean",
+    "name": "Michael McKean",
+    "image": "images/people/michael-mckean.jpg",
+    "bio": "Michael McKean is a screen performer featured in the Lore-Clock archive who portrays Doug Forcett in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "michael-waldron",
+    "name": "Michael Waldron",
+    "image": "images/people/michael-waldron.jpg",
+    "bio": "Television and film writer who created Loki and wrote Doctor Strange in the Multiverse of Madness. He contributes to the screenplay for Avengers: Doomsday.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "michael-zinberg",
+    "name": "Michael Zinberg",
+    "image": "images/people/michael-zinberg.jpg",
+    "bio": "Michael Zinberg is a television creative featured in the Lore-Clock archive who directed for Evil.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "michelle-king",
+    "name": "Michelle King",
+    "image": "images/people/michelle-king.jpg",
+    "bio": "Television writer and showrunner who co-created Evil, The Good Wife, and The Good Fight with Robert King. Her work pairs procedural structure with moral and supernatural inquiry.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "mike-colter",
+    "name": "Mike Colter",
+    "image": "images/people/mike-colter.jpg",
+    "bio": "American actor best known for Luke Cage and The Good Wife. He portrays seminarian-turned-priest David Acosta in Evil.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "mike-schur",
+    "name": "Mike Schur",
+    "image": "images/people/mike-schur.jpg",
+    "bio": "Emmy-winning writer, director, and producer behind Parks and Recreation and Brooklyn Nine-Nine. He created and directed for the philosophical comedy The Good Place.",
+    "roles": [
+      "Creator",
+      "Director",
+      "Writer"
+    ]
+  },
+  {
+    "id": "morten-tyldum",
+    "name": "Morten Tyldum",
+    "image": "",
+    "bio": "Morten Tyldum is a television creative featured in the Lore-Clock archive who directed for Silo.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "murray-bartlett",
+    "name": "Murray Bartlett",
+    "image": "images/people/murray-bartlett.jpg",
+    "bio": "Murray Bartlett is a screen performer featured in the Lore-Clock archive who portrays Frank in The Last of Us.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "neil-druckmann",
+    "name": "Neil Druckmann",
+    "image": "images/people/neil-druckmann.jpg",
+    "bio": "Game director, writer, and co-president of Naughty Dog who created the original The Last of Us video games. He co-created, writes, and directs for the television adaptation.",
+    "roles": [
+      "Creator",
+      "Director",
+      "Writer"
+    ]
+  },
+  {
+    "id": "nichole-beattie",
+    "name": "Nichole Beattie",
+    "image": "",
+    "bio": "Nichole Beattie is a television creative featured in the Lore-Clock archive who wrote for For All Mankind.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "nick-offerman",
+    "name": "Nick Offerman",
+    "image": "images/people/nick-offerman.jpg",
+    "bio": "Nick Offerman is a screen performer featured in the Lore-Clock archive who portrays Bill in The Last of Us.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "patricia-arquette",
+    "name": "Patricia Arquette",
+    "image": "images/people/patricia-arquette.jpg",
+    "bio": "Academy Award and Emmy-winning actress celebrated for Boyhood and Escape at Dannemora. In Severance, she plays Lumon supervisor Harmony Cobel.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "pedro-pascal",
+    "name": "Pedro Pascal",
+    "image": "images/people/pedro-pascal.jpg",
+    "bio": "Chilean-American actor known for The Mandalorian and Game of Thrones. He stars as Joel Miller in The Last of Us and Reed Richards in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "pegah-ghafoori",
+    "name": "Pegah Ghafoori",
+    "image": "images/people/pegah-ghafoori.jpg",
+    "bio": "Pegah Ghafoori is a screen performer featured in the Lore-Clock archive who portrays Fatima Hassan in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "peter-hoar",
+    "name": "Peter Hoar",
+    "image": "images/people/peter-hoar.jpg",
+    "bio": "Peter Hoar is a television creative featured in the Lore-Clock archive who directed for The Last of Us.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "pilou-asbaek",
+    "name": "Pilou Asbæk",
+    "image": "images/people/pilou-asbaek.jpg",
+    "bio": "Pilou Asbæk is a screen performer featured in the Lore-Clock archive who portrays The Mule in Foundation.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "rashida-jones",
+    "name": "Rashida Jones",
+    "image": "images/people/rashida-jones.jpg",
+    "bio": "Rashida Jones is a screen performer featured in the Lore-Clock archive who portrays Allison Becker in Silo.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "rebecca-ferguson",
+    "name": "Rebecca Ferguson",
+    "image": "images/people/rebecca-ferguson.jpg",
+    "bio": "Swedish actress celebrated for Mission: Impossible, Dune, and The White Queen. She stars in and executive produces Silo as engineer-turned-sheriff Juliette Nichols.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "remmie-milner",
+    "name": "Remmie Milner",
+    "image": "images/people/remmie-milner.jpg",
+    "bio": "Remmie Milner is a screen performer featured in the Lore-Clock archive who portrays Shirley Campbell in Silo.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "ricky-he",
+    "name": "Ricky He",
+    "image": "images/people/ricky-he.jpg",
+    "bio": "Ricky He is a screen performer featured in the Lore-Clock archive who portrays Kenny Liu in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "robert-downey-jr",
+    "name": "Robert Downey Jr.",
+    "image": "images/people/robert-downey-jr.jpg",
+    "bio": "Academy Award-winning actor whose portrayal of Tony Stark launched the Marvel Cinematic Universe. He returns to the franchise as Victor Von Doom in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "robert-king",
+    "name": "Robert King",
+    "image": "images/people/robert-king.jpg",
+    "bio": "Writer, director, and producer who co-created The Good Wife, The Good Fight, and Evil alongside Michelle King. He frequently directs pivotal episodes of Evil.",
+    "roles": [
+      "Creator",
+      "Director",
+      "Writer"
+    ]
+  },
+  {
+    "id": "rockne-s-obannon",
+    "name": "Rockne S. O'Bannon",
+    "image": "images/people/rockne-s-obannon.jpg",
+    "bio": "Rockne S. O'Bannon is a television creative featured in the Lore-Clock archive who wrote for Evil.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "ron-underwood",
+    "name": "Ron Underwood",
+    "image": "images/people/ron-underwood.jpg",
+    "bio": "Ron Underwood is a television creative featured in the Lore-Clock archive who directed for Evil.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "ronald-d-moore",
+    "name": "Ronald D. Moore",
+    "image": "images/people/ronald-d-moore.jpg",
+    "bio": "Emmy-winning television writer and producer behind Battlestar Galactica and Outlander. He co-created the alternate-history space drama For All Mankind.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "roxann-dawson",
+    "name": "Roxann Dawson",
+    "image": "images/people/roxann-dawson.jpg",
+    "bio": "Roxann Dawson is a television creative featured in the Lore-Clock archive who directed for Foundation.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "rupert-sanders",
+    "name": "Rupert Sanders",
+    "image": "",
+    "bio": "Rupert Sanders is a television creative featured in the Lore-Clock archive who directed for Foundation.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "sammi-hanratty",
+    "name": "Sammi Hanratty",
+    "image": "images/people/sammi-hanratty.jpg",
+    "bio": "Sammi Hanratty is a screen performer featured in the Lore-Clock archive who portrays Teen Misty Quigley in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "sarah-desjardins",
+    "name": "Sarah Desjardins",
+    "image": "images/people/sarah-desjardins.jpg",
+    "bio": "Sarah Desjardins is a screen performer featured in the Lore-Clock archive who portrays Callie Sadecki in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "sarah-jones",
+    "name": "Sarah Jones",
+    "image": "images/people/sarah-jones.jpg",
+    "bio": "Sarah Jones is a screen performer featured in the Lore-Clock archive who portrays Tracy Stevens in For All Mankind.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "scott-mccord",
+    "name": "Scott McCord",
+    "image": "images/people/scott-mccord.jpg",
+    "bio": "Scott McCord is a screen performer featured in the Lore-Clock archive who portrays Victor Kavanaugh in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "sebastian-stan",
+    "name": "Sebastian Stan",
+    "image": "images/people/sebastian-stan.jpg",
+    "bio": "Sebastian Stan is a screen performer featured in the Lore-Clock archive who portrays Bucky Barnes / Winter Soldier in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "sergio-mimica-gezzan",
+    "name": "Sergio Mimica-Gezzan",
+    "image": "images/people/sergio-mimica-gezzan.jpg",
+    "bio": "Sergio Mimica-Gezzan is a television creative featured in the Lore-Clock archive who directed for For All Mankind.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "seth-gordon",
+    "name": "Seth Gordon",
+    "image": "images/people/seth-gordon.jpg",
+    "bio": "Seth Gordon is a television creative featured in the Lore-Clock archive who directed for For All Mankind.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "shantel-vansanten",
+    "name": "Shantel VanSanten",
+    "image": "images/people/shantel-vansanten.jpg",
+    "bio": "Shantel VanSanten is a screen performer featured in the Lore-Clock archive who portrays Karen Baldwin in For All Mankind.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "shaun-majumder",
+    "name": "Shaun Majumder",
+    "image": "images/people/shaun-majumder.jpg",
+    "bio": "Shaun Majumder is a screen performer featured in the Lore-Clock archive who portrays Father Khatri in From.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "simone-kessell",
+    "name": "Simone Kessell",
+    "image": "images/people/simone-kessell.jpg",
+    "bio": "Simone Kessell is a screen performer featured in the Lore-Clock archive who portrays Adult Lottie Matthews in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "sonya-walger",
+    "name": "Sonya Walger",
+    "image": "images/people/sonya-walger.jpg",
+    "bio": "Sonya Walger is a screen performer featured in the Lore-Clock archive who portrays Molly Cobb in For All Mankind.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "sophie-nelisse",
+    "name": "Sophie Nélisse",
+    "image": "images/people/sophie-nelisse.jpg",
+    "bio": "Sophie Nélisse is a screen performer featured in the Lore-Clock archive who portrays Teen Shauna Shipman in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "sophie-thatcher",
+    "name": "Sophie Thatcher",
+    "image": "images/people/sophie-thatcher.jpg",
+    "bio": "Sophie Thatcher is a screen performer featured in the Lore-Clock archive who portrays Teen Natalie Scatorccio in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "stephen-mcfeely",
+    "name": "Stephen McFeely",
+    "image": "",
+    "bio": "Screenwriter known for scripting the Captain America trilogy, Avengers: Infinity War, and Avengers: Endgame. He co-writes the screenplay for Avengers: Doomsday.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "steve-zahn",
+    "name": "Steve Zahn",
+    "image": "images/people/steve-zahn.jpg",
+    "bio": "Steve Zahn is a screen performer featured in the Lore-Clock archive who portrays Solo (Jimmy Conroy) in Silo.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "steven-krueger",
+    "name": "Steven Krueger",
+    "image": "images/people/steven-krueger.jpg",
+    "bio": "Steven Krueger is a screen performer featured in the Lore-Clock archive who portrays Coach Ben Scott in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "tawny-cypress",
+    "name": "Tawny Cypress",
+    "image": "images/people/tawny-cypress.jpg",
+    "bio": "American actress with extensive television credits in genre and drama series. She stars as adult Taissa Turner in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "ted-danson",
+    "name": "Ted Danson",
+    "image": "images/people/ted-danson.jpg",
+    "bio": "Emmy-winning actor celebrated for Cheers and The Good Place. He portrays neighborhood architect Michael across all four seasons.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "terrence-mann",
+    "name": "Terrence Mann",
+    "image": "images/people/terrence-mann.jpg",
+    "bio": "Terrence Mann is a screen performer featured in the Lore-Clock archive who portrays Brother Dusk (Cleon) in Foundation.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "tim-robbins",
+    "name": "Tim Robbins",
+    "image": "images/people/tim-robbins.jpg",
+    "bio": "Academy Award-winning actor and filmmaker known for The Shawshank Redemption and Mystic River. In Silo, he plays IT Head Bernard Holland.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "tom-hiddleston",
+    "name": "Tom Hiddleston",
+    "image": "images/people/tom-hiddleston.jpg",
+    "bio": "British actor celebrated for portraying Loki across film and television. He returns as the God of Stories in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "tom-holland",
+    "name": "Tom Holland",
+    "image": "images/people/tom-holland.jpg",
+    "bio": "Tom Holland is a screen performer featured in the Lore-Clock archive who portrays Peter Parker / Spider-Man in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "tramell-tillman",
+    "name": "Tramell Tillman",
+    "image": "images/people/tramell-tillman.jpg",
+    "bio": "Tramell Tillman is a screen performer featured in the Lore-Clock archive who portrays Seth Milchick in Severance.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "trent-odonnell",
+    "name": "Trent O'Donnell",
+    "image": "images/people/trent-odonnell.jpg",
+    "bio": "Trent O'Donnell is a television creative featured in the Lore-Clock archive who directed for The Good Place.",
+    "roles": [
+      "Director"
+    ]
+  },
+  {
+    "id": "vanessa-kirby",
+    "name": "Vanessa Kirby",
+    "image": "images/people/vanessa-kirby.jpg",
+    "bio": "Academy Award-nominated British actress known for The Crown and Mission: Impossible. She portrays Sue Storm, the Invisible Woman, in Avengers: Doomsday.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "warren-kole",
+    "name": "Warren Kole",
+    "image": "images/people/warren-kole.jpg",
+    "bio": "Warren Kole is a screen performer featured in the Lore-Clock archive who portrays Adult Jeff Sadecki in Yellowjackets.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "william-jackson-harper",
+    "name": "William Jackson Harper",
+    "image": "images/people/william-jackson-harper.jpg",
+    "bio": "William Jackson Harper is a screen performer featured in the Lore-Clock archive who portrays Chidi Anagonye in The Good Place.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "wrenn-schmidt",
+    "name": "Wrenn Schmidt",
+    "image": "images/people/wrenn-schmidt.jpg",
+    "bio": "Wrenn Schmidt is a screen performer featured in the Lore-Clock archive who portrays Margo Madison in For All Mankind.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "young-mazino",
+    "name": "Young Mazino",
+    "image": "images/people/young-mazino.jpg",
+    "bio": "Young Mazino is a screen performer featured in the Lore-Clock archive who portrays Jesse in The Last of Us.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "zach-cherry",
+    "name": "Zach Cherry",
+    "image": "images/people/zach-cherry.jpg",
+    "bio": "Zach Cherry is a screen performer featured in the Lore-Clock archive who portrays Dylan G. / Dylan George in Severance.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "tracy-morgan",
+    "name": "Tracy Morgan",
+    "image": "images/people/tracy-morgan.jpg",
+    "bio": "Tracy Morgan is an Emmy-nominated comedian and actor who stars as disgraced former NFL running back Reggie Dinkins.",
+    "roles": [
+      "Cast",
+      "Executive Producer"
+    ]
+  },
+  {
+    "id": "daniel-radcliffe",
+    "name": "Daniel Radcliffe",
+    "image": "images/people/daniel-radcliffe.jpg",
+    "bio": "Daniel Radcliffe is a stage and screen actor who portrays anxious documentarian Arthur Tobin in The Fall and Rise of Reggie Dinkins.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "erika-alexander",
+    "name": "Erika Alexander",
+    "image": "images/people/erika-alexander.jpg",
+    "bio": "Erika Alexander is a television and film actor who portrays Reggie's ex-wife and business manager Monica Reese-Dinkins.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "bobby-moynihan",
+    "name": "Bobby Moynihan",
+    "image": "images/people/bobby-moynihan.jpg",
+    "bio": "Bobby Moynihan is a comedian and actor who plays Reggie's loyal former teammate and basement-dwelling social media manager Rusty Boyd.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "precious-way",
+    "name": "Precious Way",
+    "image": "images/people/precious-way.jpg",
+    "bio": "Precious Way is an actor and recording artist who portrays Reggie's ambitious fiancée Brina in The Fall and Rise of Reggie Dinkins.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jalyn-hall",
+    "name": "Jalyn Hall",
+    "image": "images/people/jalyn-hall.jpg",
+    "bio": "Jalyn Hall is a screen actor who portrays Reggie and Monica's teenage son Carmelo in The Fall and Rise of Reggie Dinkins.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "robert-carlock",
+    "name": "Robert Carlock",
+    "image": "",
+    "bio": "Robert Carlock is an Emmy-winning comedy writer and showrunner who co-created The Fall and Rise of Reggie Dinkins with Sam Means.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "sam-means",
+    "name": "Sam Means",
+    "image": "images/people/sam-means.jpg",
+    "bio": "Sam Means is an Emmy-winning comedy writer and producer who co-created The Fall and Rise of Reggie Dinkins with Robert Carlock.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "rhys-thomas",
+    "name": "Rhys Thomas",
+    "image": "images/people/rhys-thomas.jpg",
+    "bio": "Rhys Thomas is a comedy director and executive producer who helms episodes of The Fall and Rise of Reggie Dinkins.",
+    "roles": [
+      "Director",
+      "Executive Producer"
+    ]
+  },
+  {
+    "id": "john-carpenter",
+    "name": "John Carpenter",
+    "image": "images/people/john-carpenter.jpg",
+    "bio": "Master horror filmmaker and composer who co-created Halloween (1978), directed the original film, and scored its iconic theme.",
+    "roles": [
+      "Creator",
+      "Director",
+      "Writer"
+    ]
+  },
+  {
+    "id": "debra-hill",
+    "name": "Debra Hill",
+    "image": "images/people/debra-hill.jpg",
+    "bio": "Pioneering screenwriter and producer who co-created Halloween (1978) with John Carpenter and shaped the early franchise.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "jamie-lee-curtis",
+    "name": "Jamie Lee Curtis",
+    "image": "images/people/jamie-lee-curtis.jpg",
+    "bio": "Academy Award-winning actress who originated the role of Laurie Strode in Halloween (1978) and returned across multiple timelines through Halloween Ends.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "donald-pleasence",
+    "name": "Donald Pleasence",
+    "image": "images/people/donald-pleasence.jpg",
+    "bio": "Acclaimed British actor who portrayed Dr. Sam Loomis across five classic Halloween installments from 1978 through 1995.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "nick-castle",
+    "name": "Nick Castle",
+    "image": "images/people/nick-castle.jpg",
+    "bio": "Filmmaker and performer who originated the physical presence of Michael Myers (The Shape) in Halloween (1978) and returned for cameo appearances in the Blumhouse trilogy.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "david-gordon-green",
+    "name": "David Gordon Green",
+    "image": "images/people/david-gordon-green.jpg",
+    "bio": "Filmmaker who directed and co-wrote the Blumhouse Halloween trilogy (2018–2022), returning the series to a direct continuation of the 1978 original.",
+    "roles": [
+      "Director",
+      "Writer"
+    ]
+  },
+  {
+    "id": "danny-mcbride",
+    "name": "Danny McBride",
+    "image": "images/people/danny-mcbride.jpg",
+    "bio": "Screenwriter, actor, and producer who co-wrote the Blumhouse Halloween trilogy alongside David Gordon Green.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "judy-greer",
+    "name": "Judy Greer",
+    "image": "images/people/judy-greer.jpg",
+    "bio": "American actress who portrays Karen Nelson, Laurie Strode's daughter, in Halloween (2018) and Halloween Kills.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "andi-matichak",
+    "name": "Andi Matichak",
+    "image": "images/people/andi-matichak.jpg",
+    "bio": "American actress who stars as Allyson Nelson, Laurie Strode's granddaughter, across the 2018–2022 Halloween trilogy.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "danielle-harris",
+    "name": "Danielle Harris",
+    "image": "images/people/danielle-harris.jpg",
+    "bio": "Horror icon who portrayed Jamie Lloyd in Halloween 4 and 5, and later played Annie Brackett in the 2007 and 2009 reboot films.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "rob-zombie",
+    "name": "Rob Zombie",
+    "image": "images/people/rob-zombie.jpg",
+    "bio": "Filmmaker and musician who wrote and directed the 2007 reimagining of Halloween and its 2009 sequel.",
+    "roles": [
+      "Director",
+      "Writer"
+    ]
+  }
+];

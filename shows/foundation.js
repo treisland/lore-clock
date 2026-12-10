@@ -781,4 +781,95 @@ window.LORE_SHOWS.foundation = {
       ],
     },
   ],
+  credits: {
+    "creators": [
+      {
+        "personId": "david-s-goyer",
+        "role": "Creator & Showrunner"
+      },
+      {
+        "personId": "josh-friedman",
+        "role": "Creator"
+      }
+    ],
+    "directors": [
+      {
+        "personId": "alex-graves",
+        "role": "Director"
+      },
+      {
+        "personId": "david-s-goyer",
+        "role": "Director"
+      },
+      {
+        "personId": "rupert-sanders",
+        "role": "Director"
+      },
+      {
+        "personId": "roxann-dawson",
+        "role": "Director"
+      }
+    ],
+    "writers": [
+      {
+        "personId": "david-s-goyer",
+        "role": "Writer"
+      },
+      {
+        "personId": "jane-espenson",
+        "role": "Writer"
+      },
+      {
+        "personId": "josh-friedman",
+        "role": "Writer"
+      }
+    ],
+    "cast": [
+      {
+        "personId": "jared-harris",
+        "character": "Hari Seldon",
+        "dossierId": "hari-seldon"
+      },
+      {
+        "personId": "lou-llobell",
+        "character": "Gaal Dornick",
+        "dossierId": "gaal-dornick"
+      },
+      {
+        "personId": "leah-harvey",
+        "character": "Salvor Hardin",
+        "dossierId": "salvor-hardin"
+      },
+      {
+        "personId": "lee-pace",
+        "character": "Brother Day (Cleon)",
+        "dossierId": "brother-day-cleon"
+      },
+      {
+        "personId": "terrence-mann",
+        "character": "Brother Dusk (Cleon)",
+        "dossierId": "brother-day-cleon"
+      },
+      {
+        "personId": "cassian-bilton",
+        "character": "Brother Dawn (Cleon)",
+        "dossierId": "brother-day-cleon"
+      },
+      {
+        "personId": "laura-birn",
+        "character": "Lady Demerzel",
+        "dossierId": "demerzel"
+      },
+      {
+        "personId": "pilou-asbaek",
+        "character": "The Mule",
+        "dossierId": "the-mule"
+      },
+      {
+        "personId": "ben-daniels",
+        "character": "General Bel Riose",
+        "dossierId": "bel-riose"
+      }
+    ]
+  },
 };

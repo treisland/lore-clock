@@ -1389,4 +1389,110 @@ window.LORE_SHOWS["the-good-place"] = {
       ]
     }
   ],
+  credits: {
+    "creators": [
+      {
+        "personId": "mike-schur",
+        "role": "Creator & Showrunner"
+      }
+    ],
+    "directors": [
+      {
+        "personId": "mike-schur",
+        "role": "Director"
+      },
+      {
+        "personId": "drew-goddard",
+        "role": "Director"
+      },
+      {
+        "personId": "beth-mccarthy-miller",
+        "role": "Director"
+      },
+      {
+        "personId": "trent-odonnell",
+        "role": "Director"
+      }
+    ],
+    "writers": [
+      {
+        "personId": "mike-schur",
+        "role": "Writer"
+      },
+      {
+        "personId": "jen-statsky",
+        "role": "Writer"
+      },
+      {
+        "personId": "alan-yang",
+        "role": "Writer"
+      },
+      {
+        "personId": "megan-amram",
+        "role": "Writer"
+      }
+    ],
+    "cast": [
+      {
+        "personId": "kristen-bell",
+        "character": "Eleanor Shellstrop",
+        "dossierId": "eleanor-shellstrop"
+      },
+      {
+        "personId": "william-jackson-harper",
+        "character": "Chidi Anagonye",
+        "dossierId": "chidi-anagonye"
+      },
+      {
+        "personId": "jameela-jamil",
+        "character": "Tahani Al-Jamil",
+        "dossierId": "tahani-al-jamil"
+      },
+      {
+        "personId": "manny-jacinto",
+        "character": "Jason Mendoza / Jianyu Li",
+        "dossierId": "jason-mendoza"
+      },
+      {
+        "personId": "ted-danson",
+        "character": "Michael",
+        "dossierId": "michael"
+      },
+      {
+        "personId": "darcy-carden",
+        "character": "Janet / Bad Janet",
+        "dossierId": "janet"
+      },
+      {
+        "personId": "maribeth-monroe",
+        "character": "Mindy St. Claire",
+        "dossierId": "mindy-st-claire"
+      },
+      {
+        "personId": "marc-evan-jackson",
+        "character": "Shawn",
+        "dossierId": "shawn"
+      },
+      {
+        "personId": "maya-rudolph",
+        "character": "Judge Gen (Hydrogen)",
+        "dossierId": "judge-gen"
+      },
+      {
+        "personId": "michael-mckean",
+        "character": "Doug Forcett",
+        "dossierId": "doug-forcett"
+      },
+      {
+        "personId": "jason-mantzoukas",
+        "character": "Derek Hostetler",
+        "dossierId": "derek-hostetler"
+      },
+      {
+        "personId": "adam-scott",
+        "character": "Trevor",
+        "dossierId": "trevor-demon"
+      }
+    ]
+  },
 };

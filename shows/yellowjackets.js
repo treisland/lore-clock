@@ -1487,4 +1487,143 @@ window.LORE_SHOWS.yellowjackets = {
       ]
     }
   ],
+  credits: {
+    "creators": [
+      {
+        "personId": "ashley-lyle",
+        "role": "Creator & Co-Showrunner"
+      },
+      {
+        "personId": "bart-nickerson",
+        "role": "Creator & Co-Showrunner"
+      }
+    ],
+    "directors": [
+      {
+        "personId": "karyn-kusama",
+        "role": "Director"
+      },
+      {
+        "personId": "bart-nickerson",
+        "role": "Director"
+      },
+      {
+        "personId": "jamie-travis",
+        "role": "Director"
+      },
+      {
+        "personId": "eva-sorhaug",
+        "role": "Director"
+      }
+    ],
+    "writers": [
+      {
+        "personId": "ashley-lyle",
+        "role": "Writer"
+      },
+      {
+        "personId": "bart-nickerson",
+        "role": "Writer"
+      },
+      {
+        "personId": "jonathan-lisco",
+        "role": "Writer"
+      },
+      {
+        "personId": "ameni-rozsa",
+        "role": "Writer"
+      }
+    ],
+    "cast": [
+      {
+        "personId": "melanie-lynskey",
+        "character": "Adult Shauna Shipman",
+        "dossierId": "shauna-shipman"
+      },
+      {
+        "personId": "sophie-nelisse",
+        "character": "Teen Shauna Shipman",
+        "dossierId": "shauna-shipman"
+      },
+      {
+        "personId": "tawny-cypress",
+        "character": "Adult Taissa Turner",
+        "dossierId": "taissa-turner"
+      },
+      {
+        "personId": "jasmin-savoy-brown",
+        "character": "Teen Taissa Turner",
+        "dossierId": "taissa-turner"
+      },
+      {
+        "personId": "christina-ricci",
+        "character": "Adult Misty Quigley",
+        "dossierId": "misty-quigley"
+      },
+      {
+        "personId": "sammi-hanratty",
+        "character": "Teen Misty Quigley",
+        "dossierId": "misty-quigley"
+      },
+      {
+        "personId": "juliette-lewis",
+        "character": "Adult Natalie Scatorccio",
+        "dossierId": "natalie-scatorccio"
+      },
+      {
+        "personId": "sophie-thatcher",
+        "character": "Teen Natalie Scatorccio",
+        "dossierId": "natalie-scatorccio"
+      },
+      {
+        "personId": "simone-kessell",
+        "character": "Adult Lottie Matthews",
+        "dossierId": "lottie-matthews"
+      },
+      {
+        "personId": "courtney-eaton",
+        "character": "Teen Lottie Matthews",
+        "dossierId": "lottie-matthews"
+      },
+      {
+        "personId": "lauren-ambrose",
+        "character": "Adult Vanessa 'Van' Palmer",
+        "dossierId": "van-palmer"
+      },
+      {
+        "personId": "liv-hewson",
+        "character": "Teen Vanessa 'Van' Palmer",
+        "dossierId": "van-palmer"
+      },
+      {
+        "personId": "ella-purnell",
+        "character": "Jackie Taylor",
+        "dossierId": "jackie-taylor"
+      },
+      {
+        "personId": "steven-krueger",
+        "character": "Coach Ben Scott",
+        "dossierId": "coach-ben-scott"
+      },
+      {
+        "personId": "kevin-alves",
+        "character": "Teen Travis Martinez",
+        "dossierId": "travis-martinez"
+      },
+      {
+        "personId": "andres-soto",
+        "character": "Adult Travis Martinez",
+        "dossierId": "travis-martinez"
+      },
+      {
+        "personId": "sarah-desjardins",
+        "character": "Callie Sadecki",
+        "dossierId": "callie-sadecki"
+      },
+      {
+        "personId": "warren-kole",
+        "character": "Adult Jeff Sadecki"
+      }
+    ]
+  },
 };

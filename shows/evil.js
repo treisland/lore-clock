@@ -1286,4 +1286,99 @@ window.LORE_SHOWS.evil = {
       ]
     }
   ],
+  credits: {
+    "creators": [
+      {
+        "personId": "robert-king",
+        "role": "Creator & Co-Showrunner"
+      },
+      {
+        "personId": "michelle-king",
+        "role": "Creator & Co-Showrunner"
+      }
+    ],
+    "directors": [
+      {
+        "personId": "robert-king",
+        "role": "Director"
+      },
+      {
+        "personId": "ron-underwood",
+        "role": "Director"
+      },
+      {
+        "personId": "gloria-muzio",
+        "role": "Director"
+      },
+      {
+        "personId": "michael-zinberg",
+        "role": "Director"
+      }
+    ],
+    "writers": [
+      {
+        "personId": "robert-king",
+        "role": "Writer"
+      },
+      {
+        "personId": "michelle-king",
+        "role": "Writer"
+      },
+      {
+        "personId": "rockne-s-obannon",
+        "role": "Writer"
+      }
+    ],
+    "cast": [
+      {
+        "personId": "katja-herbers",
+        "character": "Dr. Kristen Bouchard",
+        "dossierId": "kristen-bouchard"
+      },
+      {
+        "personId": "mike-colter",
+        "character": "Father David Acosta",
+        "dossierId": "david-acosta"
+      },
+      {
+        "personId": "aasif-mandvi",
+        "character": "Ben Shakir",
+        "dossierId": "ben-shakir"
+      },
+      {
+        "personId": "michael-emerson",
+        "character": "Dr. Leland Townsend",
+        "dossierId": "leland-townsend"
+      },
+      {
+        "personId": "andrea-martin",
+        "character": "Sister Andrea",
+        "dossierId": "sister-andrea"
+      },
+      {
+        "personId": "christine-lahti",
+        "character": "Sheryl Luria",
+        "dossierId": "sheryl-luria"
+      },
+      {
+        "personId": "marti-matulis",
+        "character": "George the Incubus",
+        "dossierId": "george-incubus"
+      },
+      {
+        "personId": "li-jun-li",
+        "character": "Grace Ling",
+        "dossierId": "grace-ling"
+      },
+      {
+        "personId": "maddy-crocco",
+        "character": "Lexis Bouchard",
+        "dossierId": "lexis-bouchard"
+      },
+      {
+        "personId": "kurt-fuller",
+        "character": "Dr. Kurt Boggs"
+      }
+    ]
+  },
 };

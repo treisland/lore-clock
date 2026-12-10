@@ -826,4 +826,98 @@ window.LORE_SHOWS.silo = {
       ],
     },
   ],
+  credits: {
+    "creators": [
+      {
+        "personId": "graham-yost",
+        "role": "Creator & Showrunner"
+      }
+    ],
+    "directors": [
+      {
+        "personId": "morten-tyldum",
+        "role": "Director"
+      },
+      {
+        "personId": "michael-dinner",
+        "role": "Director"
+      },
+      {
+        "personId": "amber-templemore",
+        "role": "Director"
+      },
+      {
+        "personId": "adam-bernstein",
+        "role": "Director"
+      }
+    ],
+    "writers": [
+      {
+        "personId": "graham-yost",
+        "role": "Writer"
+      },
+      {
+        "personId": "fred-golan",
+        "role": "Writer"
+      },
+      {
+        "personId": "cassie-pappas",
+        "role": "Writer"
+      },
+      {
+        "personId": "jessica-blaire",
+        "role": "Writer"
+      }
+    ],
+    "cast": [
+      {
+        "personId": "rebecca-ferguson",
+        "character": "Juliette Nichols",
+        "dossierId": "juliette-nichols"
+      },
+      {
+        "personId": "tim-robbins",
+        "character": "Bernard Holland",
+        "dossierId": "bernard-holland"
+      },
+      {
+        "personId": "common",
+        "character": "Robert Sims",
+        "dossierId": "robert-sims"
+      },
+      {
+        "personId": "avi-nash",
+        "character": "Lukas Kyle",
+        "dossierId": "lukas-kyle"
+      },
+      {
+        "personId": "harriet-walter",
+        "character": "Martha Walker",
+        "dossierId": "martha-walker"
+      },
+      {
+        "personId": "steve-zahn",
+        "character": "Solo (Jimmy Conroy)",
+        "dossierId": "solo-jimmy-conroy"
+      },
+      {
+        "personId": "remmie-milner",
+        "character": "Shirley Campbell",
+        "dossierId": "shirley-campbell"
+      },
+      {
+        "personId": "chinaza-uche",
+        "character": "Paul Billings",
+        "dossierId": "billings-paul"
+      },
+      {
+        "personId": "david-oyelowo",
+        "character": "Sheriff Holston Becker"
+      },
+      {
+        "personId": "rashida-jones",
+        "character": "Allison Becker"
+      }
+    ]
+  },
 };
