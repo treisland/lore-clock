@@ -150,3 +150,148 @@ html[data-theme="doom-stark"] {
   --accent-gold: #fbbf24;
   --accent-gold-glow: rgba(251, 191, 36, 0.5);
 }
+
+/* SILO Themes */
+html[data-theme="silo-steel"] {
+  --bg-void: #07090b;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.52);
+  --accent-primary: #f59e0b;
+  --accent-primary-glow: rgba(245, 158, 11, 0.45);
+  --accent-gold: #94a3b8;
+  --accent-gold-glow: rgba(148, 163, 184, 0.35);
+}
+html[data-theme="silo-it"] {
+  --bg-void: #050a0c;
+  --accent-red: #f43f5e;
+  --accent-red-glow: rgba(244, 63, 94, 0.55);
+  --accent-primary: #38bdf8;
+  --accent-primary-glow: rgba(56, 189, 248, 0.45);
+  --accent-gold: #fbbf24;
+  --accent-gold-glow: rgba(251, 191, 36, 0.42);
+}
+html[data-theme="silo-outside"] {
+  --bg-void: #090806;
+  --accent-red: #dc2626;
+  --accent-red-glow: rgba(220, 38, 38, 0.55);
+  --accent-primary: #eab308;
+  --accent-primary-glow: rgba(234, 179, 8, 0.45);
+  --accent-gold: #34d399;
+  --accent-gold-glow: rgba(52, 211, 153, 0.4);
+}
+
+/* FOR ALL MANKIND Themes */
+html[data-theme="fam-apollo"] {
+  --bg-void: #050811;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.55);
+  --accent-primary: #60a5fa;
+  --accent-primary-glow: rgba(96, 165, 250, 0.45);
+  --accent-gold: #facc15;
+  --accent-gold-glow: rgba(250, 204, 21, 0.45);
+}
+html[data-theme="fam-mars"] {
+  --bg-void: #0c0605;
+  --accent-red: #dc2626;
+  --accent-red-glow: rgba(220, 38, 38, 0.58);
+  --accent-primary: #f97316;
+  --accent-primary-glow: rgba(249, 115, 22, 0.48);
+  --accent-gold: #fbbf24;
+  --accent-gold-glow: rgba(251, 191, 36, 0.42);
+}
+html[data-theme="fam-helios"] {
+  --bg-void: #06090e;
+  --accent-red: #f43f5e;
+  --accent-red-glow: rgba(244, 63, 94, 0.52);
+  --accent-primary: #22d3ee;
+  --accent-primary-glow: rgba(34, 211, 238, 0.45);
+  --accent-gold: #e2e8f0;
+  --accent-gold-glow: rgba(226, 232, 240, 0.35);
+}
+
+/* FOUNDATION Themes */
+html[data-theme="found-trantor"] {
+  --bg-void: #08060c;
+  --accent-red: #e11d48;
+  --accent-red-glow: rgba(225, 29, 72, 0.55);
+  --accent-primary: #fbbf24;
+  --accent-primary-glow: rgba(251, 191, 36, 0.48);
+  --accent-gold: #c084fc;
+  --accent-gold-glow: rgba(192, 132, 252, 0.42);
+}
+html[data-theme="found-terminus"] {
+  --bg-void: #050a0f;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.55);
+  --accent-primary: #38bdf8;
+  --accent-primary-glow: rgba(56, 189, 248, 0.48);
+  --accent-gold: #f59e0b;
+  --accent-gold-glow: rgba(245, 158, 11, 0.42);
+}
+html[data-theme="found-radiant"] {
+  --bg-void: #060812;
+  --accent-red: #f43f5e;
+  --accent-red-glow: rgba(244, 63, 94, 0.52);
+  --accent-primary: #34d399;
+  --accent-primary-glow: rgba(52, 211, 153, 0.45);
+  --accent-gold: #fde047;
+  --accent-gold-glow: rgba(253, 224, 71, 0.42);
+}
+
+/* SEVERANCE Themes */
+html[data-theme="sev-lumon"] {
+  --bg-void: #050a0c;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.55);
+  --accent-primary: #2dd4bf;
+  --accent-primary-glow: rgba(45, 212, 191, 0.48);
+  --accent-gold: #e2e8f0;
+  --accent-gold-glow: rgba(226, 232, 240, 0.35);
+}
+html[data-theme="sev-mdr"] {
+  --bg-void: #040907;
+  --accent-red: #f43f5e;
+  --accent-red-glow: rgba(244, 63, 94, 0.55);
+  --accent-primary: #10b981;
+  --accent-primary-glow: rgba(16, 185, 129, 0.48);
+  --accent-gold: #fbbf24;
+  --accent-gold-glow: rgba(251, 191, 36, 0.42);
+}
+html[data-theme="sev-coldharbor"] {
+  --bg-void: #060810;
+  --accent-red: #dc2626;
+  --accent-red-glow: rgba(220, 38, 38, 0.55);
+  --accent-primary: #38bdf8;
+  --accent-primary-glow: rgba(56, 189, 248, 0.45);
+  --accent-gold: #facc15;
+  --accent-gold-glow: rgba(250, 204, 21, 0.42);
+}
+
+/* THE LAST OF US Themes */
+html[data-theme="tlou-cordyceps"] {
+  --bg-void: #070805;
+  --accent-red: #dc2626;
+  --accent-red-glow: rgba(220, 38, 38, 0.55);
+  --accent-primary: #84cc16;
+  --accent-primary-glow: rgba(132, 204, 22, 0.45);
+  --accent-gold: #eab308;
+  --accent-gold-glow: rgba(234, 179, 8, 0.42);
+}
+html[data-theme="tlou-firefly"] {
+  --bg-void: #090805;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.55);
+  --accent-primary: #facc15;
+  --accent-primary-glow: rgba(250, 204, 21, 0.45);
+  --accent-gold: #34d399;
+  --accent-gold-glow: rgba(52, 211, 153, 0.4);
+}
+html[data-theme="tlou-jackson"] {
+  --bg-void: #06090b;
+  --accent-red: #f43f5e;
+  --accent-red-glow: rgba(244, 63, 94, 0.52);
+  --accent-primary: #38bdf8;
+  --accent-primary-glow: rgba(56, 189, 248, 0.45);
+  --accent-gold: #fbbf24;
+  --accent-gold-glow: rgba(251, 191, 36, 0.42);
+}

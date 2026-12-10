@@ -263,7 +263,30 @@ window.LORE_SHOWS.evil = {
       intelLabel: "UNIQUE GIFT",
       intelValue: "Direct Sight of Demonic Entities",
       appearances: ["Season 2", "Season 3", "Season 4"],
-      connections: ["david-acosta", "leland-townsend", "george-incubus"],
+      connections: ["david-acosta", "leland-townsend", "george-incubus", "the-entity"],
+      lens: [
+        {
+          label: "SECOND SIGHT",
+          title: "VISIBLE DEMONS",
+          value: "Perceives demonic manifestations plainly in hallways, confessionals, and hospital rooms.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+        {
+          label: "ARSENAL",
+          title: "GARDEN SHEARS & FAITH",
+          value: "Confronts literal fiends inside St. Joseph's using consecrated water and iron shears.",
+          accent: "gold",
+          minSeason: 3,
+        },
+        {
+          label: "RIVALRY",
+          title: "LELAND'S NEMESIS",
+          value: "Dismantled Leland Townsend's spiritual facade inside the monastery and parish.",
+          accent: "crimson",
+          minSeason: 3,
+        },
+      ],
     },
     {
       id: "sheryl-luria",
@@ -285,7 +308,30 @@ window.LORE_SHOWS.evil = {
       intelLabel: "KEY ORGANIZATION",
       intelValue: "DF (Demonic Corporate Front)",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
-      connections: ["leland-townsend", "kristen-bouchard", "rsm-fertility"],
+      connections: ["leland-townsend", "kristen-bouchard", "rsm-fertility", "timothy-antichrist"],
+      lens: [
+        {
+          label: "CORRUPTION",
+          title: "EDDIE & INFUSIONS",
+          value: "Kept a demonically linked doll and received mysterious youth-restoring drips.",
+          accent: "crimson",
+          minSeason: 2,
+        },
+        {
+          label: "ASCENSION",
+          title: "DF BOARDROOM",
+          value: "Climbed the corporate-occult ladder to prove she could outmaneuver Leland.",
+          accent: "gold",
+          minSeason: 3,
+        },
+        {
+          label: "REDEMPTION",
+          title: "THE USB EVIDENCE",
+          value: "Sacrificed her final days to leave Kristen proof of DF's crimes and Timothy's origin.",
+          accent: "emerald",
+          minSeason: 4,
+        },
+      ],
     },
     {
       id: "george-incubus",
@@ -308,6 +354,29 @@ window.LORE_SHOWS.evil = {
       intelValue: "Sleep Paralysis & Nightmares",
       appearances: ["Season 1", "Season 2", "Season 3"],
       connections: ["kristen-bouchard", "sister-andrea"],
+      lens: [
+        {
+          label: "PHENOMENON",
+          title: "SLEEP PARALYSIS",
+          value: "Strikes at 3:00 AM while Kristen lies immobilized, mocking her clinical rationalism.",
+          accent: "crimson",
+          minSeason: 1,
+        },
+        {
+          label: "AMBIGUITY",
+          title: "GUILT OR DEMON",
+          value: "Blurs the boundary between repressed trauma and genuine infernal visitation.",
+          accent: "gold",
+          minSeason: 1,
+        },
+        {
+          label: "COUNTERMEASURE",
+          title: "SISTER ANDREA'S EYES",
+          value: "Flees when confronted by consecrated prayer and Sister Andrea's direct sight.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "the-60-sigils",
@@ -329,7 +398,7 @@ window.LORE_SHOWS.evil = {
       intelLabel: "KEY ARTIFACT",
       intelValue: "60 Lineage Sigils & Vatican Codex",
       appearances: ["Season 2", "Season 3", "Season 4"],
-      connections: ["david-acosta", "leland-townsend", "rsm-fertility"],
+      connections: ["david-acosta", "leland-townsend", "rsm-fertility", "the-entity", "grace-ling"],
       lens: [
         {
           "label": "CODEX",
@@ -374,7 +443,30 @@ window.LORE_SHOWS.evil = {
       intelLabel: "CONSPIRACY LINK",
       intelValue: "Genetic Engineering + Occult Lineage",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
-      connections: ["kristen-bouchard", "leland-townsend", "sheryl-luria"],
+      connections: ["kristen-bouchard", "leland-townsend", "sheryl-luria", "lexis-bouchard", "timothy-antichrist"],
+      lens: [
+        {
+          label: "HARVEST",
+          title: "STOLEN EMBRYOS",
+          value: "Altered IVF lineages in secret labs linked to DF's demonic houses.",
+          accent: "crimson",
+          minSeason: 1,
+        },
+        {
+          label: "DAUGHTER",
+          title: "LEXIS BOUCHARD",
+          value: "Kristen's second child exhibits hidden demonic traits traced to RSM's clinic.",
+          accent: "gold",
+          minSeason: 2,
+        },
+        {
+          label: "VESSEL",
+          title: "PROJECT TIMOTHY",
+          value: "Used Kristen's stolen ovum to engineer the Sixty's prophesied heir.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+      ],
     },
     {
       id: "assessor-program",
@@ -396,7 +488,210 @@ window.LORE_SHOWS.evil = {
       intelLabel: "CASE RECORD",
       intelValue: "50 Investigated Phenomena (2019–2024)",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
-      connections: ["kristen-bouchard", "david-acosta", "ben-shakir"],
+      connections: ["kristen-bouchard", "david-acosta", "ben-shakir", "the-entity"],
+      lens: [
+        {
+          label: "TRIAD",
+          title: "FAITH, MIND & TECH",
+          value: "Paired a priest, forensic psychologist, and engineer to vet every miracle or haunting.",
+          accent: "gold",
+          minSeason: 1,
+        },
+        {
+          label: "CASELOAD",
+          title: "FIFTY INVESTIGATIONS",
+          value: "Probed cursed apps, haunted elevators, stigmatists, and DF corporate fronts.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+        {
+          label: "RELOCATION",
+          title: "TRANSFERRED TO ROME",
+          value: "Disbanded in New York and reconstituted under direct Vatican oversight.",
+          accent: "crimson",
+          minSeason: 4,
+        },
+      ],
+    },
+    {
+      id: "the-entity",
+      image: "images/evil/assessor-program.jpg",
+      imagePos: "center center",
+      iconKey: "cross",
+      type: "investigator",
+      categoryLabel: "VATICAN INTELLIGENCE",
+      title: "THE ENTITY",
+      subtitle: "Clandestine Papal Espionage Wing",
+      era: "CHURCH / VATICAN",
+      status: "ACTIVE IN ROME",
+      accent: "gold",
+      minSeason: 2,
+      timelineDate: "SEASON 2 – SEASON 4",
+      chronologyOrder: 5,
+      summary: "The Catholic Church's covert counter-demonic intelligence agency, operating out of Vatican shadows to track the Sixty and deploy remote-viewing operatives.",
+      briefing: "Led in New York by Victor LeConte, the Entity recruits David Acosta for psychic reconnaissance—bridging ancient exorcism lore with modern intelligence tradecraft.",
+      intelLabel: "PRIMARY TARGET",
+      intelValue: "The Sixty & DF's Global Network",
+      appearances: ["Season 2", "Season 3", "Season 4"],
+      connections: ["david-acosta", "the-60-sigils", "grace-ling", "assessor-program"],
+      lens: [
+        {
+          label: "TRADECRAFT",
+          title: "REMOTE VIEWING",
+          value: "Trained David Acosta to project his consciousness into distant demonic strongholds.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+        {
+          label: "HANDLER",
+          title: "VICTOR LECONTE",
+          value: "Coldly pragmatic Vatican liaison willing to bend moral rules to stop the Sixty.",
+          accent: "gold",
+          minSeason: 2,
+        },
+        {
+          label: "MANDATE",
+          title: "POVEGLIA COUNTER-OPS",
+          value: "Hunts down the sixty demonic bloodlines embedded across global institutions.",
+          accent: "crimson",
+          minSeason: 3,
+        },
+      ],
+    },
+    {
+      id: "grace-ling",
+      image: "images/evil/sigil-map.jpg",
+      imagePos: "center center",
+      iconKey: "cross",
+      type: "case",
+      categoryLabel: "PROPHETIC WITNESS",
+      title: "GRACE LING",
+      subtitle: "Mystic Prophetess // Witness of the 60",
+      era: "CHURCH / VATICAN",
+      status: "DISPLACED // PROPHETIC",
+      accent: "emerald",
+      minSeason: 1,
+      timelineDate: "SEASON 1 – SEASON 3",
+      chronologyOrder: 3,
+      summary: "A quiet mystic whose uncanny drawings and 'Let x = 9' predictions baffled Ben's sensors—and whose visions exposed the Sixty's grand sigil map.",
+      briefing: "Deported and later rescued from perilous captivity, Grace's prophetic sight proved genuine to the Entity, offering vital warnings about the Antichrist's timeline.",
+      intelLabel: "PROPHECY",
+      intelValue: "The 60 Sigils & Coming Reckoning",
+      appearances: ["Season 1", "Season 3"],
+      connections: ["david-acosta", "the-60-sigils", "the-entity"],
+      lens: [
+        {
+          label: "TEST CASE",
+          title: "LET X = 9",
+          value: "Predicted real-world tragedies and drew impossible schematics before they occurred.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "REVELATION",
+          title: "CODEX VISION",
+          value: "Translated the Poveglia sigil network for the Entity after escaping captivity.",
+          accent: "gold",
+          minSeason: 3,
+        },
+        {
+          label: "WARNING",
+          title: "THE THIRTY-EIGHTH DAY",
+          value: "Foresaw the accelerating convergence of the Sixty's apocalyptic timetable.",
+          accent: "crimson",
+          minSeason: 3,
+        },
+      ],
+    },
+    {
+      id: "lexis-bouchard",
+      image: "images/evil/lexis-bouchard.jpg",
+      imagePos: "center 12%",
+      iconKey: "horn",
+      type: "investigator",
+      categoryLabel: "BOUCHARD HOUSEHOLD // RSM",
+      title: "LEXIS BOUCHARD",
+      subtitle: "Kristen's Second Daughter // RSM Anomaly",
+      era: "ASSESSOR TEAM",
+      status: "SHIELDED BY FAMILY",
+      accent: "crimson",
+      minSeason: 2,
+      timelineDate: "SEASON 1 – SEASON 4",
+      chronologyOrder: 4,
+      summary: "Conceived through RSM Fertility, Lexis exhibits unsettling physical and spiritual anomalies—including a hidden tail and sharp teeth—that tie Kristen's home directly to the Sixty.",
+      briefing: "Targeted by Leland and Sheryl as a potential vessel of the demonic hierarchy, Lexis ultimately defies their grooming thanks to her sisters and Kristen's fierce protection.",
+      intelLabel: "BLOODLINE MARK",
+      intelValue: "RSM Fertility Alteration",
+      appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
+      connections: ["kristen-bouchard", "rsm-fertility", "sheryl-luria"],
+      lens: [
+        {
+          label: "ORIGIN",
+          title: "RSM CONCEPTION",
+          value: "Born after Kristen underwent IVF treatment at the Sixty-linked fertility clinic.",
+          accent: "crimson",
+          minSeason: 2,
+        },
+        {
+          label: "MANIFESTATION",
+          title: "MIRROR & TAIL",
+          value: "Hallucinates or manifests demonic anatomy when stressed or groomed by DF.",
+          accent: "gold",
+          minSeason: 2,
+        },
+        {
+          label: "DEFENSE",
+          title: "SISTERHOOD SHIELD",
+          value: "Protected by Kristen and her three sisters from Leland's influence.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+      ],
+    },
+    {
+      id: "timothy-antichrist",
+      image: "images/evil/rsm-fertility.jpg",
+      imagePos: "center center",
+      iconKey: "flask",
+      type: "antagonist",
+      categoryLabel: "THE SIXTY // PROJECT TIMOTHY",
+      title: "TIMOTHY (THE ANTICHRIST)",
+      subtitle: "Engineered Heir // Kristen's Stolen Ovum",
+      era: "DF / THE SIXTY",
+      status: "IN KRISTEN'S CUSTODY",
+      accent: "crimson",
+      minSeason: 3,
+      timelineDate: "SEASON 3 – SEASON 4",
+      chronologyOrder: 9,
+      summary: "Birthed through a surrogate using Kristen's stolen RSM Fertility egg and Leland's demonic rituals, Timothy was meant to usher in the Sixty's reign.",
+      briefing: "After Leland's plot collapsed and Sheryl exposed the truth, Kristen reclaimed Timothy—raising the prophesied Antichrist alongside her daughters in Rome.",
+      intelLabel: "CURRENT GUARDIAN",
+      intelValue: "Dr. Kristen Bouchard (Rome)",
+      appearances: ["Season 3", "Season 4"],
+      connections: ["kristen-bouchard", "leland-townsend", "rsm-fertility", "sheryl-luria"],
+      lens: [
+        {
+          label: "CONCEPTION",
+          title: "STOLEN OVUM",
+          value: "Harvested from Kristen's RSM Fertility records without her knowledge or consent.",
+          accent: "crimson",
+          minSeason: 3,
+        },
+        {
+          label: "PROPHECY",
+          title: "HEIR TO THE SIXTY",
+          value: "Anointed by DF's demonic houses to lead the coming global upheaval.",
+          accent: "gold",
+          minSeason: 4,
+        },
+        {
+          label: "CUSTODY",
+          title: "BAPTIZED & RECLAIMED",
+          value: "Taken in by Kristen after Leland's defeat, leaving his ultimate nature uncertain.",
+          accent: "emerald",
+          minSeason: 4,
+        },
+      ],
     },
   ],
   seasons: [
@@ -413,8 +708,7 @@ window.LORE_SHOWS.evil = {
             "kristen-bouchard",
             "david-acosta",
             "ben-shakir",
-            "assessor-program",
-            "george-incubus"
+            "assessor-program"
           ]
         },
         {
@@ -470,9 +764,9 @@ window.LORE_SHOWS.evil = {
           "airdate": "2019-11-07",
           "summary": "Tasked with vetting prophetess Grace Ling, the team witnesses an uncanny prediction come true. Sheryl begins a dangerous relationship with Leland.",
           "dossiers": [
+            "grace-ling",
             "david-acosta",
             "kristen-bouchard",
-            "sheryl-luria",
             "leland-townsend"
           ]
         },
@@ -819,8 +1113,8 @@ window.LORE_SHOWS.evil = {
           "dossiers": [
             "kristen-bouchard",
             "rsm-fertility",
-            "leland-townsend",
-            "sheryl-luria"
+            "lexis-bouchard",
+            "leland-townsend"
           ]
         }
       ]
@@ -917,6 +1211,7 @@ window.LORE_SHOWS.evil = {
           "dossiers": [
             "david-acosta",
             "sheryl-luria",
+            "timothy-antichrist",
             "leland-townsend"
           ]
         },
@@ -982,11 +1277,10 @@ window.LORE_SHOWS.evil = {
           "airdate": "2024-08-22",
           "summary": "An apocalyptic countdown begins as the Entity moves against the Sixty, forcing Kristen, David, and Ben into a final stand.",
           "dossiers": [
+            "the-entity",
             "the-60-sigils",
-            "kristen-bouchard",
-            "david-acosta",
-            "ben-shakir",
-            "leland-townsend"
+            "timothy-antichrist",
+            "kristen-bouchard"
           ]
         }
       ]
