@@ -729,4 +729,98 @@ window.LORE_SHOWS["the-last-of-us"] = {
       ],
     },
   ],
+  credits: {
+    "creators": [
+      {
+        "personId": "craig-mazin",
+        "role": "Creator & Co-Showrunner"
+      },
+      {
+        "personId": "neil-druckmann",
+        "role": "Creator & Co-Showrunner"
+      }
+    ],
+    "directors": [
+      {
+        "personId": "craig-mazin",
+        "role": "Director"
+      },
+      {
+        "personId": "neil-druckmann",
+        "role": "Director"
+      },
+      {
+        "personId": "peter-hoar",
+        "role": "Director"
+      },
+      {
+        "personId": "ali-abbasi",
+        "role": "Director"
+      }
+    ],
+    "writers": [
+      {
+        "personId": "craig-mazin",
+        "role": "Writer"
+      },
+      {
+        "personId": "neil-druckmann",
+        "role": "Writer"
+      },
+      {
+        "personId": "halley-wegryn-gross",
+        "role": "Writer"
+      }
+    ],
+    "cast": [
+      {
+        "personId": "pedro-pascal",
+        "character": "Joel Miller",
+        "dossierId": "joel-miller"
+      },
+      {
+        "personId": "bella-ramsey",
+        "character": "Ellie Williams",
+        "dossierId": "ellie-williams"
+      },
+      {
+        "personId": "gabriel-luna",
+        "character": "Tommy Miller",
+        "dossierId": "tommy-miller"
+      },
+      {
+        "personId": "anna-torv",
+        "character": "Tess Servopoulos",
+        "dossierId": "tess-servopoulos"
+      },
+      {
+        "personId": "nick-offerman",
+        "character": "Bill",
+        "dossierId": "bill-and-frank"
+      },
+      {
+        "personId": "murray-bartlett",
+        "character": "Frank",
+        "dossierId": "bill-and-frank"
+      },
+      {
+        "personId": "merle-dandridge",
+        "character": "Marlene",
+        "dossierId": "marlene-fireflies"
+      },
+      {
+        "personId": "kaitlyn-dever",
+        "character": "Abby Anderson",
+        "dossierId": "abby-anderson"
+      },
+      {
+        "personId": "isabela-merced",
+        "character": "Dina"
+      },
+      {
+        "personId": "young-mazino",
+        "character": "Jesse"
+      }
+    ]
+  },
 };

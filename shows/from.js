@@ -1268,4 +1268,89 @@ window.LORE_SHOWS.from = {
       ]
     }
   ],
+  credits: {
+    "creators": [
+      {
+        "personId": "john-griffin",
+        "role": "Creator & Writer"
+      }
+    ],
+    "directors": [
+      {
+        "personId": "jack-bender",
+        "role": "Director & Executive Producer"
+      },
+      {
+        "personId": "jeff-renfroe",
+        "role": "Director"
+      }
+    ],
+    "writers": [
+      {
+        "personId": "john-griffin",
+        "role": "Writer"
+      },
+      {
+        "personId": "jeff-pinkner",
+        "role": "Writer & Showrunner"
+      }
+    ],
+    "cast": [
+      {
+        "personId": "harold-perrineau",
+        "character": "Boyd Stevens",
+        "dossierId": "boyd-stevens"
+      },
+      {
+        "personId": "catalina-sandino-moreno",
+        "character": "Tabitha Matthews",
+        "dossierId": "tabitha-matthews"
+      },
+      {
+        "personId": "eion-bailey",
+        "character": "Jim Matthews"
+      },
+      {
+        "personId": "david-alpay",
+        "character": "Jade Herrera",
+        "dossierId": "jade-herrera"
+      },
+      {
+        "personId": "scott-mccord",
+        "character": "Victor Kavanaugh",
+        "dossierId": "victor-kavanaugh"
+      },
+      {
+        "personId": "elizabeth-saunders",
+        "character": "Donna Raines",
+        "dossierId": "donna-raines"
+      },
+      {
+        "personId": "pegah-ghafoori",
+        "character": "Fatima Hassan",
+        "dossierId": "fatima-hassan"
+      },
+      {
+        "personId": "avery-konrad",
+        "character": "Sara Myers",
+        "dossierId": "sara-myers"
+      },
+      {
+        "personId": "ricky-he",
+        "character": "Kenny Liu"
+      },
+      {
+        "personId": "chloe-van-landschoot",
+        "character": "Kristi Miller"
+      },
+      {
+        "personId": "corteon-moore",
+        "character": "Ellis Stevens"
+      },
+      {
+        "personId": "shaun-majumder",
+        "character": "Father Khatri"
+      }
+    ]
+  },
 };

@@ -771,4 +771,77 @@ window.LORE_SHOWS.severance = {
       ],
     },
   ],
+  credits: {
+    "creators": [
+      {
+        "personId": "dan-erickson",
+        "role": "Creator & Showrunner"
+      }
+    ],
+    "directors": [
+      {
+        "personId": "ben-stiller",
+        "role": "Director & Executive Producer"
+      }
+    ],
+    "writers": [
+      {
+        "personId": "dan-erickson",
+        "role": "Writer"
+      },
+      {
+        "personId": "andrew-colville",
+        "role": "Writer"
+      }
+    ],
+    "cast": [
+      {
+        "personId": "adam-scott",
+        "character": "Mark S. / Mark Scout",
+        "dossierId": "mark-scout"
+      },
+      {
+        "personId": "britt-lower",
+        "character": "Helly R. / Helena Eagan",
+        "dossierId": "helly-riggs"
+      },
+      {
+        "personId": "john-turturro",
+        "character": "Irving B. / Irving Bailiff",
+        "dossierId": "irving-bailiff"
+      },
+      {
+        "personId": "zach-cherry",
+        "character": "Dylan G. / Dylan George",
+        "dossierId": "dylan-george"
+      },
+      {
+        "personId": "patricia-arquette",
+        "character": "Harmony Cobel / Mrs. Selvig",
+        "dossierId": "harmony-cobel"
+      },
+      {
+        "personId": "tramell-tillman",
+        "character": "Seth Milchick",
+        "dossierId": "seth-milchick"
+      },
+      {
+        "personId": "dichen-lachman",
+        "character": "Ms. Casey / Gemma Scout",
+        "dossierId": "ms-casey"
+      },
+      {
+        "personId": "christopher-walken",
+        "character": "Burt Goodman"
+      },
+      {
+        "personId": "jen-tullock",
+        "character": "Devon Scout-Hale"
+      },
+      {
+        "personId": "michael-chernus",
+        "character": "Ricken Lazlo Hale"
+      }
+    ]
+  },
 };

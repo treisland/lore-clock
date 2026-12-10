@@ -77,8 +77,14 @@ const LEAK_PATTERNS = [
 ];
 
 function loadLoreData() {
-  const sandbox = { window: { LORE_SHOWS: {}, LORE_CATALOG: [] } };
+  const sandbox = { window: { LORE_SHOWS: {}, LORE_CATALOG: [], LORE_PEOPLE: [] } };
   vm.createContext(sandbox);
+
+  const peoplePath = path.join(ROOT, "shows", "people.js");
+  if (!fs.existsSync(peoplePath)) {
+    throw new Error(`Missing people registry file: ${peoplePath}`);
+  }
+  vm.runInContext(fs.readFileSync(peoplePath, "utf8"), sandbox, { filename: "people.js" });
 
   const registryPath = path.join(ROOT, "shows", "registry.js");
   vm.runInContext(fs.readFileSync(registryPath, "utf8"), sandbox, { filename: "registry.js" });
@@ -133,8 +139,46 @@ function checkLeaks(text, context, errors) {
 function validate() {
   const errors = [];
   const warnings = [];
-  const { LORE_CATALOG, LORE_SHOWS } = loadLoreData();
+  const { LORE_CATALOG, LORE_SHOWS, LORE_PEOPLE } = loadLoreData();
   const themeBlocks = parseThemesCss();
+
+  // 0. People registry validation
+  const personIds = new Set();
+  if (!Array.isArray(LORE_PEOPLE) || LORE_PEOPLE.length === 0) {
+    errors.push(`[people] window.LORE_PEOPLE must be a non-empty array`);
+  } else {
+    for (const p of LORE_PEOPLE) {
+      if (!p.id || typeof p.id !== "string") {
+        errors.push(`[people] Entry missing valid id`);
+        continue;
+      }
+      if (personIds.has(p.id)) {
+        errors.push(`[people] Duplicate person id "${p.id}"`);
+      }
+      personIds.add(p.id);
+      if (!p.name || typeof p.name !== "string") {
+        errors.push(`[people:${p.id}] Missing name`);
+      }
+      if (!p.bio || typeof p.bio !== "string") {
+        errors.push(`[people:${p.id}] Missing bio`);
+      }
+      if (!Array.isArray(p.roles) || p.roles.length === 0) {
+        errors.push(`[people:${p.id}] Missing or empty roles array`);
+      }
+      if (p.image) {
+        if (!p.image.startsWith("images/people/")) {
+          errors.push(`[people:${p.id}] Portrait must be stored under images/people/ ("${p.image}")`);
+        } else {
+          checkImageExists(p.image, `[people:${p.id}] image`, errors);
+          const fullImg = path.join(ROOT, p.image);
+          if (fs.existsSync(fullImg) && fs.statSync(fullImg).size === 0) {
+            errors.push(`[people:${p.id}] Portrait file is empty ("${p.image}")`);
+          }
+        }
+      }
+    }
+    console.log(`✓ people               | entries: ${String(personIds.size).padStart(3)}`);
+  }
 
   for (const catEntry of LORE_CATALOG) {
     if (catEntry.isExternal) continue;
@@ -307,9 +351,34 @@ function validate() {
       }
     }
 
+    // 6. Credits validation
+    if (!show.credits || typeof show.credits !== "object") {
+      errors.push(`[${showId}] Missing credits object`);
+    } else {
+      for (const group of ["creators", "directors", "writers", "cast"]) {
+        const list = show.credits[group];
+        if (!Array.isArray(list)) {
+          errors.push(`[${showId}] credits.${group} must be an array`);
+          continue;
+        }
+        list.forEach((entry, idx) => {
+          const cCtx = `[${showId}] credits.${group}[${idx}]`;
+          if (!entry.personId || !personIds.has(entry.personId)) {
+            errors.push(`${cCtx} Unknown personId "${entry.personId}"`);
+          }
+          if (entry.dossierId !== undefined && !dossierIds.has(entry.dossierId)) {
+            errors.push(`${cCtx} Unknown dossierId "${entry.dossierId}"`);
+          }
+        });
+      }
+    }
+
     const totalEps = (show.seasons || []).reduce((acc, s) => acc + (s.episodes ? s.episodes.length : 0), 0);
+    const totalCredits = show.credits
+      ? ["creators", "directors", "writers", "cast"].reduce((acc, g) => acc + (Array.isArray(show.credits[g]) ? show.credits[g].length : 0), 0)
+      : 0;
     console.log(
-      `✓ ${showId.padEnd(20)} | dossiers: ${String(dossiers.length).padStart(2)} | lens: ${String(lensDossierCount).padStart(2)} | seasons: ${String((show.seasons || []).length).padStart(2)} | episodes: ${String(totalEps).padStart(3)}`
+      `✓ ${showId.padEnd(20)} | dossiers: ${String(dossiers.length).padStart(2)} | lens: ${String(lensDossierCount).padStart(2)} | seasons: ${String((show.seasons || []).length).padStart(2)} | episodes: ${String(totalEps).padStart(3)} | credits: ${String(totalCredits).padStart(2)}`
     );
   }
 

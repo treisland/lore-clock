@@ -978,4 +978,111 @@ window.LORE_SHOWS["for-all-mankind"] = {
       ],
     },
   ],
+  credits: {
+    "creators": [
+      {
+        "personId": "ronald-d-moore",
+        "role": "Creator"
+      },
+      {
+        "personId": "matt-wolpert",
+        "role": "Creator & Co-Showrunner"
+      },
+      {
+        "personId": "ben-nedivi",
+        "role": "Creator & Co-Showrunner"
+      }
+    ],
+    "directors": [
+      {
+        "personId": "seth-gordon",
+        "role": "Director"
+      },
+      {
+        "personId": "allen-coulter",
+        "role": "Director"
+      },
+      {
+        "personId": "john-dahl",
+        "role": "Director"
+      },
+      {
+        "personId": "sergio-mimica-gezzan",
+        "role": "Director"
+      }
+    ],
+    "writers": [
+      {
+        "personId": "matt-wolpert",
+        "role": "Writer"
+      },
+      {
+        "personId": "ben-nedivi",
+        "role": "Writer"
+      },
+      {
+        "personId": "ronald-d-moore",
+        "role": "Writer"
+      },
+      {
+        "personId": "nichole-beattie",
+        "role": "Writer"
+      }
+    ],
+    "cast": [
+      {
+        "personId": "joel-kinnaman",
+        "character": "Ed Baldwin",
+        "dossierId": "ed-baldwin"
+      },
+      {
+        "personId": "wrenn-schmidt",
+        "character": "Margo Madison",
+        "dossierId": "margo-madison"
+      },
+      {
+        "personId": "krys-marshall",
+        "character": "Danielle Poole",
+        "dossierId": "danielle-poole"
+      },
+      {
+        "personId": "coral-pena",
+        "character": "Aleida Rosales",
+        "dossierId": "aleida-rosales"
+      },
+      {
+        "personId": "jodi-balfour",
+        "character": "Ellen Waverly Wilson",
+        "dossierId": "ellen-waverly"
+      },
+      {
+        "personId": "edi-gathegi",
+        "character": "Dev Ayesa",
+        "dossierId": "dev-ayesa"
+      },
+      {
+        "personId": "cynthy-wu",
+        "character": "Kelly Baldwin",
+        "dossierId": "kelly-baldwin"
+      },
+      {
+        "personId": "sarah-jones",
+        "character": "Tracy Stevens",
+        "dossierId": "tracy-and-gordo-stevens"
+      },
+      {
+        "personId": "michael-dorman",
+        "character": "Gordo Stevens",
+        "dossierId": "tracy-and-gordo-stevens"
+      },
+      {
+        "personId": "shantel-vansanten",
+        "character": "Karen Baldwin"
+      },
+      {
+        "personId": "sonya-walger",
+        "character": "Molly Cobb"
+      }
+    ]
+  },
 };
