@@ -77,7 +77,7 @@ const LEAK_PATTERNS = [
 ];
 
 function loadLoreData() {
-  const sandbox = { window: { LORE_SHOWS: {}, LORE_CATALOG: [], LORE_PEOPLE: [] } };
+  const sandbox = { window: { LORE_SHOWS: {}, LORE_CATALOG: [], LORE_PEOPLE: [], LORE_FOLDERS: [] } };
   vm.createContext(sandbox);
 
   const peoplePath = path.join(ROOT, "shows", "people.js");
@@ -139,10 +139,35 @@ function checkLeaks(text, context, errors) {
 function validate() {
   const errors = [];
   const warnings = [];
-  const { LORE_CATALOG, LORE_SHOWS, LORE_PEOPLE } = loadLoreData();
+  const { LORE_CATALOG, LORE_SHOWS, LORE_PEOPLE, LORE_FOLDERS } = loadLoreData();
   const themeBlocks = parseThemesCss();
 
-  // 0. People registry validation
+  // 0a. Folders registry validation
+  const folderIds = new Set();
+  if (!Array.isArray(LORE_FOLDERS) || LORE_FOLDERS.length === 0) {
+    errors.push(`[folders] window.LORE_FOLDERS must be a non-empty array`);
+  } else {
+    for (const f of LORE_FOLDERS) {
+      if (!f || typeof f !== "object") {
+        errors.push(`[folders] Entry must be an object`);
+        continue;
+      }
+      if (!f.id || typeof f.id !== "string") {
+        errors.push(`[folders] Entry missing valid id`);
+        continue;
+      }
+      if (folderIds.has(f.id)) {
+        errors.push(`[folders] Duplicate folder id "${f.id}"`);
+      }
+      folderIds.add(f.id);
+      if (!f.label || typeof f.label !== "string") {
+        errors.push(`[folders:${f.id}] Missing valid label`);
+      }
+    }
+    console.log(`✓ folders              | entries: ${String(folderIds.size).padStart(3)}`);
+  }
+
+  // 0b. People registry validation
   const personIds = new Set();
   if (!Array.isArray(LORE_PEOPLE) || LORE_PEOPLE.length === 0) {
     errors.push(`[people] window.LORE_PEOPLE must be a non-empty array`);
@@ -181,6 +206,16 @@ function validate() {
   }
 
   for (const catEntry of LORE_CATALOG) {
+    if (!Array.isArray(catEntry.folders) || catEntry.folders.length === 0) {
+      errors.push(`[${catEntry.id}] Registry entry missing or empty folders array`);
+    } else {
+      for (const fid of catEntry.folders) {
+        if (typeof fid !== "string" || !folderIds.has(fid)) {
+          errors.push(`[${catEntry.id}] Invalid folder reference "${fid}" (not in window.LORE_FOLDERS)`);
+        }
+      }
+    }
+
     if (catEntry.isExternal) continue;
     const showId = catEntry.id;
     const show = LORE_SHOWS[showId];
@@ -294,7 +329,36 @@ function validate() {
       errors.push(`[${showId}] Expected at least 4 dossiers with lens arrays, found ${lensDossierCount}`);
     }
 
-    // 5. Seasons & Episodes validation (for TV shows) or Installments (for Film series)
+    // 5. Parent series & medium validation
+    if (!["tv", "film", "universe"].includes(show.medium)) {
+      errors.push(`[${showId}] Invalid medium "${show.medium}" (expected "tv", "film", or "universe")`);
+    }
+    if (catEntry.medium && show.medium && catEntry.medium !== show.medium) {
+      errors.push(`[${showId}] Registry medium "${catEntry.medium}" does not match show.medium "${show.medium}"`);
+    }
+    const parentIds = [];
+    if (typeof show.parentSeriesId === "string" && show.parentSeriesId) {
+      parentIds.push(show.parentSeriesId);
+    }
+    if (Array.isArray(show.parentSeriesIds)) {
+      for (const pid of show.parentSeriesIds) {
+        if (typeof pid !== "string" || !pid) {
+          errors.push(`[${showId}] Invalid entry in parentSeriesIds`);
+        } else {
+          parentIds.push(pid);
+        }
+      }
+    }
+    for (const pid of parentIds) {
+      const parentShow = LORE_SHOWS[pid];
+      if (!parentShow) {
+        errors.push(`[${showId}] Unknown parentSeriesId "${pid}"`);
+      } else if (parentShow.medium !== "universe") {
+        errors.push(`[${showId}] parentSeriesId "${pid}" must have medium "universe" (found "${parentShow.medium}")`);
+      }
+    }
+
+    // 6. Seasons & Episodes validation (for TV shows) or Installments (for Film/Universe series)
     let totalFilms = 0;
     if (show.medium === "tv") {
       if (!Array.isArray(show.seasons) || show.seasons.length === 0) {
@@ -350,9 +414,11 @@ function validate() {
           }
         }
       }
-    } else if (show.medium === "film" && Array.isArray(show.installments)) {
+    } else if (show.medium === "universe" && (!Array.isArray(show.installments) || show.installments.length === 0)) {
+      errors.push(`[${showId}] Universe show missing or empty installments array`);
+    } else if ((show.medium === "film" || show.medium === "universe") && Array.isArray(show.installments)) {
       if (show.installments.length === 0) {
-        errors.push(`[${showId}] Film series has empty installments array`);
+        errors.push(`[${showId}] ${show.medium} series has empty installments array`);
       } else {
         const branchIds = new Set((show.branches || []).map((b) => b.id));
         const seenFilms = new Set();
@@ -387,6 +453,11 @@ function validate() {
             }
             if (!film.runtime || typeof film.runtime !== "string") {
               errors.push(`${fCtx} Missing film runtime`);
+            }
+            if (film.linkedItemId !== undefined) {
+              if (typeof film.linkedItemId !== "string" || !LORE_SHOWS[film.linkedItemId]) {
+                errors.push(`${fCtx} Invalid linkedItemId "${film.linkedItemId}"`);
+              }
             }
             if (!film.summary || typeof film.summary !== "string") {
               errors.push(`${fCtx} Missing film summary`);

@@ -2,7 +2,7 @@ window.LORE_SHOWS = window.LORE_SHOWS || {};
 
 window.LORE_SHOWS.halloween = {
   id: "halloween",
-  medium: "film",
+  medium: "universe",
   mode: "archive",
   archiveBadge: "13 FILMS",
   archiveStats: {
@@ -757,6 +757,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween",
           year: 1978,
           runtime: "91 min",
+          linkedItemId: "halloween-1978",
           image: "images/halloween/films/halloween-1978.jpg",
           summary:
             "Fifteen years after murdering his sister on Halloween night, Michael Myers escapes Smith's Grove Sanitarium and stalks babysitter Laurie Strode across Haddonfield.",
@@ -813,6 +814,7 @@ window.LORE_SHOWS.halloween = {
           title: "Halloween III: Season of the Witch",
           year: 1982,
           runtime: "98 min",
+          linkedItemId: "halloween-3-1982",
           image: "images/halloween/films/halloween-3-1982.jpg",
           summary:
             "In a standalone world where the 1978 film exists only as a broadcast movie, Dr. Dan Challis uncovers Silver Shamrock's Stonehenge mask-sacrifice plot in Santa Mira.",

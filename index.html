@@ -13,7 +13,7 @@
     href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/treisland/clock-engine@9903c78/engine.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/treisland/clock-engine@70bfaa0/engine.css" />
   <link rel="stylesheet" href="themes.css" />
 </head>
 <body>
@@ -22,6 +22,7 @@
   <script src="shows/yellowjackets.js"></script>
   <script src="shows/from.js"></script>
   <script src="shows/avengers-doomsday.js"></script>
+  <script src="shows/mcu.js"></script>
   <script src="shows/silo.js"></script>
   <script src="shows/severance.js"></script>
   <script src="shows/the-last-of-us.js"></script>
@@ -31,9 +32,11 @@
   <script src="shows/the-good-place.js"></script>
   <script src="shows/reggie-dinkins.js"></script>
   <script src="shows/halloween.js"></script>
+  <script src="shows/halloween-1978.js"></script>
+  <script src="shows/halloween-3-1982.js"></script>
   <script src="shows/people.js"></script>
   <script src="shows/registry.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@9903c78/engine.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@70bfaa0/engine.js"></script>
   <script>
     ClockHub.init({
       storagePrefix: "loreclock",
@@ -52,8 +55,10 @@
         { id: "all", label: "ALL" },
         { id: "tv", label: "TV SERIES" },
         { id: "film", label: "FILMS" },
+        { id: "universe", label: "UNIVERSES & SERIES" },
       ],
       catalog: window.LORE_CATALOG,
+      folders: window.LORE_FOLDERS,
       people: window.LORE_PEOPLE,
       items: window.LORE_SHOWS,
       defaultItem: "yellowjackets",
