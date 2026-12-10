@@ -80,6 +80,29 @@ window.LORE_SHOWS["avengers-doomsday"] = {
       intelValue: "Sorcery + Technopathy + Incursion Mastery",
       appearances: ["The Fantastic Four: First Steps", "Avengers: Doomsday"],
       connections: ["fantastic-four", "loki-god-of-stories", "doctor-strange"],
+      lens: [
+        {
+          "label": "SOVEREIGNTY",
+          "title": "LATVERIAN CITADEL",
+          "value": "Rules Latveria with legions of Doombots and absolute technocratic discipline.",
+          "accent": "emerald",
+          "minSeason": 3
+        },
+        {
+          "label": "ARSENAL",
+          "title": "SORCERY & ARMOR",
+          "value": "Fuses mystic arts rivaling the Sorcerer Supreme with cosmic-grade titanium plating.",
+          "accent": "gold",
+          "minSeason": 3
+        },
+        {
+          "label": "DOCTRINE",
+          "title": "ARCHITECT OF ORDER",
+          "value": "Convinced only his iron rule can salvage a multiverse collapsing from incursions.",
+          "accent": "crimson",
+          "minSeason": 3
+        }
+      ],
     },
     {
       id: "sacred-timeline-shatter",
@@ -128,6 +151,29 @@ window.LORE_SHOWS["avengers-doomsday"] = {
       intelValue: "Reconstitute Earth's Mightiest Heroes",
       appearances: ["The Falcon and the Winter Soldier", "Captain America: Brave New World"],
       connections: ["the-blip-aftermath", "tiamut-adamantium", "new-avengers-formation"],
+      lens: [
+        {
+          "label": "LOADOUT",
+          "title": "VIBRANIUM SHIELD & WINGS",
+          "value": "Pairs Wakandan flight-wing tech with Steve Rogers' star-spangled shield.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "MANDATE",
+          "title": "REBUILDING EARTH-616",
+          "value": "Tasked with assembling a new Avengers roster amid geopolitical fractures.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "FLASHPOINT",
+          "title": "TIAMUT & ADAMANTIUM",
+          "value": "Navigated global brinkmanship over Celestial Island before multiversal threats struck.",
+          "accent": "emerald",
+          "minSeason": 2
+        }
+      ],
     },
     {
       id: "the-blip-aftermath",
@@ -175,6 +221,29 @@ window.LORE_SHOWS["avengers-doomsday"] = {
       intelValue: "Sustaining All Branches; TVA Watching Doom",
       appearances: ["Loki: Season 1", "Loki: Season 2"],
       connections: ["sacred-timeline-shatter", "tva-anchor-crisis", "thor-odinson"],
+      lens: [
+        {
+          "label": "ASCENSION",
+          "title": "END OF TIME THRONE",
+          "value": "Replaced the Temporal Loom by weaving infinite timeline branches by hand.",
+          "accent": "emerald",
+          "minSeason": 2
+        },
+        {
+          "label": "POWER",
+          "title": "LIVING TEMPORAL LOOM",
+          "value": "Sustains every reality's free will through his own Asgardian-magic conduit.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "VULNERABILITY",
+          "title": "INCURSION CASCADE",
+          "value": "Collisions between dying universes strain his grip on the Yggdrasil branches.",
+          "accent": "crimson",
+          "minSeason": 3
+        }
+      ],
     },
     {
       id: "westview-scarlet-witch",
@@ -223,6 +292,29 @@ window.LORE_SHOWS["avengers-doomsday"] = {
       intelValue: "Containing Multiversal Incursions",
       appearances: ["Spider-Man: No Way Home", "Doctor Strange in the Multiverse of Madness"],
       connections: ["spiderman-memory-wipe", "westview-scarlet-witch", "doctor-doom"],
+      lens: [
+        {
+          "label": "JURISDICTION",
+          "title": "SANCTUM SANCTORUM",
+          "value": "Guards Earth-616 from dimensional breaches while Clea pulls him toward the Dark Dimension.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "WARNING",
+          "title": "THIRD EYE AFFLICTION",
+          "value": "Darkhold corruption left a permanent mystic scar and firsthand knowledge of incursions.",
+          "accent": "crimson",
+          "minSeason": 2
+        },
+        {
+          "label": "CONFLICT",
+          "title": "SPELL OF FORGETTING",
+          "value": "Erased Peter Parker's identity across reality to seal a multiversal rift.",
+          "accent": "emerald",
+          "minSeason": 1
+        }
+      ],
     },
     {
       id: "spiderman-memory-wipe",
@@ -271,6 +363,29 @@ window.LORE_SHOWS["avengers-doomsday"] = {
       intelValue: "Dimensional Survival & Galactus Aftermath",
       appearances: ["The Fantastic Four: First Steps", "Thunderbolts*"],
       connections: ["doctor-doom", "new-avengers-formation"],
+      lens: [
+        {
+          "label": "ORIGIN",
+          "title": "FIRST STEPS REALITY",
+          "value": "Earth's premier scientific explorers displaced from a retro-futuristic sister universe.",
+          "accent": "gold",
+          "minSeason": 3
+        },
+        {
+          "label": "CAPABILITY",
+          "title": "BAXTER FOUNDATION TECH",
+          "value": "Pioneered cross-dimensional bridge telemetry and cosmic-ray containment.",
+          "accent": "emerald",
+          "minSeason": 3
+        },
+        {
+          "label": "RIVALRY",
+          "title": "VECTOR TO DOOM",
+          "value": "Carry critical intelligence on Victor Von Doom's ambitions before his arrival on 616.",
+          "accent": "crimson",
+          "minSeason": 3
+        }
+      ],
     },
     {
       id: "tiamut-adamantium",

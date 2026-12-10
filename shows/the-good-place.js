@@ -72,6 +72,29 @@ window.LORE_SHOWS["the-good-place"] = {
       intelValue: "Uncanny BS Detector & Moral Grit",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["chidi-anagonye", "michael", "neighborhood-12358w", "mindy-st-claire"],
+      lens: [
+        {
+          "label": "FILE ERROR",
+          "title": "THE ARIZONA ANOMALY",
+          "value": "Assigned to Neighborhood 12358W under the mistaken identity of a human rights lawyer.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "BREAKTHROUGH",
+          "title": "FORKING SHIRT-BALLS",
+          "value": "Deduced that Neighborhood 12358W was actually the Bad Place in disguise.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "LEADERSHIP",
+          "title": "ARCHITECT OF THE TEST",
+          "value": "Stepped into Michael's shoes to run the four-human afterlife rehabilitation trial.",
+          "accent": "emerald",
+          "minSeason": 4
+        }
+      ],
     },
     {
       id: "chidi-anagonye",
@@ -94,6 +117,29 @@ window.LORE_SHOWS["the-good-place"] = {
       intelValue: "What We Owe to Each Other (T.M. Scanlon)",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["eleanor-shellstrop", "michael", "jeremy-bearimy", "the-final-door"],
+      lens: [
+        {
+          "label": "AFFLICTION",
+          "title": "STOMACHACHE SYNDROME",
+          "value": "Chronic indecision over mundane choices paralyzed his mortal life and afterlife.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "CURRICULUM",
+          "title": "MORAL PHILOSOPHY",
+          "value": "Taught Kant, Aristotle, and Scanlon's 'What We Owe to Each Other' to Team Cockroach.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "SYNTHESIS",
+          "title": "802 LIFETIMES RESTORED",
+          "value": "Integrated all wiped memories to co-design the final afterlife evaluation system.",
+          "accent": "crimson",
+          "minSeason": 4
+        }
+      ],
     },
     {
       id: "tahani-al-jamil",
@@ -160,6 +206,29 @@ window.LORE_SHOWS["the-good-place"] = {
       intelValue: "6,000-Foot Multi-Dimensional Fire Squid",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["eleanor-shellstrop", "janet", "shawn", "neighborhood-12358w"],
+      lens: [
+        {
+          "label": "DESIGN",
+          "title": "NEIGHBORHOOD 12358W",
+          "value": "Engineered a bespoke psychological torture experiment disguised as paradise.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "DEFECTION",
+          "title": "TEAM COCKROACH",
+          "value": "Abandoned Shawn's Bad Place hierarchy after 802 failed reboots taught him empathy.",
+          "accent": "emerald",
+          "minSeason": 2
+        },
+        {
+          "label": "REWARD",
+          "title": "MORTAL CITIZENSHIP",
+          "value": "Granted a real human life on Earth after completing the new afterlife architecture.",
+          "accent": "gold",
+          "minSeason": 4
+        }
+      ],
     },
     {
       id: "janet",
@@ -182,6 +251,29 @@ window.LORE_SHOWS["the-good-place"] = {
       intelValue: "Janet's Boundless Interdimensional Void",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["michael", "jason-mendoza", "mindy-st-claire", "judge-gen"],
+      lens: [
+        {
+          "label": "CLASSIFICATION",
+          "title": "NOT A GIRL, NOT A ROBOT",
+          "value": "Omniscient informational vessel connected to all knowledge in the universe.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "EVOLUTION",
+          "title": "802 REBOOT UPGRADES",
+          "value": "Each reboot exponentially expanded her emotional capacity and autonomous agency.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "SUBSPACE",
+          "title": "THE BOUNDLESS VOID",
+          "value": "Housed all four humans inside her infinite white void to escape Bad Place demons.",
+          "accent": "crimson",
+          "minSeason": 3
+        }
+      ],
     },
     {
       id: "neighborhood-12358w",
@@ -204,6 +296,29 @@ window.LORE_SHOWS["the-good-place"] = {
       intelValue: "First Psychological Torture Neighborhood",
       appearances: ["Season 1", "Season 2", "Season 4"],
       connections: ["michael", "eleanor-shellstrop", "shawn", "mindy-st-claire"],
+      lens: [
+        {
+          "label": "ARCHITECTURAL LIE",
+          "title": "DESIGNED FOR TORMENT",
+          "value": "Frozen yogurt shops, clowns, and mismatched soulmates calibrated for quiet misery.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "ITERATIONS",
+          "title": "802 REBOOT CYCLES",
+          "value": "Reset repeatedly by Michael whenever Eleanor or Jason exposed the ruse.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "REPURPOSED",
+          "title": "REHABILITATION PROVING GROUND",
+          "value": "Rebuilt as the official test neighborhood to prove humans can improve after death.",
+          "accent": "emerald",
+          "minSeason": 4
+        }
+      ],
     },
     {
       id: "mindy-st-claire",
@@ -315,5 +430,622 @@ window.LORE_SHOWS["the-good-place"] = {
       appearances: ["Season 4"],
       connections: ["eleanor-shellstrop", "chidi-anagonye", "tahani-al-jamil", "jason-mendoza", "jeremy-bearimy"],
     },
+  ],
+  seasons: [
+    {
+      "season": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Everything Is Fine",
+          "airdate": "2016-09-19",
+          "summary": "Eleanor Shellstrop awakens in the Good Place's Neighborhood 12358W, only to realize Michael mistook her for a selfless lawyer.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "michael",
+            "chidi-anagonye",
+            "neighborhood-12358w"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "Flying",
+          "airdate": "2016-09-19",
+          "summary": "Eleanor tries to earn Chidi's ethics tutoring after causing chaos in the neighborhood, while Tahani and Jianyu struggle with their own secrets.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "chidi-anagonye",
+            "tahani-al-jamil",
+            "jason-mendoza"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "Tahani Al-Jamil",
+          "airdate": "2016-09-22",
+          "summary": "Chidi begins formal ethics lessons with Eleanor as Tahani's polished facade hides deep-seated resentment toward her sister.",
+          "dossiers": [
+            "chidi-anagonye",
+            "eleanor-shellstrop",
+            "tahani-al-jamil"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "Jason Mendoza",
+          "airdate": "2016-09-29",
+          "summary": "Eleanor's secret comes under threat when Jianyu reveals he is actually Jason Mendoza, a Jacksonville DJ posing as a silent monk.",
+          "dossiers": [
+            "jason-mendoza",
+            "eleanor-shellstrop",
+            "tahani-al-jamil"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Category 55 Emergency Doomsday Crisis",
+          "airdate": "2016-10-06",
+          "summary": "A sinkhole opens in Neighborhood 12358W, forcing Michael to quarantine residents while Eleanor confronts the fallout of her arrival.",
+          "dossiers": [
+            "neighborhood-12358w",
+            "michael",
+            "eleanor-shellstrop"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "What We Owe to Each Other",
+          "airdate": "2016-10-13",
+          "summary": "Eleanor helps Michael investigate the neighborhood's glitches while Chidi's indecisiveness complicates his bond with Tahani.",
+          "dossiers": [
+            "michael",
+            "eleanor-shellstrop",
+            "chidi-anagonye"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "The Eternal Shriek",
+          "airdate": "2016-10-20",
+          "summary": "Michael prepares for retirement in the Eternal Shriek, prompting Eleanor and Chidi to enlist Janet to stop his departure.",
+          "dossiers": [
+            "michael",
+            "janet",
+            "eleanor-shellstrop",
+            "chidi-anagonye"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "Most Improved Player",
+          "airdate": "2016-10-27",
+          "summary": "A Bad Place train arrives to collect Eleanor after she confesses she does not belong, testing Chidi's loyalty.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "chidi-anagonye",
+            "michael"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "...Someone Like Me as a Member",
+          "airdate": "2016-11-03",
+          "summary": "Bad Place demon Shawn presides over an arbitration hearing for Eleanor's soul as Trevor taunts the neighborhood.",
+          "dossiers": [
+            "shawn",
+            "eleanor-shellstrop",
+            "michael"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "Chidi's Choice",
+          "airdate": "2017-01-05",
+          "summary": "Michael tasks Chidi with choosing between two soulmates while Eleanor makes a startling realization about her feelings.",
+          "dossiers": [
+            "chidi-anagonye",
+            "eleanor-shellstrop",
+            "michael"
+          ]
+        },
+        {
+          "episode": 11,
+          "title": "What's My Motivation",
+          "airdate": "2017-01-12",
+          "summary": "Eleanor tries to raise her Good Place point total, only to learn that selfishly motivated good deeds earn zero points.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "tahani-al-jamil",
+            "chidi-anagonye"
+          ]
+        },
+        {
+          "episode": 12,
+          "title": "Mindy St. Claire",
+          "airdate": "2017-01-19",
+          "summary": "Eleanor, Jason, and Janet flee to the Medium Place, where solitary resident Mindy St. Claire offers refuge.",
+          "dossiers": [
+            "mindy-st-claire",
+            "eleanor-shellstrop",
+            "jason-mendoza",
+            "janet"
+          ]
+        },
+        {
+          "episode": 13,
+          "title": "Michael's Gambit",
+          "airdate": "2017-01-19",
+          "summary": "As Shawn demands two humans go to the Bad Place, Eleanor realizes the truth: Neighborhood 12358W is the Bad Place, prompting Michael to wipe their memories.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "michael",
+            "shawn",
+            "neighborhood-12358w"
+          ]
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "title": "Season 2",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Everything Is Great! Part 1",
+          "airdate": "2017-09-20",
+          "summary": "After Michael's reboot, the four humans awaken with erased memories and new soulmates—except Eleanor, who finds her own hidden note.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "michael",
+            "neighborhood-12358w"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "Everything Is Great! Part 2",
+          "airdate": "2017-09-20",
+          "summary": "Michael scrambles to keep the second attempt on track while Eleanor tracks down Chidi using the clue she left herself.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "chidi-anagonye",
+            "michael"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "Dance Dance Resolution",
+          "airdate": "2017-09-28",
+          "summary": "Across hundreds of rapid reboots, Eleanor—and once even Jason—keeps deducing Michael's secret, pushing Michael to desperation.",
+          "dossiers": [
+            "michael",
+            "eleanor-shellstrop",
+            "jason-mendoza",
+            "neighborhood-12358w"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "Team Cockroach",
+          "airdate": "2017-10-05",
+          "summary": "Facing blackmail from a Bad Place underling, Michael proposes an alliance with the four humans to fool Shawn.",
+          "dossiers": [
+            "michael",
+            "eleanor-shellstrop",
+            "shawn"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Existential Crisis",
+          "airdate": "2017-10-12",
+          "summary": "Michael experiences his first existential crisis over his own mortality while Chidi tries to teach him ethics.",
+          "dossiers": [
+            "michael",
+            "chidi-anagonye",
+            "tahani-al-jamil"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "The Trolley Problem",
+          "airdate": "2017-10-19",
+          "summary": "Chidi puts Michael through a hyper-realistic Trolley Problem simulation, exposing the demon's lack of empathy.",
+          "dossiers": [
+            "chidi-anagonye",
+            "michael",
+            "eleanor-shellstrop"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "Janet and Michael",
+          "airdate": "2017-10-26",
+          "summary": "Neighborhood glitches reveal that Janet's emotional evolution is destabilizing reality, forcing Michael to choose between loyalty and protocol.",
+          "dossiers": [
+            "janet",
+            "michael",
+            "jason-mendoza"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "Derek",
+          "airdate": "2017-11-02",
+          "summary": "Janet's attempt to move on from Jason manifests Derek, a chaotic rebound creation that threatens to expose Michael's scheme.",
+          "dossiers": [
+            "janet",
+            "jason-mendoza",
+            "michael"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "Leap to Faith",
+          "airdate": "2018-01-04",
+          "summary": "Shawn pays a surprise inspection visit, forcing Michael and the humans to stage a convincing fake torture session.",
+          "dossiers": [
+            "shawn",
+            "michael",
+            "eleanor-shellstrop"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "Best Self",
+          "airdate": "2018-01-11",
+          "summary": "With Shawn closing in, the humans prepare to flee through a portal to the real Good Place, though Eleanor hesitates.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "michael",
+            "chidi-anagonye"
+          ]
+        },
+        {
+          "episode": 11,
+          "title": "Rhonda, Diana, Jake, and Trent",
+          "airdate": "2018-01-18",
+          "summary": "Disguised as demons, the humans infiltrate the Bad Place headquarters to reach a portal to Judge Gen's chambers.",
+          "dossiers": [
+            "shawn",
+            "eleanor-shellstrop",
+            "michael",
+            "janet"
+          ]
+        },
+        {
+          "episode": 12,
+          "title": "The Burrito",
+          "airdate": "2018-01-25",
+          "summary": "Before Judge Gen, the four humans undergo individual ethical tests to prove whether they have genuinely improved.",
+          "dossiers": [
+            "judge-gen",
+            "eleanor-shellstrop",
+            "chidi-anagonye",
+            "tahani-al-jamil",
+            "jason-mendoza"
+          ]
+        },
+        {
+          "episode": 13,
+          "title": "Somewhere Else",
+          "airdate": "2018-02-01",
+          "summary": "Michael convinces Judge Gen to return the four humans to Earth with wiped memories to see if they become better people.",
+          "dossiers": [
+            "michael",
+            "judge-gen",
+            "eleanor-shellstrop"
+          ]
+        }
+      ]
+    },
+    {
+      "season": 3,
+      "title": "Season 3",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Everything Is Bonzer! Part 1",
+          "airdate": "2018-09-27",
+          "summary": "Back on Earth, Michael nudges the four humans toward Chidi's near-death study in Australia to give them a second chance.",
+          "dossiers": [
+            "michael",
+            "chidi-anagonye",
+            "eleanor-shellstrop"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "Everything Is Bonzer! Part 2",
+          "airdate": "2018-09-27",
+          "summary": "Michael and Janet monitor the newly formed Brainy Bunch on Earth as the four humans unknowingly rebuild their bond.",
+          "dossiers": [
+            "michael",
+            "janet",
+            "chidi-anagonye",
+            "eleanor-shellstrop"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "The Brainy Bunch",
+          "airdate": "2018-10-04",
+          "summary": "Bad Place demon Trevor infiltrates Chidi's study group on Earth to sabotage their moral progress from within.",
+          "dossiers": [
+            "chidi-anagonye",
+            "eleanor-shellstrop",
+            "shawn"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "The Snowplow",
+          "airdate": "2018-10-11",
+          "summary": "When the study concludes, Eleanor, Chidi, Tahani, and Jason uncover Michael and Janet's secret—dooming their chances under the old rules.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "michael",
+            "janet"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Jeremy Bearimy",
+          "airdate": "2018-10-18",
+          "summary": "Michael explains the twisted Jeremy Bearimy timeline of the afterlife as Team Cockroach resolves to help others earn points.",
+          "dossiers": [
+            "jeremy-bearimy",
+            "michael",
+            "chidi-anagonye"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "The Ballad of Donkey Doug",
+          "airdate": "2018-10-25",
+          "summary": "Jason confronts his past with Donkey Doug in Jacksonville while Chidi tries to break up cleanly with Simone.",
+          "dossiers": [
+            "jason-mendoza",
+            "chidi-anagonye",
+            "tahani-al-jamil"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "A Fractured Inheritance",
+          "airdate": "2018-11-01",
+          "summary": "Eleanor investigates her estranged mother's new life while Tahani seeks closure with her sister Kamilah.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "tahani-al-jamil",
+            "michael"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "The Worst Possible Use of Free Will",
+          "airdate": "2018-11-08",
+          "summary": "Michael shows Eleanor memories of her past rebooted romances with Chidi to help her overcome her fear of intimacy.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "chidi-anagonye",
+            "michael"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "Don't Let the Good Life Pass You By",
+          "airdate": "2018-11-15",
+          "summary": "Michael and Janet visit Doug Forcett in Canada, only to discover that nobody has qualified for the Good Place in over 500 years.",
+          "dossiers": [
+            "michael",
+            "janet",
+            "jeremy-bearimy"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "Janet(s)",
+          "airdate": "2018-12-06",
+          "summary": "Ambushed by Bad Place demons on Earth, Janet pulls all four humans into her boundless void, where they briefly inhabit Janet's form.",
+          "dossiers": [
+            "janet",
+            "eleanor-shellstrop",
+            "chidi-anagonye",
+            "jason-mendoza"
+          ]
+        },
+        {
+          "episode": 11,
+          "title": "The Book of Dougs",
+          "airdate": "2019-01-10",
+          "summary": "In the real Good Place's accounting office, Michael uncovers the systemic flaw of unintended consequences damning all humanity.",
+          "dossiers": [
+            "michael",
+            "judge-gen",
+            "eleanor-shellstrop"
+          ]
+        },
+        {
+          "episode": 12,
+          "title": "Chidi Sees the Time-Knife",
+          "airdate": "2019-01-17",
+          "summary": "Michael convinces Judge Gen to authorize a new four-human experiment in a rebuilt Neighborhood 12358W.",
+          "dossiers": [
+            "judge-gen",
+            "michael",
+            "neighborhood-12358w",
+            "jeremy-bearimy"
+          ]
+        },
+        {
+          "episode": 13,
+          "title": "Pandemonium",
+          "airdate": "2019-01-24",
+          "summary": "To protect the new experiment when Shawn adds Chidi's ex Simone, Chidi voluntarily has his memories erased before the test begins.",
+          "dossiers": [
+            "chidi-anagonye",
+            "eleanor-shellstrop",
+            "shawn",
+            "neighborhood-12358w"
+          ]
+        }
+      ]
+    },
+    {
+      "season": 4,
+      "title": "Season 4",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "A Girl from Arizona",
+          "airdate": "2019-09-26",
+          "summary": "With Michael incapacitated by panic, Eleanor steps up as Architect to welcome four new human test subjects into Neighborhood 12358W.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "michael",
+            "neighborhood-12358w"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "A Girl from Arizona Part 2",
+          "airdate": "2019-10-03",
+          "summary": "The new test subjects prove far more difficult than expected, pushing Eleanor, Janet, and Tahani to improvise.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "janet",
+            "tahani-al-jamil"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "Chillaxing",
+          "airdate": "2019-10-10",
+          "summary": "Eleanor and Michael realize they must provoke Chidi's moral instincts without revealing his wiped past.",
+          "dossiers": [
+            "eleanor-shellstrop",
+            "chidi-anagonye",
+            "michael"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "Tinker, Tailor, Demon, Spy",
+          "airdate": "2019-10-17",
+          "summary": "Suspecting a Bad Place saboteur among them, Eleanor and Michael uncover a demon impersonating Michael.",
+          "dossiers": [
+            "michael",
+            "shawn",
+            "eleanor-shellstrop"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Employee of the Bearimy",
+          "airdate": "2019-10-24",
+          "summary": "Michael and Jason infiltrate the Bad Place to rescue the real Janet, leaving Eleanor to manage the neighborhood alone.",
+          "dossiers": [
+            "michael",
+            "jason-mendoza",
+            "janet",
+            "eleanor-shellstrop"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "A Chip Driver Mystery",
+          "airdate": "2019-10-31",
+          "summary": "A murder-mystery distraction exposes Brent's arrogance while Simone edges closer to suspecting the neighborhood is fake.",
+          "dossiers": [
+            "neighborhood-12358w",
+            "eleanor-shellstrop",
+            "chidi-anagonye"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "Help Is Other People",
+          "airdate": "2019-11-07",
+          "summary": "On the final day of the year-long experiment, Chidi and the test subjects face a decisive moral crisis.",
+          "dossiers": [
+            "chidi-anagonye",
+            "eleanor-shellstrop",
+            "neighborhood-12358w"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "The Funerals To End All Funerals",
+          "airdate": "2019-11-14",
+          "summary": "As Judge Gen tallies the experiment's results, Michael makes an impassioned plea for humanity before the Judge threatens to reset Earth.",
+          "dossiers": [
+            "judge-gen",
+            "michael",
+            "eleanor-shellstrop"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "The Answer",
+          "airdate": "2019-11-21",
+          "summary": "Janet restores all 802 lifetimes of Chidi's memories, allowing him to synthesize a new afterlife evaluation system.",
+          "dossiers": [
+            "chidi-anagonye",
+            "janet",
+            "eleanor-shellstrop"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "You've Changed, Man",
+          "airdate": "2020-01-09",
+          "summary": "Team Cockroach negotiates the new afterlife testing architecture with Shawn and Judge Gen, averting Earth's erasure.",
+          "dossiers": [
+            "shawn",
+            "judge-gen",
+            "michael",
+            "chidi-anagonye"
+          ]
+        },
+        {
+          "episode": 11,
+          "title": "Mondays, Am I Right?",
+          "airdate": "2020-01-16",
+          "summary": "Michael and the team test the new afterlife rehabilitation system in practice before ascending to the real Good Place.",
+          "dossiers": [
+            "michael",
+            "jason-mendoza",
+            "chidi-anagonye"
+          ]
+        },
+        {
+          "episode": 12,
+          "title": "Patty",
+          "airdate": "2020-01-23",
+          "summary": "Arriving in the real Good Place, the team discovers that eternal bliss without an ending has left residents numb—inspiring the Final Door.",
+          "dossiers": [
+            "the-final-door",
+            "eleanor-shellstrop",
+            "chidi-anagonye",
+            "tahani-al-jamil"
+          ]
+        },
+        {
+          "episode": 13,
+          "title": "Whenever You're Ready",
+          "airdate": "2020-01-30",
+          "summary": "Fulfilled after countless Bearimys of peace, Jason, Chidi, and Eleanor step through the Final Door while Tahani becomes an Architect and Michael lives on Earth.",
+          "dossiers": [
+            "the-final-door",
+            "eleanor-shellstrop",
+            "chidi-anagonye",
+            "michael",
+            "tahani-al-jamil",
+            "jason-mendoza"
+          ]
+        }
+      ]
+    }
   ],
 };

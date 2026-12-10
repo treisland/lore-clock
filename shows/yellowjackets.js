@@ -73,6 +73,36 @@ window.LORE_SHOWS.yellowjackets = {
       intelValue: "Locked Wilderness Journals & Butcher's Knife",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["flight-2525-crash", "taissa-turner", "queen-of-hearts"],
+      lens: [
+        {
+          "label": "PRIMARY ARCHIVE",
+          "title": "WILDERNESS JOURNALS",
+          "value": "Handwritten 1996 notebooks locked inside her suburban closet safe.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "1996 ROLE",
+          "title": "CAMP BUTCHER",
+          "value": "Tasked with dressing game and later ritual harvests during the harsh winters.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "PRESENT THREAT",
+          "title": "BLOOD & BLACKMAIL",
+          "value": "Adam Martin's murder and Jeff's extortion scheme drag the past back into Wiskayok.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "SOVEREIGNTY",
+          "title": "CROWN OF BONE",
+          "value": "Ascends to command the splintered survivors as rescue draws near.",
+          "accent": "emerald",
+          "minSeason": 3
+        }
+      ],
       variants: [
         {
           id: "1996",
@@ -146,6 +176,36 @@ window.LORE_SHOWS.yellowjackets = {
       intelValue: "Dissociative Fugues & The Man With No Eyes",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["man-with-no-eyes", "van-palmer", "shauna-shipman"],
+      lens: [
+        {
+          "label": "DISSOCIATION",
+          "title": "OTHER TAI",
+          "value": "Nocturnal alter ego who eats dirt, climbs trees, and locates marked trunks.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "BLOODLINE OMEN",
+          "title": "THE MAN WITH NO EYES",
+          "value": "Hollow-socketed apparition first witnessed at her grandmother's deathbed.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "PRESENT COVER",
+          "title": "STATE SENATOR",
+          "value": "Campaign facade masking a hidden basement altar and Biscuit's sacrifice.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "DEVOTION",
+          "title": "PACT WITH VAN",
+          "value": "Reunites with Van Palmer to confront what the Wilderness still demands.",
+          "accent": "gold",
+          "minSeason": 2
+        }
+      ],
       variants: [
         {
           id: "1996",
@@ -220,6 +280,29 @@ window.LORE_SHOWS.yellowjackets = {
       intelValue: "First Aid, Botany & Digital Forensics",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["flight-2525-crash", "natalie-scatorccio", "doomcoming"],
+      lens: [
+        {
+          "label": "DAY ONE SABOTAGE",
+          "title": "SMASHED BLACK BOX",
+          "value": "Destroyed Flight 2525's emergency transmitter to remain needed by the team.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "APOTHECARY",
+          "title": "BOTANICAL TOXINS",
+          "value": "Expert in foraging wilderness mushrooms, datura, and lethal fentanyl syringes.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "NETWORK",
+          "title": "CITIZEN DETECTIVE",
+          "value": "Runs covert surveillance and forensic deep-dives alongside Walter Tattersall.",
+          "accent": "gold",
+          "minSeason": 2
+        }
+      ],
       variants: [
         {
           id: "1996",
@@ -324,6 +407,36 @@ window.LORE_SHOWS.yellowjackets = {
       intelValue: "Camp Green Pine (Sunshine Honey)",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["wilderness-symbol", "doomcoming", "queen-of-hearts"],
+      lens: [
+        {
+          "label": "ORACLE",
+          "title": "NO MEDICATION",
+          "value": "Loxapine supply exhaustion in 1996 unlocked visions of blood and antlers.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "SANCTUARY",
+          "title": "CAMP GREEN PINE",
+          "value": "Founded the Sunshine Honey intentional community over buried wilderness guilt.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "DOCTRINE",
+          "title": "IT WANTS BLOOD",
+          "value": "Preached that the Wilderness rewards offerings and chooses who survives.",
+          "accent": "crimson",
+          "minSeason": 1
+        },
+        {
+          "label": "SUCCESSION",
+          "title": "PASSING THE MANTLE",
+          "value": "Crowned Natalie as leader after surviving the brutal second-winter beating.",
+          "accent": "emerald",
+          "minSeason": 2
+        }
+      ],
       variants: [
         {
           id: "1996",
@@ -439,6 +552,29 @@ window.LORE_SHOWS.yellowjackets = {
       intelValue: "Who Wears the Veil Before Rescue Arrives?",
       appearances: ["Pilot (S01E01)", "Season 2", "Season 3", "Season 4"],
       connections: ["natalie-scatorccio", "queen-of-hearts", "the-cabin"],
+      lens: [
+        {
+          "label": "RITUAL GARB",
+          "title": "SHROUD & ANTLERS",
+          "value": "Veiled ceremonial mantle woven with hair and crowned by stag antlers.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "LAW OF THE WOODS",
+          "title": "THE QUEEN OF HEARTS",
+          "value": "Whoever draws the marked card is hunted; the Wilderness decides who falls.",
+          "accent": "crimson",
+          "minSeason": 2
+        },
+        {
+          "label": "CEREMONY",
+          "title": "THE PIT FEAST",
+          "value": "Presides over the silent winter council at the edge of the spiked pit.",
+          "accent": "gold",
+          "minSeason": 1
+        }
+      ],
     },
     {
       id: "van-palmer",
@@ -513,5 +649,478 @@ window.LORE_SHOWS.yellowjackets = {
       appearances: ["Season 1", "Season 2", "Season 3"],
       connections: ["taissa-turner", "van-palmer"],
     },
+  ],
+  seasons: [
+    {
+      "season": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Pilot",
+          "airdate": "2021-11-14",
+          "summary": "In 1996, the Wiskayok Yellowjackets board Flight 2525 for nationals before crashing in the Canadian Rockies. Twenty-five years later, the adult survivors guard their secrets while a veiled Antler Queen presides over a winter ritual.",
+          "dossiers": [
+            "flight-2525-crash",
+            "shauna-shipman",
+            "antler-queen",
+            "misty-quigley"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "F Sharp",
+          "airdate": "2021-11-21",
+          "summary": "Among the smoldering wreckage, Misty secretly smashes the plane's emergency transponder to stay indispensable. In the present, Shauna's suburban routine fractures as blackmail threats surface.",
+          "dossiers": [
+            "flight-2525-crash",
+            "misty-quigley",
+            "shauna-shipman"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "The Dollhouse",
+          "airdate": "2021-11-28",
+          "summary": "Seeking water and shelter, the teens discover an abandoned cabin haunted by dead remains and carved symbols. In New Jersey, Taissa faces a smear campaign while Shauna's affair deepens.",
+          "dossiers": [
+            "the-cabin",
+            "wilderness-symbol",
+            "taissa-turner",
+            "shauna-shipman"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "Bear Down",
+          "airdate": "2021-12-05",
+          "summary": "Natalie and Travis hunt with the cabin rifle to feed the starving camp. In the present, Taissa courts wealthy donors while Natalie confronts ghosts from her past.",
+          "dossiers": [
+            "the-cabin",
+            "natalie-scatorccio",
+            "taissa-turner"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Blood Hive",
+          "airdate": "2021-12-12",
+          "summary": "A makeshift seance in the cabin turns terrifying when Lottie channels a French-speaking presence. On Halloween night, the adult survivors trace the origins of the blackmail postcards.",
+          "dossiers": [
+            "lottie-matthews",
+            "the-cabin",
+            "wilderness-symbol",
+            "shauna-shipman"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "Saints",
+          "airdate": "2021-12-19",
+          "summary": "Shauna attempts a desperate secret in the woods as Lottie's visions intensify after her baptism. In the present, Misty traps an inquisitive investigator in her basement.",
+          "dossiers": [
+            "shauna-shipman",
+            "lottie-matthews",
+            "misty-quigley"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "No Compass",
+          "airdate": "2021-12-26",
+          "summary": "Taissa leads a perilous expedition south for help until wolves ambush the camp at night, mauling Van. Adult survivors stake out the blackmail drop.",
+          "dossiers": [
+            "taissa-turner",
+            "van-palmer",
+            "man-with-no-eyes"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "Flight of the Bumblebee",
+          "airdate": "2022-01-02",
+          "summary": "After surviving the wolf attack, Van embraces Lottie's growing spiritual influence while Laura Lee takes flight in the cabin plane with fatal consequences. Shauna uncovers Adam Martin's studio.",
+          "dossiers": [
+            "van-palmer",
+            "lottie-matthews",
+            "the-cabin",
+            "shauna-shipman"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "Doomcoming",
+          "airdate": "2022-01-09",
+          "summary": "On the brink of winter, the teens celebrate Doomcoming with fermented berries and Misty's spiked mushroom stew, unleashing a primal hunt. Shauna spirals into paranoia in the present.",
+          "dossiers": [
+            "doomcoming",
+            "misty-quigley",
+            "lottie-matthews",
+            "shauna-shipman"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "Sic Transit Gloria Mundi",
+          "airdate": "2022-01-16",
+          "summary": "Jackie freezes to death outside the cabin after the Doomcoming rift, while Lottie lays a bear's heart at the altar. At the 25-year reunion, the survivors cover up Adam's murder as Natalie is abducted.",
+          "dossiers": [
+            "doomcoming",
+            "lottie-matthews",
+            "natalie-scatorccio",
+            "taissa-turner"
+          ]
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "title": "Season 2",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Friends, Romans, Countrymen",
+          "airdate": "2023-03-24",
+          "summary": "Two months into brutal winter, Shauna converses with Jackie's frozen corpse in the meat shed while Lottie's followers grow bolder. Adult Natalie awakens at Lottie's Sunshine Honey compound.",
+          "dossiers": [
+            "shauna-shipman",
+            "lottie-matthews",
+            "natalie-scatorccio",
+            "the-cabin"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "Edible Complex",
+          "airdate": "2023-03-31",
+          "summary": "Starvation drives the teens to cross an irreversible line after Jackie's pyre burns. In the present, Taissa's sleepwalking fugues worsen as Callie edges closer to the truth.",
+          "dossiers": [
+            "shauna-shipman",
+            "taissa-turner",
+            "man-with-no-eyes"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "Digestif",
+          "airdate": "2023-04-07",
+          "summary": "Reeling from their feast, the teens face a gruesome omen of dead birds falling onto the cabin roof. Natalie investigates Lottie's compound while Taissa flees toward an old flame.",
+          "dossiers": [
+            "the-cabin",
+            "lottie-matthews",
+            "natalie-scatorccio",
+            "taissa-turner"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "Old Wounds",
+          "airdate": "2023-04-14",
+          "summary": "Taissa hitchhikes to Ohio and reunites with Van Palmer, while Misty teams up with fellow Citizen Detective Walter Tattersall to track down Natalie.",
+          "dossiers": [
+            "taissa-turner",
+            "van-palmer",
+            "misty-quigley",
+            "natalie-scatorccio"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Two Truths and a Lie",
+          "airdate": "2023-04-21",
+          "summary": "Shauna goes into labor during a raging blizzard as the cabin descends into panic. In the present, Misty and Walter reach Camp Green Pine while Natalie confronts Lottie's memories.",
+          "dossiers": [
+            "shauna-shipman",
+            "the-cabin",
+            "misty-quigley",
+            "lottie-matthews"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "Qui",
+          "airdate": "2023-05-05",
+          "summary": "Trapped indoors by snow, Shauna endures a harrowing stillbirth and hallucinates a devastating loss. The adult survivors gather at Lottie's wellness compound for the first time in decades.",
+          "dossiers": [
+            "shauna-shipman",
+            "lottie-matthews",
+            "van-palmer",
+            "taissa-turner"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "Burial",
+          "airdate": "2023-05-12",
+          "summary": "Shauna unleashes her grief on Lottie in the cabin, leaving Lottie battered and bedridden. At the compound, the adult survivors confront their buried trauma through confession.",
+          "dossiers": [
+            "shauna-shipman",
+            "lottie-matthews",
+            "misty-quigley",
+            "natalie-scatorccio"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "It Chooses",
+          "airdate": "2023-05-19",
+          "summary": "With Lottie near death, the teens institute the Queen of Hearts card draw to choose a sacrifice, leading to Javi's drowning in the frozen lake. The adults prepare to draw cards again.",
+          "dossiers": [
+            "queen-of-hearts",
+            "lottie-matthews",
+            "natalie-scatorccio"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "Storytelling",
+          "airdate": "2023-05-26",
+          "summary": "Lottie crowns Natalie as the new leader of the 1996 survivors just before the cabin burns to the ground. In the present, a lethal ritual at Camp Green Pine claims Natalie's life.",
+          "dossiers": [
+            "natalie-scatorccio",
+            "the-cabin",
+            "queen-of-hearts",
+            "misty-quigley"
+          ]
+        }
+      ]
+    },
+    {
+      "season": 3,
+      "title": "Season 3",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "It Girl",
+          "airdate": "2025-02-14",
+          "summary": "Spring thaws the Rockies as the teens rebuild a makeshift village under Natalie's leadership, though Shauna's resentment simmers. In the present, the survivors mourn Natalie's death.",
+          "dossiers": [
+            "natalie-scatorccio",
+            "shauna-shipman",
+            "misty-quigley",
+            "van-palmer"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "Dislocation",
+          "airdate": "2025-02-14",
+          "summary": "The teens search for a missing comrade amid strange subterranean caves and hallucinogenic gas. Shauna's hostility fractures her household as Misty spiral-searches for answers.",
+          "dossiers": [
+            "shauna-shipman",
+            "misty-quigley",
+            "lottie-matthews"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "Them's the Brakes",
+          "airdate": "2025-02-21",
+          "summary": "A returning captive sparks fierce division over justice in the wilderness camp. Lottie's sudden connection with Callie opens doors to Shauna's hidden past.",
+          "dossiers": [
+            "shauna-shipman",
+            "lottie-matthews",
+            "taissa-turner",
+            "van-palmer"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "12 Angry Girls and 1 Drunk Travis",
+          "airdate": "2025-02-28",
+          "summary": "The teens stage a tense wilderness trial built on suspicion and fear. In the present, Shauna confronts escalating paranoia while Taissa and Van test fate.",
+          "dossiers": [
+            "shauna-shipman",
+            "natalie-scatorccio",
+            "taissa-turner",
+            "van-palmer"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Did Tai Do That?",
+          "airdate": "2025-03-07",
+          "summary": "Mercy and cruelty collide as the teens face an agonizing execution in camp. In the present, Misty investigates a suspicious death while Shauna seeks an unlikely ally.",
+          "dossiers": [
+            "misty-quigley",
+            "shauna-shipman",
+            "lottie-matthews"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "Thanksgiving (Canada)",
+          "airdate": "2025-03-14",
+          "summary": "Factions harden in the woods as survival instincts turn inward. Misty uncovers an incriminating clue while Shauna's family uncovers deeper layers of her deception.",
+          "dossiers": [
+            "misty-quigley",
+            "shauna-shipman",
+            "taissa-turner"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "Croak",
+          "airdate": "2025-03-21",
+          "summary": "Unexpected outsiders stumble upon the teens' wilderness settlement, shattering their isolation. Misty closes in on a fresh suspect as Taissa's dark half resurfaces.",
+          "dossiers": [
+            "taissa-turner",
+            "man-with-no-eyes",
+            "misty-quigley",
+            "shauna-shipman"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "A Normal, Boring Life",
+          "airdate": "2025-03-28",
+          "summary": "A chance at rescue divides the teens between returning home and protecting what they did. In the present, the reappearance of an old teammate sends Shauna spiraling.",
+          "dossiers": [
+            "shauna-shipman",
+            "natalie-scatorccio",
+            "van-palmer"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "How the Story Ends",
+          "airdate": "2025-04-04",
+          "summary": "Spring rituals culminate in violent reckoning as loyalties snap in the Rockies. Shauna confronts a dangerous loose end while Misty uncovers buried evidence.",
+          "dossiers": [
+            "shauna-shipman",
+            "misty-quigley",
+            "queen-of-hearts"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "Full Circle",
+          "airdate": "2025-04-11",
+          "summary": "Bloody alliances seal the fate of the 1996 camp as Shauna claims command and Natalie reaches for a high-altitude radio signal. In the present, sacrifice leaves the survivors forever altered.",
+          "dossiers": [
+            "shauna-shipman",
+            "natalie-scatorccio",
+            "antler-queen",
+            "queen-of-hearts"
+          ]
+        }
+      ]
+    },
+    {
+      "season": 4,
+      "title": "Season 4",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Hivemind",
+          "airdate": "2026-11-20",
+          "summary": "Everyone who survived returns from the Rockies, yet not everyone comes back whole. Both timelines collide as the survivors face an unforgiving reckoning over what happened in the woods.",
+          "dossiers": [
+            "shauna-shipman",
+            "taissa-turner",
+            "misty-quigley",
+            "natalie-scatorccio"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "Human Interest",
+          "airdate": "2026-11-27",
+          "summary": "Natalie's return from the mountain ridge offers no easy salvation, especially for Shauna. Shifting leadership and mounting scrutiny close in on the survivors.",
+          "dossiers": [
+            "natalie-scatorccio",
+            "shauna-shipman",
+            "taissa-turner"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "She's Made of Iron, Sir",
+          "airdate": "2026-12-04",
+          "summary": "A solemn memorial for the fallen of Flight 2525 masks simmering guilt. Taissa uncovers physical media tied to the past as Callie questions her mother's legacy.",
+          "dossiers": [
+            "flight-2525-crash",
+            "taissa-turner",
+            "shauna-shipman"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "Burnout",
+          "airdate": "2026-12-11",
+          "summary": "Tensions boil over in Wiskayok as Misty navigates a charged gathering and Natalie struggles to outrun the ghosts of the Wilderness.",
+          "dossiers": [
+            "misty-quigley",
+            "natalie-scatorccio",
+            "shauna-shipman"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Feed on the Weak",
+          "airdate": "2026-12-18",
+          "summary": "Returning to the halls of Wiskayok High forces the survivors to confront the trauma they carried home. Misty seeks new allies while old fractures widen.",
+          "dossiers": [
+            "misty-quigley",
+            "shauna-shipman",
+            "taissa-turner"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "Other Ty",
+          "airdate": "2026-12-25",
+          "summary": "Taissa's political ambitions collide with Other Tai's resurgence as Van's memory lingers. Neighborhood scrutiny forces Shauna to adapt under pressure.",
+          "dossiers": [
+            "taissa-turner",
+            "van-palmer",
+            "man-with-no-eyes",
+            "shauna-shipman"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "Oops! All Berries",
+          "airdate": "2027-01-01",
+          "summary": "A fresh start puts buried confessions back on the table. Shauna and Taissa reckon with old oaths while Misty faces a pivotal revelation.",
+          "dossiers": [
+            "shauna-shipman",
+            "taissa-turner",
+            "misty-quigley"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "TBA",
+          "airdate": "2027-01-08",
+          "summary": "Classified final-season transmission; wilderness and present-day intelligence remains sealed until broadcast.",
+          "dossiers": [
+            "shauna-shipman",
+            "antler-queen"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "TBA",
+          "airdate": "2027-01-15",
+          "summary": "Classified final-season transmission; wilderness and present-day intelligence remains sealed until broadcast.",
+          "dossiers": [
+            "taissa-turner",
+            "queen-of-hearts"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "TBA",
+          "airdate": "2027-01-22",
+          "summary": "Classified final-season transmission; final reckoning of the Flight 2525 survivors remains sealed until broadcast.",
+          "dossiers": [
+            "shauna-shipman",
+            "flight-2525-crash",
+            "antler-queen"
+          ]
+        }
+      ]
+    }
   ],
 };
