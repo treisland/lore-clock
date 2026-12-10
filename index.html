@@ -61,6 +61,42 @@
       folders: window.LORE_FOLDERS,
       people: window.LORE_PEOPLE,
       items: window.LORE_SHOWS,
+      dataSource: {
+        async fetchShow(slug) {
+          const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+          const apiBase = window.LORE_API_BASE ?? (isLocal && location.port !== "3001" ? "http://localhost:3001" : "");
+          const params = new URLSearchParams(window.location.search);
+          const qs = params.get("preview") === "draft" ? "?preview=draft" : "";
+          const res = await fetch(`${apiBase}/api/shows/${encodeURIComponent(slug)}${qs}`, {
+            credentials: "include",
+          });
+          if (!res.ok) return null;
+          const payload = await res.json();
+          if (!payload || !payload.show) return null;
+          const lensByDossier = new Map();
+          (payload.lensCards || []).forEach((l) => {
+            const arr = lensByDossier.get(l.dossierId) || [];
+            arr.push(l);
+            lensByDossier.set(l.dossierId, arr);
+          });
+          const connBySource = new Map();
+          (payload.connections || []).forEach((c) => {
+            const arr = connBySource.get(c.sourceId) || [];
+            arr.push(c.targetId);
+            connBySource.set(c.sourceId, arr);
+          });
+          return {
+            ...payload.show,
+            id: payload.show.slug,
+            dossiers: (payload.dossiers || []).map((d) => ({
+              ...d,
+              image: d.imageUrl,
+              lens: lensByDossier.get(d.id) || [],
+              connections: connBySource.get(d.id) || [],
+            })),
+          };
+        },
+      },
       defaultItem: "yellowjackets",
       gateMode: "spoiler",
       gateDefault: 4,
@@ -115,5 +151,6 @@
       });
     }
   </script>
+  <script src="auth-sync.js"></script>
 </body>
 </html>

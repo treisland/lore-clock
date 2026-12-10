@@ -1,7 +1,8 @@
-const CACHE_NAME = "lore-clock-v18";
+const CACHE_NAME = "lore-clock-v20";
 const ASSETS = [
   "./",
   "./index.html",
+  "./auth-sync.js",
   "./themes.css",
   "./manifest.json",
   "./icon.svg",
@@ -42,6 +43,37 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
+  const url = new URL(event.request.url);
+
+  // Never cache auth, admin studio, user state, or SSE streams
+  if (
+    url.pathname.startsWith("/api/auth") ||
+    url.pathname.startsWith("/api/admin") ||
+    url.pathname.startsWith("/api/me") ||
+    url.pathname.startsWith("/admin/") ||
+    event.request.headers.get("accept") === "text/event-stream"
+  ) {
+    return;
+  }
+
+  // Stale-while-revalidate for /api/catalog and /api/shows/*
+  if (url.pathname.startsWith("/api/catalog") || url.pathname.startsWith("/api/shows/")) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then((cache) =>
+        cache.match(event.request).then((cached) => {
+          const networkFetch = fetch(event.request)
+            .then((res) => {
+              if (res && res.status === 200) cache.put(event.request, res.clone());
+              return res;
+            })
+            .catch(() => cached);
+          return cached || networkFetch;
+        })
+      )
+    );
+    return;
+  }
+
   event.respondWith(
     fetch(event.request)
       .then((res) => {
