@@ -118,14 +118,16 @@
         credentials: "include",
         body: JSON.stringify(payload),
       });
-      const data = await res.json().catch(() => ({}));
+      const rawText = await res.text();
+      let data = {};
+      try { data = JSON.parse(rawText); } catch {}
       if (data && data.url) {
         window.location.href = data.url;
         return;
       }
       const errEl = modalEl && modalEl.querySelector("#lc-auth-err");
       if (errEl) {
-        errEl.textContent = data.message || data.error || `OAuth provider "${provider}" is not configured in .env yet.`;
+        errEl.textContent = `HTTP ${res.status}: ${data.message || data.error || data.code || rawText || "OAuth sign-in failed"}`;
         errEl.style.display = "block";
       }
     } catch (err) {
