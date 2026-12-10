@@ -107,14 +107,16 @@
 
   async function socialSignIn(provider, modalEl) {
     try {
-      const res = await fetch(`${apiBase}/api/auth/sign-in/social`, {
+      const isOidc = provider === "pocketid";
+      const endpoint = isOidc ? "/api/auth/sign-in/oauth2" : "/api/auth/sign-in/social";
+      const payload = isOidc
+        ? { providerId: provider, callbackURL: window.location.href }
+        : { provider, callbackURL: window.location.href };
+      const res = await fetch(`${apiBase}${endpoint}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         credentials: "include",
-        body: JSON.stringify({
-          provider,
-          callbackURL: window.location.href,
-        }),
+        body: JSON.stringify(payload),
       });
       const data = await res.json().catch(() => ({}));
       if (data && data.url) {
@@ -196,6 +198,7 @@
         <h3>SIGN IN // LORE-CLOCK</h3>
         <p>Sync your watchlists, pinned dossiers, Spoiler Guard, and Conspiracy Board layouts across devices.</p>
         <div id="lc-auth-err" style="display:none;margin-bottom:12px;padding:8px 10px;border-radius:6px;background:rgba(239,68,68,0.16);border:1px solid rgba(239,68,68,0.45);color:#fca5a5;font-size:12px;"></div>
+        <button class="lc-auth-btn" data-provider="pocketid">Continue with PocketID</button>
         <button class="lc-auth-btn" data-provider="discord">Continue with Discord</button>
         <button class="lc-auth-btn" data-provider="google">Continue with Google</button>
         <button class="lc-auth-btn" data-provider="github">Continue with GitHub</button>
