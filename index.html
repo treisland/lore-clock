@@ -13,7 +13,7 @@
     href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/treisland/clock-engine@v1.11.0/engine.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/treisland/clock-engine@v1.12.0/engine.css" />
   <link rel="stylesheet" href="themes.css" />
 </head>
 <body>
@@ -25,7 +25,7 @@
   <script src="shows/evil.js"></script>
   <script src="shows/the-good-place.js"></script>
   <script src="shows/registry.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@v1.11.0/engine.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@v1.12.0/engine.js"></script>
   <script>
     ClockHub.init({
       storagePrefix: "loreclock",
@@ -58,6 +58,39 @@
       modalConnectionsLabel: "CONNECTED DOSSIERS (CLICK TO JUMP)",
       cardOpenHint: "OPEN DOSSIER ↵",
       customLabel: "CUSTOM WATCH PARTY",
+      about: {
+        navLabel: "ABOUT",
+        pill: "ABOUT LORE-CLOCK",
+        title: "WHAT IS LORE-CLOCK?",
+        modalTitle: "LORE-CLOCK // ARCHIVE BRIEFING",
+        moreLabel: "READ FULL BRIEFING &#8594;",
+        description:
+          "Lore-Clock is an interactive, spoiler-safe countdown and dossier hub for mystery, sci-fi, and lore-heavy TV series and films. Track upcoming premieres, explore interconnected timelines and conspiracy boards, watch trailers in-app, and share direct links to any show or dossier.",
+        highlights: [
+          { title: "SPOILER GUARD", text: "Filter and redact late-season reveals (Thru S1–S3 or All Seasons) before browsing." },
+          { title: "3 EXPLORATION MODES", text: "Switch between the 3D Focus Carousel, Chronological Timeline, and Conspiracy Board." },
+          { title: "COUNTDOWNS & TRAILERS", text: "Live premiere clocks, custom watch-party timers, and an in-app YouTube trailer theater." },
+          { title: "SHAREABLE & OFFLINE", text: "Deep-link any show or dossier via URL, pin favorites locally, and install as an offline PWA." },
+        ],
+        sections: [
+          {
+            title: "STREAMING HUB & DISCOVERY",
+            body: "Browse active countdowns and completed series archives from the home storefront. Filter by TV series or film, search by genre or tag, and launch official trailers right inside the in-app theater modal.",
+          },
+          {
+            title: "IN-UNIVERSE DOSSIERS",
+            body: "Every archive is written strictly in-universe—covering characters, factions, locations, artifacts, and key timeline events with connected dossiers you can jump between.",
+          },
+          {
+            title: "SPOILER GUARD & PINNING",
+            body: "New to a series? Set the Spoiler Guard to your current season to redact later-season entries. Star your favorite dossiers to build a focused watch-party shortlist.",
+          },
+          {
+            title: "DIRECT SHARE LINKS",
+            body: "Every show, film, and individual dossier has a clean, shareable URL (?show=... and ?card=...) that opens recipients directly to the exact briefing—respecting their Spoiler Guard settings.",
+          },
+        ],
+      },
     });
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
