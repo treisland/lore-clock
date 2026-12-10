@@ -62,8 +62,14 @@ node scripts/validate-shows.mjs
 
 ---
 
-## Authoring Rules
-See [AGENTS.md](AGENTS.md) for strict authoring rules:
-- Keep all `dossiers` copy strictly in-universe (real-world cast/crew belong in `shows/people.js` and `credits`).
-- Store all images locally under `images/<show>/` or `images/people/`.
-- Define matching `html[data-theme="<id>"]` blocks in `themes.css`.
+## Authoring & Multi-Agent Scaling
+See [AGENTS.md](AGENTS.md) for the full authoring & multi-agent architecture guide, and [templates/show-template.js](templates/show-template.js) for the canonical schema template:
+
+- **Scaffold a New Show, Film, or Universe:**
+  ```bash
+  node scripts/new-show.mjs --slug <slug> --title "<TITLE>" --medium tv|film|universe --folders sci-fi,mystery --theme <theme-id>
+  ```
+  This creates `shows/<slug>.js` and `images/<slug>/` and idempotently wires `index.html`, `sw.js`, `shows/registry.js`, and `themes.css` (supports `--wire-only` for integrator merges).
+- **In-Universe Only:** Keep `dossiers`, `lens`, `seasons`, and `installments` strictly in-universe; real-world cast/crew belong exclusively in `credits` and `shows/people.js` (which powers the `R` / corner 3D card flip).
+- **Official Images First:** Store official promotional/publicity images locally under `images/<slug>/` or `images/people/` (only generate art if official images don't exist).
+- **Themes & Validation:** Define matching `html[data-theme="<id>"]` blocks in `themes.css`, and run `node scripts/validate-shows.mjs` before finishing.
