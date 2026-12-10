@@ -107,16 +107,14 @@
 
   async function socialSignIn(provider, modalEl) {
     try {
-      const isOidc = provider === "pocketid";
-      const endpoint = isOidc ? "/api/auth/sign-in/oauth2" : "/api/auth/sign-in/social";
-      const payload = isOidc
-        ? { providerId: provider, callbackURL: window.location.href }
-        : { provider, callbackURL: window.location.href };
-      const res = await fetch(`${apiBase}${endpoint}`, {
+      const res = await fetch(`${apiBase}/api/auth/sign-in/social`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         credentials: "include",
-        body: JSON.stringify(payload),
+        body: JSON.stringify({
+          provider,
+          callbackURL: window.location.href,
+        }),
       });
       const rawText = await res.text();
       let data = {};
