@@ -106,4 +106,15 @@ window.LORE_CATALOG = [
     tags: ["comedy", "fantasy", "philosophy", "afterlife", "completed", "archive"],
     isExternal: false,
   },
+  {
+    id: "reggie-dinkins",
+    medium: "tv",
+    title: "THE FALL AND RISE OF REGGIE DINKINS",
+    subtitle: "Season 2 Countdown & Dinkins Comeback Documentary Dossiers",
+    coverImage: "images/reggie-dinkins/cover.jpg",
+    coverPos: "center center",
+    trailerUrl: "https://www.youtube.com/watch?v=YdKTMEbk86c",
+    tags: ["comedy", "mockumentary", "sports", "football", "nbc"],
+    isExternal: false,
+  },
 ];

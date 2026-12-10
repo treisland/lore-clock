@@ -1579,5 +1579,90 @@ window.LORE_PEOPLE = [
     "roles": [
       "Cast"
     ]
+  },
+  {
+    "id": "tracy-morgan",
+    "name": "Tracy Morgan",
+    "image": "images/people/tracy-morgan.jpg",
+    "bio": "Tracy Morgan is an Emmy-nominated comedian and actor who stars as disgraced former NFL running back Reggie Dinkins.",
+    "roles": [
+      "Cast",
+      "Executive Producer"
+    ]
+  },
+  {
+    "id": "daniel-radcliffe",
+    "name": "Daniel Radcliffe",
+    "image": "images/people/daniel-radcliffe.jpg",
+    "bio": "Daniel Radcliffe is a stage and screen actor who portrays anxious documentarian Arthur Tobin in The Fall and Rise of Reggie Dinkins.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "erika-alexander",
+    "name": "Erika Alexander",
+    "image": "images/people/erika-alexander.jpg",
+    "bio": "Erika Alexander is a television and film actor who portrays Reggie's ex-wife and business manager Monica Reese-Dinkins.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "bobby-moynihan",
+    "name": "Bobby Moynihan",
+    "image": "images/people/bobby-moynihan.jpg",
+    "bio": "Bobby Moynihan is a comedian and actor who plays Reggie's loyal former teammate and basement-dwelling social media manager Rusty Boyd.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "precious-way",
+    "name": "Precious Way",
+    "image": "images/people/precious-way.jpg",
+    "bio": "Precious Way is an actor and recording artist who portrays Reggie's ambitious fiancée Brina in The Fall and Rise of Reggie Dinkins.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jalyn-hall",
+    "name": "Jalyn Hall",
+    "image": "images/people/jalyn-hall.jpg",
+    "bio": "Jalyn Hall is a screen actor who portrays Reggie and Monica's teenage son Carmelo in The Fall and Rise of Reggie Dinkins.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "robert-carlock",
+    "name": "Robert Carlock",
+    "image": "",
+    "bio": "Robert Carlock is an Emmy-winning comedy writer and showrunner who co-created The Fall and Rise of Reggie Dinkins with Sam Means.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "sam-means",
+    "name": "Sam Means",
+    "image": "images/people/sam-means.jpg",
+    "bio": "Sam Means is an Emmy-winning comedy writer and producer who co-created The Fall and Rise of Reggie Dinkins with Robert Carlock.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ]
+  },
+  {
+    "id": "rhys-thomas",
+    "name": "Rhys Thomas",
+    "image": "images/people/rhys-thomas.jpg",
+    "bio": "Rhys Thomas is a comedy director and executive producer who helms episodes of The Fall and Rise of Reggie Dinkins.",
+    "roles": [
+      "Director",
+      "Executive Producer"
+    ]
   }
 ];
