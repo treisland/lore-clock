@@ -37,7 +37,7 @@ A complete reference of capabilities across **Lore-Clock** and **Clock-Engine**.
   - Lens stays open when stepping `←` / `→` between dossiers.
 - **3D Card Flip / Actor Reveal (`R` Hotkey)**:
   - Character dossiers linked to `credits.cast` display a corner flip icon (`↻`) on the portrait.
-  - Clicking the icon or pressing `R` performs a `500ms` 3D Y-axis flip to reveal the real-world actor/performer, character billing, bio, `☆ FOLLOW` / `★ FOLLOWING` toggle, multi-actor tabs (e.g., *Yellowjackets* Teen/Adult cast), and a `FULL PROFILE & CREDITS →` link.
+  - Clicking the icon or pressing `R` performs a `600ms` 3D Y-axis flip to reveal the real-world actor/performer, character billing, bio, `☆ FOLLOW` / `★ FOLLOWING` toggle, multi-actor tabs (e.g., *Yellowjackets* Teen/Adult cast), and a `FULL PROFILE & CREDITS →` link.
 
 ---
 
