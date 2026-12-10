@@ -294,7 +294,8 @@ function validate() {
       errors.push(`[${showId}] Expected at least 4 dossiers with lens arrays, found ${lensDossierCount}`);
     }
 
-    // 5. Seasons & Episodes validation (for TV shows)
+    // 5. Seasons & Episodes validation (for TV shows) or Installments (for Film series)
+    let totalFilms = 0;
     if (show.medium === "tv") {
       if (!Array.isArray(show.seasons) || show.seasons.length === 0) {
         errors.push(`[${showId}] TV show missing seasons array`);
@@ -349,6 +350,61 @@ function validate() {
           }
         }
       }
+    } else if (show.medium === "film" && Array.isArray(show.installments)) {
+      if (show.installments.length === 0) {
+        errors.push(`[${showId}] Film series has empty installments array`);
+      } else {
+        const branchIds = new Set((show.branches || []).map((b) => b.id));
+        const seenFilms = new Set();
+        for (const group of show.installments) {
+          const bCtx = `[${showId}:${group.branch || "unknown"}]`;
+          if (branchIds.size > 0 && !branchIds.has(group.branch)) {
+            errors.push(`${bCtx} Unknown branch "${group.branch}"`);
+          }
+          if (!group.title || typeof group.title !== "string") {
+            errors.push(`${bCtx} Missing branch title`);
+          }
+          if (!Array.isArray(group.films) || group.films.length === 0) {
+            errors.push(`${bCtx} Missing or empty films array`);
+            continue;
+          }
+          for (const film of group.films) {
+            const fCtx = `${bCtx}#${film.number}`;
+            if (!Number.isInteger(film.number) || film.number < 1) {
+              errors.push(`${fCtx} Invalid film number`);
+            }
+            if (seenFilms.has(film.number)) {
+              errors.push(`${fCtx} Duplicate film number`);
+            }
+            seenFilms.add(film.number);
+            totalFilms++;
+
+            if (!film.title || typeof film.title !== "string") {
+              errors.push(`${fCtx} Missing film title`);
+            }
+            if (!Number.isInteger(film.year) || film.year < 1900) {
+              errors.push(`${fCtx} Invalid or missing film year "${film.year}"`);
+            }
+            if (!film.runtime || typeof film.runtime !== "string") {
+              errors.push(`${fCtx} Missing film runtime`);
+            }
+            if (!film.summary || typeof film.summary !== "string") {
+              errors.push(`${fCtx} Missing film summary`);
+            } else {
+              checkLeaks(film.summary, `${fCtx} summary`, errors);
+            }
+            if (!Array.isArray(film.dossiers) || film.dossiers.length === 0) {
+              errors.push(`${fCtx} Missing or empty dossiers reference array`);
+            } else {
+              for (const did of film.dossiers) {
+                if (!dossierIds.has(did)) {
+                  errors.push(`${fCtx} Invalid dossier reference "${did}"`);
+                }
+              }
+            }
+          }
+        }
+      }
     }
 
     // 6. Credits validation
@@ -377,8 +433,11 @@ function validate() {
     const totalCredits = show.credits
       ? ["creators", "directors", "writers", "cast"].reduce((acc, g) => acc + (Array.isArray(show.credits[g]) ? show.credits[g].length : 0), 0)
       : 0;
+    const timelineMetric = Array.isArray(show.installments)
+      ? `branches: ${String(show.installments.length).padStart(2)} | films: ${String(totalFilms).padStart(5)}`
+      : `seasons: ${String((show.seasons || []).length).padStart(2)} | episodes: ${String(totalEps).padStart(3)}`;
     console.log(
-      `✓ ${showId.padEnd(20)} | dossiers: ${String(dossiers.length).padStart(2)} | lens: ${String(lensDossierCount).padStart(2)} | seasons: ${String((show.seasons || []).length).padStart(2)} | episodes: ${String(totalEps).padStart(3)} | credits: ${String(totalCredits).padStart(2)}`
+      `✓ ${showId.padEnd(20)} | dossiers: ${String(dossiers.length).padStart(2)} | lens: ${String(lensDossierCount).padStart(2)} | ${timelineMetric} | credits: ${String(totalCredits).padStart(2)}`
     );
   }
 
