@@ -804,6 +804,7 @@ window.LORE_SHOWS.fringe = {
   seasons: [
     {
       season: 1,
+      overview: {"synopsis":"An unexplained disaster aboard a passenger flight brings Olivia Dunham and the Bishops together to investigate a pattern of strange cases."},
       title: "SEASON 1",
       year: "2008 – 2009",
       minSeason: 1,
@@ -833,6 +834,7 @@ window.LORE_SHOWS.fringe = {
     },
     {
       season: 2,
+      overview: {"synopsis":"The team investigates an infiltration whose origin forces it to reconsider the limits of the cases it has been studying."},
       title: "SEASON 2",
       year: "2009 – 2010",
       minSeason: 2,
@@ -865,6 +867,7 @@ window.LORE_SHOWS.fringe = {
     },
     {
       season: 3,
+      overview: {"synopsis":"The divisions between the two worlds shape Olivia’s search for a way home and the cases the team can trust."},
       title: "SEASON 3",
       year: "2010 – 2011",
       minSeason: 3,
@@ -896,6 +899,7 @@ window.LORE_SHOWS.fringe = {
     },
     {
       season: 4,
+      overview: {"synopsis":"A new agent joins the investigation as the two sides confront impostors and a shared history that feels incomplete."},
       title: "SEASON 4",
       year: "2011 – 2012",
       minSeason: 4,
@@ -927,6 +931,7 @@ window.LORE_SHOWS.fringe = {
     },
     {
       season: 5,
+      overview: {"synopsis":"In an occupied future, the team tries to reconstruct a plan while staying ahead of the forces looking for them."},
       title: "SEASON 5",
       year: "2012 – 2013",
       minSeason: 5,
@@ -954,10 +959,15 @@ window.LORE_SHOWS.fringe = {
       { personId: "alex-kurtzman" },
       { personId: "roberto-orci" },
     ],
-    directors: [],
+    directors: [
+      { personId: "alex-graves", role: "Directed by · Pilot", season: 1, episode: 1 },
+    ],
     writers: [
+      { personId: "jj-abrams", role: "Written by · Pilot", season: 1, episode: 1 },
+      { personId: "alex-kurtzman", role: "Written by · Pilot", season: 1, episode: 1 },
+      { personId: "roberto-orci", role: "Written by · Pilot", season: 1, episode: 1 },
       { personId: "jeff-pinkner", role: "Writer and executive producer" },
-      { personId: "j-h-wyman", role: "Writer and executive producer" },
+      { personId: "j-h-wyman", role: "Co-writer · White Tulip", season: 2, episode: 18 },
     ],
     cast: [
       { personId: "anna-torv", character: "Olivia Dunham", dossierId: "olivia-dunham" },

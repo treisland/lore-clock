@@ -581,6 +581,7 @@ window.LORE_SHOWS["the-secret-lives-of-mormon-wives"] = {
   "seasons": [
     {
       "season": 1,
+      overview: {"synopsis":"Online attention brings old disputes back into view as members of MomTok try to agree on what their group should become."},
       "title": "SEASON 1",
       "year": "2024",
       "episodes": [
@@ -675,6 +676,7 @@ window.LORE_SHOWS["the-secret-lives-of-mormon-wives"] = {
     },
     {
       "season": 2,
+      overview: {"synopsis":"A different account of the group’s early years raises questions about who gets to tell its story."},
       "title": "SEASON 2",
       "year": "2025",
       "episodes": [
@@ -805,6 +807,7 @@ window.LORE_SHOWS["the-secret-lives-of-mormon-wives"] = {
     },
     {
       "season": 3,
+      overview: {"synopsis":"A gathering prompts the group to address a dispute it has been avoiding."},
       "title": "SEASON 3",
       "year": "2025",
       "episodes": [
@@ -934,6 +937,7 @@ window.LORE_SHOWS["the-secret-lives-of-mormon-wives"] = {
     },
     {
       "season": 4,
+      overview: {"synopsis":"Career opportunities across different cities test how the women support each other while working apart."},
       "title": "SEASON 4",
       "year": "2026",
       "episodes": [
@@ -1051,6 +1055,7 @@ window.LORE_SHOWS["the-secret-lives-of-mormon-wives"] = {
     },
     {
       "season": 5,
+      overview: {"synopsis":"Members of the group return from outside projects and reconsider what they want from their shared platform."},
       "title": "SEASON 5",
       "year": "2026",
       "episodes": [

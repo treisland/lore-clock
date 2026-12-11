@@ -12,6 +12,21 @@ window.LORE_FOLDERS = [
 window.LORE_CATALOG = [
   {
     id: "yellowjackets",
+    overviewLens: [
+      {
+        "title": "Start the episodes",
+        "summary": "Use the season carousel to jump into Season 1, then follow the episodes in order.",
+        "item": "yellowjackets",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Two eras",
+        "summary": "Start with Shauna and switch between the 1996 and present-day portrayals.",
+        "item": "yellowjackets",
+        "card": "shauna-shipman"
+      }
+    ],
     medium: "tv",
     title: "YELLOWJACKETS",
     subtitle: "A girls’ soccer team survives a plane crash. Decades later, the wilderness still haunts the survivors.",
@@ -25,6 +40,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "from",
+    overviewLens: [
+      {
+        "title": "Start in the Township",
+        "summary": "Follow the episodes from the beginning so each rule is introduced in context.",
+        "item": "from",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Township leadership",
+        "summary": "Boyd’s dossier is a starting point for the town’s residents and survival rules.",
+        "item": "from",
+        "card": "boyd-stevens"
+      }
+    ],
     medium: "tv",
     title: "FROM",
     subtitle: "Strangers are trapped in a town no road leads out of, with creatures that come after dark.",
@@ -36,6 +66,20 @@ window.LORE_CATALOG = [
   },
   {
     id: "avengers-doomsday",
+    overviewLens: [
+      {
+        "title": "Catch-up guide",
+        "summary": "Choose an essential or optional title from the curated viewing guide.",
+        "item": "avengers-doomsday",
+        "view": "episodes"
+      },
+      {
+        "title": "Continue in the MCU",
+        "summary": "Use the broader cinematic universe guide for alternate paths through the earlier releases.",
+        "item": "mcu",
+        "view": "episodes"
+      }
+    ],
     medium: "film",
     title: "AVENGERS: DOOMSDAY",
     subtitle: "Marvel’s heroes face Doctor Doom as a threat brings their separate worlds together.",
@@ -49,6 +93,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "silo",
+    overviewLens: [
+      {
+        "title": "Start at the beginning",
+        "summary": "Follow Season 1 in episode order to discover the silo’s rules at the same pace as its residents.",
+        "item": "silo",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Explore Mechanical",
+        "summary": "Start with Juliette’s dossier to follow the links between Mechanical, IT, and civic authority.",
+        "item": "silo",
+        "card": "juliette-nichols"
+      }
+    ],
     medium: "tv",
     title: "SILO",
     subtitle: "An engineer investigates suspicious deaths in an underground city cut off from the world above.",
@@ -61,6 +120,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "severance",
+    overviewLens: [
+      {
+        "title": "Start at Lumon",
+        "summary": "Watch the episodes in order to learn how severance affects the people on the severed floor.",
+        "item": "severance",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Track the office",
+        "summary": "Use Mark’s dossier to find the personnel and departments in the archive.",
+        "item": "severance",
+        "card": "mark-scout"
+      }
+    ],
     medium: "tv",
     title: "SEVERANCE",
     subtitle: "At Lumon, workers split their work and home memories. One team starts asking why.",
@@ -73,6 +147,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "the-last-of-us",
+    overviewLens: [
+      {
+        "title": "Start with Season 1",
+        "summary": "The episode guide follows the television adaptation in broadcast order.",
+        "item": "the-last-of-us",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Follow Joel and Ellie",
+        "summary": "Use Joel’s connections as the entry point into the people he meets.",
+        "item": "the-last-of-us",
+        "card": "joel-miller"
+      }
+    ],
     medium: "tv",
     title: "THE LAST OF US",
     subtitle: "A smuggler escorts a teenage girl across a country devastated by a fungal outbreak.",
@@ -85,6 +174,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "foundation",
+    overviewLens: [
+      {
+        "title": "Follow episode order",
+        "summary": "The show moves between eras. The episode guide preserves the order in which those stories are presented.",
+        "item": "foundation",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Explore the Foundation",
+        "summary": "Begin with Hari’s dossier to follow the people and institutions connected to psychohistory.",
+        "item": "foundation",
+        "card": "hari-seldon"
+      }
+    ],
     medium: "tv",
     title: "FOUNDATION",
     subtitle: "A mathematician predicts an empire’s fall and sets out to preserve humanity’s knowledge.",
@@ -97,6 +201,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "for-all-mankind",
+    overviewLens: [
+      {
+        "title": "Start with Season 1",
+        "summary": "Track the series through the episode guide as its alternate space program develops.",
+        "item": "for-all-mankind",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Follow the program",
+        "summary": "Ed’s dossier connects the astronaut storyline with the people around him.",
+        "item": "for-all-mankind",
+        "card": "ed-baldwin"
+      }
+    ],
     medium: "tv",
     title: "FOR ALL MANKIND",
     subtitle: "What if the Soviets landed on the Moon first and the space race never ended?",
@@ -109,6 +228,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "evil",
+    overviewLens: [
+      {
+        "title": "Start with the cases",
+        "summary": "Follow the episode guide from Season 1 to meet the assessment team.",
+        "item": "evil",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Explore the team",
+        "summary": "Kristen’s file links into the people involved in the investigations.",
+        "item": "evil",
+        "card": "kristen-bouchard"
+      }
+    ],
     medium: "tv",
     title: "EVIL",
     subtitle: "A psychologist, a seminarian and a tech expert investigate reports of miracles and possession.",
@@ -122,6 +256,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "the-good-place",
+    overviewLens: [
+      {
+        "title": "Start with Season 1",
+        "summary": "Watch in episode order to keep the show’s reveals in sequence.",
+        "item": "the-good-place",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Start with Eleanor",
+        "summary": "Use Eleanor’s dossier to explore the neighborhood’s central relationships.",
+        "item": "the-good-place",
+        "card": "eleanor-shellstrop"
+      }
+    ],
     medium: "tv",
     title: "THE GOOD PLACE",
     subtitle: "Eleanor lands in a heavenly afterlife by mistake and enlists a philosopher to help her stay.",
@@ -134,6 +283,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "reggie-dinkins",
+    overviewLens: [
+      {
+        "title": "Start with Season 1",
+        "summary": "Use the episode guide to follow the documentary project in broadcast order.",
+        "item": "reggie-dinkins",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Follow the documentary",
+        "summary": "Reggie’s dossier is the entry point for the people involved in the project.",
+        "item": "reggie-dinkins",
+        "card": "reggie-dinkins"
+      }
+    ],
     medium: "tv",
     title: "THE FALL AND RISE OF REGGIE DINKINS",
     subtitle: "A disgraced football star invites a film crew into his life to try to repair his reputation.",
@@ -173,6 +337,20 @@ window.LORE_CATALOG = [
   },
   {
     id: "halloween",
+    overviewLens: [
+      {
+        "title": "Start with the original",
+        "summary": "Several continuities share the 1978 film. The Watch Guide keeps each route separate.",
+        "item": "halloween-1978"
+      },
+      {
+        "title": "Choose the 2018 route",
+        "summary": "Open the 2018 continuity directly to follow its trilogy from the original.",
+        "item": "halloween",
+        "view": "episodes",
+        "branch": "blumhouse"
+      }
+    ],
     medium: "universe",
     title: "HALLOWEEN",
     subtitle: "Follow the Halloween films across branching timelines, from Michael Myers to Silver Shamrock.",
@@ -185,6 +363,20 @@ window.LORE_CATALOG = [
   },
   {
     id: "halloween-1978",
+    overviewLens: [
+      {
+        "title": "Franchise starting point",
+        "summary": "The 1978 original anchors several later viewing paths.",
+        "item": "halloween",
+        "view": "episodes"
+      },
+      {
+        "title": "Explore Haddonfield",
+        "summary": "Start with Laurie’s dossier for the people linked to the original film.",
+        "item": "halloween-1978",
+        "card": "laurie-strode-1978"
+      }
+    ],
     medium: "film",
     title: "HALLOWEEN (1978)",
     subtitle: "A masked killer returns to Haddonfield on Halloween night, putting a young babysitter in his path.",
@@ -225,6 +417,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "halloween-3-1982",
+    overviewLens: [
+      {
+        "title": "Standalone anthology story",
+        "summary": "Season of the Witch has its own continuity. Open its anthology path in the franchise guide.",
+        "item": "halloween",
+        "view": "episodes",
+        "branch": "anthology"
+      },
+      {
+        "title": "Start with the masks",
+        "summary": "Silver Shamrock’s dossier connects this film’s investigation and artifacts.",
+        "item": "halloween-3-1982",
+        "card": "silver-shamrock-novelties"
+      }
+    ],
     medium: "film",
     title: "HALLOWEEN III: SEASON OF THE WITCH",
     subtitle: "A doctor traces a mysterious death to a small town and its wildly popular Halloween masks.",
@@ -238,6 +445,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "supernatural",
+    overviewLens: [
+      {
+        "title": "Check archive scope",
+        "summary": "The episode guide currently covers the first three seasons.",
+        "item": "supernatural",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Start with the brothers",
+        "summary": "Sam’s dossier connects to Dean, their family, and the early investigations.",
+        "item": "supernatural",
+        "card": "sam-winchester"
+      }
+    ],
     medium: "tv",
     title: "SUPERNATURAL",
     subtitle: "Seasons 1–3 • Sam and Dean Winchester hunt monsters while searching for their missing father.",
@@ -249,6 +471,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "eureka",
+    overviewLens: [
+      {
+        "title": "Start with Season 1",
+        "summary": "Use the episode guide to follow the town’s changes in broadcast order.",
+        "item": "eureka",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Explore Global Dynamics",
+        "summary": "Start with Jack Carter’s connections to find the researchers and officials he works with.",
+        "item": "eureka",
+        "card": "jack-carter"
+      }
+    ],
     medium: "tv",
     title: "EUREKA",
     subtitle: "A U.S. marshal becomes sheriff of a town where secret experiments regularly get out of hand.",
@@ -261,6 +498,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "fringe",
+    overviewLens: [
+      {
+        "title": "Start with Season 1",
+        "summary": "Episode order introduces the pattern before the archive branches into later material.",
+        "item": "fringe",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Explore Fringe Division",
+        "summary": "Olivia’s dossier is an entry point into the team and its investigations.",
+        "item": "fringe",
+        "card": "olivia-dunham"
+      }
+    ],
     medium: "tv",
     title: "FRINGE",
     subtitle: "An FBI agent recruits a scientist and his estranged son to investigate a pattern of impossible crimes.",
@@ -273,6 +525,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "invincible",
+    overviewLens: [
+      {
+        "title": "Start with Season 1",
+        "summary": "Use the episode guide for the main series and locate the Atom Eve special in its own entry.",
+        "item": "invincible",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Explore the cast of heroes",
+        "summary": "Start with Mark’s dossier to follow the people around his early training.",
+        "item": "invincible",
+        "card": "mark-grayson"
+      }
+    ],
     medium: "tv",
     title: "INVINCIBLE",
     subtitle: "A teenager inherits his father’s powers and learns what it takes to defend Earth.",
@@ -285,6 +552,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "house-of-the-dragon",
+    overviewLens: [
+      {
+        "title": "Start with Season 1",
+        "summary": "Follow episode order to see how the succession dispute develops.",
+        "item": "house-of-the-dragon",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Follow the claim",
+        "summary": "Begin with Rhaenyra’s dossier and use the connections to navigate the court.",
+        "item": "house-of-the-dragon",
+        "card": "rhaenyra-targaryen"
+      }
+    ],
     medium: "tv",
     title: "HOUSE OF THE DRAGON",
     subtitle: "The Targaryen royal family splits over who should inherit the Iron Throne.",
@@ -297,6 +579,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "black-monday",
+    overviewLens: [
+      {
+        "title": "Start before the crash",
+        "summary": "Use the episode guide to follow the firm’s story from Season 1.",
+        "item": "black-monday",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Explore the firm",
+        "summary": "Mo’s dossier links to the traders and rivals central to the archive.",
+        "item": "black-monday",
+        "card": "mo-monroe"
+      }
+    ],
     medium: "tv",
     title: "BLACK MONDAY",
     subtitle: "An upstart Wall Street firm chases a takeover on the eve of the 1987 market crash.",
@@ -309,6 +606,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "the-secret-lives-of-mormon-wives",
+    overviewLens: [
+      {
+        "title": "Start with Season 1",
+        "summary": "Follow the episode guide as the group’s public and private lives change.",
+        "item": "the-secret-lives-of-mormon-wives",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Follow the group",
+        "summary": "Taylor’s dossier is a starting point for the relationships covered in the archive.",
+        "item": "the-secret-lives-of-mormon-wives",
+        "card": "taylor-frankie-paul"
+      }
+    ],
     medium: "tv",
     title: "THE SECRET LIVES OF MORMON WIVES",
     subtitle: "Utah’s MomTok creators navigate friendships, family, faith, and public life.",
@@ -321,6 +633,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "attack-on-titan",
+    overviewLens: [
+      {
+        "title": "Start with Season 1",
+        "summary": "Follow the episode guide from the first breach through the Final Chapters specials.",
+        "item": "attack-on-titan",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Explore the recruits",
+        "summary": "Eren’s dossier links into the people and organizations around the early story.",
+        "item": "attack-on-titan",
+        "card": "eren-yeager"
+      }
+    ],
     medium: "tv",
     title: "Attack on Titan",
     subtitle: "The Last Walls",
@@ -334,6 +661,19 @@ window.LORE_CATALOG = [
   },
   {
     id: "scrooged",
+    overviewLens: [
+      {
+        "title": "Start here",
+        "summary": "This is a standalone holiday film. Open the archive for its characters and encounters.",
+        "item": "scrooged"
+      },
+      {
+        "title": "Follow the broadcast",
+        "summary": "Frank Cross is the entry point for the people at the network and the Christmas Eve broadcast.",
+        "item": "scrooged",
+        "card": "frank-cross"
+      }
+    ],
     medium: "film",
     title: "Scrooged",
     subtitle: "Christmas Eve Broadcast",
@@ -347,6 +687,19 @@ window.LORE_CATALOG = [
   },
   {
     id: "memento",
+    overviewLens: [
+      {
+        "title": "Watch the film as presented",
+        "summary": "The film’s presentation and the underlying story chronology are distinct. Use the dossier timeline after viewing.",
+        "item": "memento"
+      },
+      {
+        "title": "Follow the evidence",
+        "summary": "Leonard’s dossier connects the people and clues around his investigation.",
+        "item": "memento",
+        "card": "leonard-shelby"
+      }
+    ],
     medium: "film",
     title: "Memento",
     subtitle: "A Search Without New Memories",
@@ -360,6 +713,19 @@ window.LORE_CATALOG = [
   },
   {
     id: "clue",
+    overviewLens: [
+      {
+        "title": "Preserve the endings",
+        "summary": "Watch the film before opening ending-specific dossiers or attempting the quiz.",
+        "item": "clue"
+      },
+      {
+        "title": "Explore the mansion",
+        "summary": "Wadsworth’s dossier connects the guests and the investigation.",
+        "item": "clue",
+        "card": "wadsworth"
+      }
+    ],
     medium: "film",
     title: "Clue",
     subtitle: "An Invitation to Hill House",
@@ -373,6 +739,19 @@ window.LORE_CATALOG = [
   },
   {
     id: "attack-the-block",
+    overviewLens: [
+      {
+        "title": "Start here",
+        "summary": "This is a standalone story. Use the archive to explore the tower block after watching.",
+        "item": "attack-the-block"
+      },
+      {
+        "title": "Explore the block",
+        "summary": "Moses’s dossier is an entry point for the residents at the center of the story.",
+        "item": "attack-the-block",
+        "card": "moses"
+      }
+    ],
     medium: "film",
     title: "Attack the Block",
     subtitle: "One Night in South London",
@@ -386,6 +765,19 @@ window.LORE_CATALOG = [
   },
   {
     id: "the-fifth-element",
+    overviewLens: [
+      {
+        "title": "Start here",
+        "summary": "This is a standalone film. Open the archive to track the people, stones, and locations.",
+        "item": "the-fifth-element"
+      },
+      {
+        "title": "Follow the search",
+        "summary": "Korben’s dossier links into the race to find the elemental stones.",
+        "item": "the-fifth-element",
+        "card": "korben-dallas"
+      }
+    ],
     medium: "film",
     title: "The Fifth Element",
     subtitle: "The Race for the Elemental Stones",
@@ -399,6 +791,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "warehouse-13",
+    overviewLens: [
+      {
+        "title": "Start with the pilot",
+        "summary": "Open the episode guide for the broadcast sequence and its holiday viewing notes.",
+        "item": "warehouse-13",
+        "view": "episodes",
+        "season": 1
+      },
+      {
+        "title": "Explore the Warehouse",
+        "summary": "Pete’s dossier is an entry point for the retrieval agents and the people who support them.",
+        "item": "warehouse-13",
+        "card": "pete-lattimer"
+      }
+    ],
     medium: "tv",
     title: "Warehouse 13",
     subtitle: "Artifact Retrieval and Containment",
@@ -468,6 +875,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "iron-man",
+    overviewLens: [
+      {
+        "title": "Start the MCU path",
+        "summary": "The MCU guide places Iron Man at the start of its main release path.",
+        "item": "mcu",
+        "view": "episodes",
+        "branch": "infinity"
+      },
+      {
+        "title": "Explore Stark’s circle",
+        "summary": "Tony’s dossier connects the people and technology introduced in the film.",
+        "item": "iron-man",
+        "card": "tony-stark"
+      }
+    ],
     medium: "film",
     title: "Iron Man",
     subtitle: "From the Jericho demonstration to the Mark I",
@@ -481,6 +903,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "the-avengers-2012",
+    overviewLens: [
+      {
+        "title": "Follow the Infinity path",
+        "summary": "Open the larger MCU guide for the titles leading to the team’s first film.",
+        "item": "mcu",
+        "view": "episodes",
+        "branch": "infinity"
+      },
+      {
+        "title": "Explore the team",
+        "summary": "Nick Fury’s dossier connects the people recruited into the initiative.",
+        "item": "the-avengers-2012",
+        "card": "nick-fury"
+      }
+    ],
     medium: "film",
     title: "The Avengers (2012)",
     subtitle: "From the facility breach to Manhattan",
@@ -494,6 +931,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "avengers-infinity-war",
+    overviewLens: [
+      {
+        "title": "Follow the Infinity path",
+        "summary": "Use the MCU guide for the buildup to Infinity War and the viewing sequence around it.",
+        "item": "mcu",
+        "view": "episodes",
+        "branch": "infinity"
+      },
+      {
+        "title": "Follow the Infinity Stones",
+        "summary": "Thanos’s dossier is a starting point for the film’s competing groups.",
+        "item": "avengers-infinity-war",
+        "card": "thanos"
+      }
+    ],
     medium: "film",
     title: "Avengers: Infinity War",
     subtitle: "The hunt for the Infinity Stones",
@@ -507,6 +959,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "marvel-legacy",
+    overviewLens: [
+      {
+        "title": "Choose a screen continuity",
+        "summary": "Start with one Watch Guide branch. Its titles may follow a different continuity from other Marvel adaptations.",
+        "item": "marvel-legacy",
+        "view": "episodes"
+      },
+      {
+        "title": "Start with the Fox mutant films",
+        "summary": "Open that branch directly for its grouped viewing order.",
+        "item": "marvel-legacy",
+        "view": "episodes",
+        "branch": "fox-mutants"
+      }
+    ],
     medium: "universe",
     title: "Marvel Screen Legacy",
     subtitle: "Fox, Sony, classic television, and animated Marvel worlds",

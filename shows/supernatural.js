@@ -770,6 +770,7 @@ window.LORE_SHOWS.supernatural = {
   "seasons": [
     {
       "season": 1,
+      overview: {"synopsis":"The Winchester brothers follow their missing father’s trail through disappearances and local legends."},
       "title": "SEASON 1",
       "year": "2005–2006",
       "minSeason": 1,
@@ -1027,6 +1028,7 @@ window.LORE_SHOWS.supernatural = {
     },
     {
       "season": 2,
+      overview: {"synopsis":"A family crisis changes what the brothers are willing to risk as their hunts bring them closer to the force they are pursuing."},
       "title": "SEASON 2",
       "year": "2006–2007",
       "minSeason": 2,
@@ -1289,6 +1291,7 @@ window.LORE_SHOWS.supernatural = {
     },
     {
       "season": 3,
+      overview: {"synopsis":"A series of unexplained deaths draws other hunters into the Winchesters’ fight."},
       "title": "SEASON 3",
       "year": "2007–2008",
       "minSeason": 3,
@@ -1488,9 +1491,9 @@ window.LORE_SHOWS.supernatural = {
     }
   ],
   "credits": {
-    "creators": [],
+    "creators": [{ "personId": "eric-kripke", "role": "Creator" }],
     "directors": [],
-    "writers": [],
+    "writers": [{ "personId": "eric-kripke", "role": "Written by · Pilot", "season": 1, "episode": 1 }],
     "cast": [
       {
         "personId": "jared-padalecki",

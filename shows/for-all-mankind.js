@@ -2,6 +2,27 @@ window.LORE_SHOWS = window.LORE_SHOWS || {};
 
 window.LORE_SHOWS["for-all-mankind"] = {
   id: "for-all-mankind",
+  dossierFilterGroups: {
+    "APOLLO & LUNAR PROGRAM": [
+      "ed-baldwin",
+      "margo-madison",
+      "danielle-poole",
+      "ellen-waverly",
+      "tracy-and-gordo-stevens",
+      "jamestown-base",
+      "sea-dragon-and-pathfinder"
+    ],
+    "MARS & ASTEROID PROGRAM": [
+      "ed-baldwin",
+      "margo-madison",
+      "danielle-poole",
+      "aleida-rosales",
+      "dev-ayesa",
+      "kelly-baldwin",
+      "happy-valley-mars",
+      "goldilocks-asteroid"
+    ]
+  },
   medium: "tv",
   title: "FOR ALL MANKIND",
   titleLeft: "FOR ALL ",
@@ -600,6 +621,7 @@ window.LORE_SHOWS["for-all-mankind"] = {
   seasons: [
     {
       season: 1,
+      overview: {"synopsis":"A Soviet first on the Moon sends NASA back to the drawing board as the United States pushes to keep pace."},
       title: "Season 1",
       episodes: [
         {
@@ -676,6 +698,7 @@ window.LORE_SHOWS["for-all-mankind"] = {
     },
     {
       season: 2,
+      overview: {"synopsis":"As national rivalries extend to the lunar surface, Jamestown’s crews face hazards that no flag can solve."},
       title: "Season 2",
       episodes: [
         {
@@ -752,6 +775,7 @@ window.LORE_SHOWS["for-all-mankind"] = {
     },
     {
       season: 3,
+      overview: {"synopsis":"A race to reach Mars puts government programs and a private contender on the same course."},
       title: "Season 3",
       episodes: [
         {
@@ -828,6 +852,7 @@ window.LORE_SHOWS["for-all-mankind"] = {
     },
     {
       season: 4,
+      overview: {"synopsis":"Life on Mars brings labor, politics, and the economics of asteroid mining into conflict."},
       title: "Season 4",
       episodes: [
         {
@@ -904,6 +929,7 @@ window.LORE_SHOWS["for-all-mankind"] = {
     },
     {
       season: 5,
+      overview: {"synopsis":"A growing Martian settlement must work out how much of its future it can decide for itself."},
       title: "Season 5",
       episodes: [
         {

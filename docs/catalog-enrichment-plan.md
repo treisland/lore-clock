@@ -108,3 +108,19 @@ Scores below are provisional and out of 10. Card Intel scores measure coverage, 
 The card footer in the Warehouse 13 example uses `intelLabel` and `intelValue`. Clock Engine currently interpolates both directly in the carousel. All 19 Warehouse 13 cards omit both, including Myka, Artie, and Claudia. The separate **Field Notes** text area in an open dossier stores notes entered by the viewer.
 
 The audit counted 390 complete pairs across 759 card presentations, including variants. 17 archives have missing pairs and 13 have no complete pairs. First add a Clock Engine fallback that hides the intel row if either field is missing, blank, or a placeholder. Then add concise sourced in-universe pairs, starting with Warehouse 13, other zero-coverage archives, and the MCU. Check the carousel, dossier drawer, and variants at baseline and unlocked Spoiler Guard levels. Add validation for incomplete or placeholder pairs and report missing coverage during the rollout.
+
+## Implemented in PR #25
+
+| Measure | Before | After |
+|---|---:|---:|
+| Catalog titles with Catalog Lens | 4/36 | 36/36 |
+| Season synopses | 4/75 | 75/75 |
+| Local season covers | 0 | 5 |
+| Season trailer links | 4 | 7 |
+| Dossiers with at least two Lens cards | 520/749 | 749/749 |
+| Card presentations with both Intel fields | 390/759 | 759/759 |
+| People with sourced Credits Lens cards | 4 | 70 (84 cards) |
+
+The implementation adds six sets of dossier filter groupings and updates selected chronology, spoiler levels, and viewing notes. FROM pilots authored relationship labels. Cast & Crew now supports film department entries, episode-specific credits, and era-specific dossier destinations. BSG, Warehouse 13, and Attack on Titan use viewing notes for specials and alternate editions. The engine keeps missing Intel hidden and applies catalog spoiler limits before rendering restricted descriptions, covers, or trailers.
+
+Validation includes all show files and direct navigation through the published engine pin. The scorecard remains a baseline for review. Complete field coverage is measured above. Title-level accuracy and coverage of sourced artwork, trailers, and credit profiles still depend on available evidence.

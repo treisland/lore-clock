@@ -2,6 +2,26 @@ window.LORE_SHOWS = window.LORE_SHOWS || {};
 
 window.LORE_SHOWS.severance = {
   id: "severance",
+  dossierFilterGroups: {
+    "MACRODATA REFINEMENT": [
+      "mark-scout",
+      "helly-riggs",
+      "irving-bailiff",
+      "dylan-george",
+      "macrodata-refinement"
+    ],
+    "LUMON PERSONNEL & DEPARTMENTS": [
+      "harmony-cobel",
+      "seth-milchick",
+      "ms-casey",
+      "optics-and-design"
+    ],
+    "PROTOCOLS & RESTRICTED FLOORS": [
+      "overtime-contingency",
+      "testing-floor",
+      "cold-harbor"
+    ]
+  },
   medium: "tv",
   title: "SEVERANCE",
   titleLeft: "SEVER",
@@ -628,6 +648,7 @@ window.LORE_SHOWS.severance = {
   seasons: [
     {
       season: 1,
+      overview: {"synopsis":"A new recruit pulls the severed employees of Macrodata Refinement into a dispute over how much control they have over their lives."},
       title: "Season 1",
       episodes: [
         {
@@ -697,6 +718,7 @@ window.LORE_SHOWS.severance = {
     },
     {
       season: 2,
+      overview: {"synopsis":"Lumon introduces new rules on the severed floor while Mark presses to reunite his department."},
       title: "Season 2",
       episodes: [
         {

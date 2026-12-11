@@ -808,6 +808,7 @@ window.LORE_SHOWS["eureka"] = {
   seasons: [
     {
       season: 1,
+      overview: {"synopsis":"A roadside accident brings Jack Carter and his daughter to a town that protects its research as fiercely as its residents."},
       title: "SEASON 1",
       year: "2006",
       minSeason: 1,
@@ -829,6 +830,7 @@ window.LORE_SHOWS["eureka"] = {
     },
     {
       season: 2,
+      overview: {"synopsis":"Carter investigates a chain of deaths while Eureka’s scientists try to account for what their experiments have set in motion."},
       title: "SEASON 2",
       year: "2007",
       minSeason: 2,
@@ -851,6 +853,7 @@ window.LORE_SHOWS["eureka"] = {
     },
     {
       season: 3,
+      overview: {"synopsis":"A runaway drone is the first of several problems Carter must solve under new scrutiny from Global Dynamics management."},
       title: "SEASON 3",
       year: "2008–2009",
       minSeason: 3,
@@ -878,6 +881,7 @@ window.LORE_SHOWS["eureka"] = {
     },
     {
       season: 4,
+      overview: {"synopsis":"A town celebration throws several residents into Eureka’s early history and leaves them to reckon with the effects of their arrival."},
       title: "SEASON 4",
       year: "2010–2011",
       minSeason: 4,
@@ -908,6 +912,7 @@ window.LORE_SHOWS["eureka"] = {
     },
     {
       season: 5,
+      overview: {"synopsis":"The return of a crew challenges what its members remember and what the town believes happened during their absence."},
       title: "SEASON 5",
       year: "2012",
       minSeason: 5,

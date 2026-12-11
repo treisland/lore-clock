@@ -38,9 +38,9 @@ window.LORE_SHOWS["halloween-3-1982"] = {
     default: "1982 ANTHOLOGY ARCHIVE",
   },
   particleColors: ["#f97316", "#dc2626", "#fbbf24", "#38bdf8"],
-  gateOptions: {
+  spoilerLabels: {
     4: "FULL SANTA MIRA CONSPIRACY",
-    3: "FACTORY & STONEHENGE REVEAL",
+    3: "INSIDE THE FACTORY",
     2: "SANTA MIRA INVESTIGATION",
     1: "NORTHERN CALIFORNIA INCIDENT",
   },
@@ -222,6 +222,22 @@ window.LORE_SHOWS["halloween-3-1982"] = {
       intelValue: "Abducted at Silver Shamrock // Android Mimicry",
       appearances: ["Halloween III: Season of the Witch"],
       connections: ["dan-challis", "santa-mira-california", "silver-shamrock-novelties"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "A family loss",
+          value: "Ellie needs to know why her father died and goes looking for what led him to Santa Mira.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "A joint investigation",
+          value: "She and Challis compare what they find about the masks with the behavior of people around the factory.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "santa-mira-california",

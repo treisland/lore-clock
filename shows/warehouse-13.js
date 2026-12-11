@@ -70,6 +70,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // FIRST RETRIEVAL",
       chronologyOrder: 1,
       summary: "Pete's intuition helps him notice when an otherwise ordinary case might involve an artifact.",
+      intelLabel: "FIELD METHOD",
+      intelValue: "Follows his instincts to find an artifact’s trail",
       connections: ["myka-bering", "artie-nielsen"],
       image: "images/warehouse-13/pete-lattimer.jpg",
       imagePos: "center 12%",
@@ -111,6 +113,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // FIRST RETRIEVAL",
       chronologyOrder: 2,
       summary: "Myka follows evidence and procedure, a useful counterweight to her new partner's hunches.",
+      intelLabel: "FIELD METHOD",
+      intelValue: "Works from records, witnesses, and physical evidence",
       connections: ["pete-lattimer", "artie-nielsen"],
       image: "images/warehouse-13/myka-bering.jpg",
       imagePos: "center 12%",
@@ -152,6 +156,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // SOUTH DAKOTA ASSIGNMENT",
       chronologyOrder: 3,
       summary: "Artie directs retrieval missions and knows which corners of the Warehouse the recruits should avoid.",
+      intelLabel: "ASSIGNMENT",
+      intelValue: "Directs retrievals from the Warehouse",
       connections: ["pete-lattimer", "myka-bering", "mrs-frederic"],
       image: "images/warehouse-13/artie-nielsen.jpg",
       imagePos: "center 12%",
@@ -193,6 +199,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // SEARCH FOR JOSHUA",
       chronologyOrder: 4,
       summary: "Claudia finds a way through Artie's security after years of trying to learn what happened to her brother.",
+      intelLabel: "INITIAL OBJECTIVE",
+      intelValue: "Find out what happened to Joshua",
       connections: ["artie-nielsen", "warehouse-13"],
       image: "images/warehouse-13/claudia-donovan.jpg",
       imagePos: "center 12%",
@@ -234,6 +242,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // RECRUITMENT & FIRST RETRIEVALS",
       chronologyOrder: 5,
       summary: "Leena runs the agents' boarding house and can read the auras of people and artifacts.",
+      intelLabel: "GIFT",
+      intelValue: "Reads auras on people and artifacts",
       connections: ["artie-nielsen", "pete-lattimer"],
       image: "images/warehouse-13/leena.jpg",
       imagePos: "center 12%",
@@ -277,6 +287,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // RECRUITMENT & FIRST RETRIEVALS",
       chronologyOrder: 6,
       summary: "Mrs. Frederic recruits Pete and Myka and answers to the institution that keeps the artifacts secure.",
+      intelLabel: "AUTHORITY",
+      intelValue: "Recruits agents and answers to the Regents",
       connections: ["artie-nielsen", "regents"],
       lens: [
         {
@@ -316,6 +328,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2011 // NEW PARTNERSHIP",
       chronologyOrder: 14,
       summary: "Steve joins the team with an unusual ability to tell when someone is lying.",
+      intelLabel: "GIFT",
+      intelValue: "Detects when someone is lying",
       connections: ["claudia-donovan", "pete-lattimer"],
       image: "images/warehouse-13/steve-jinks.jpg",
       imagePos: "center 12%",
@@ -357,9 +371,27 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // RECRUITMENT & FIRST RETRIEVALS",
       chronologyOrder: 7,
       summary: "Pete and Myka's former supervisor expects ordinary explanations for an unusual reassignment.",
+      intelLabel: "POST",
+      intelValue: "Secret Service supervisor",
       connections: ["pete-lattimer", "myka-bering"],
       image: "images/warehouse-13/daniel-dickinson.jpg",
       imagePos: "center 12%",
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "Earlier assignment",
+          value: "Dickinson knew Pete and Myka as Secret Service agents before they were reassigned.",
+          accent: "gold",
+          minSeason: 1,
+        },
+        {
+          label: "CONTEXT",
+          title: "Separate responsibilities",
+          value: "Their Warehouse work draws them into cases outside the assignment he supervised.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+      ],
     },
     {
       id: "james-macpherson",
@@ -377,6 +409,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // CONFRONTATION WITH ARTIE",
       chronologyOrder: 8,
       summary: "MacPherson knows the Warehouse's procedures and has old reasons to distrust Artie.",
+      intelLabel: "ADVANTAGE",
+      intelValue: "Knows the Warehouse’s procedures from the inside",
       connections: ["artie-nielsen", "warehouse-13"],
       lens: [
         {
@@ -418,6 +452,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2010 // WAREHOUSE 12 CONNECTION",
       chronologyOrder: 13,
       summary: "Helena returns from an earlier Warehouse era with a command of artifacts and a personal agenda.",
+      intelLabel: "PREVIOUS POST",
+      intelValue: "Warehouse 12",
       connections: ["myka-bering", "james-macpherson"],
       lens: [
         {
@@ -457,7 +493,25 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2011 // THE REGENTS UNDER PRESSURE",
       chronologyOrder: 15,
       summary: "Sykes wants access to an artifact that the Warehouse took from him as a child.",
+      intelLabel: "OBJECTIVE",
+      intelValue: "Recover the artifact taken from him as a child",
       connections: ["regents", "steve-jinks"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "Childhood encounter",
+          value: "Sykes’s pursuit of the Warehouse began after the team removed an artifact from his possession.",
+          accent: "gold",
+          minSeason: 3,
+        },
+        {
+          label: "CONTEXT",
+          title: "Pressure on the Regents",
+          value: "His pursuit puts the people who supervise containment directly in danger.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+      ],
     },
     {
       id: "adrian",
@@ -475,7 +529,25 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2012–2013 // THE ASTROLABE",
       chronologyOrder: 16,
       summary: "Adrian pursues the return of an object whose use carries a serious cost.",
+      intelLabel: "OBJECTIVE",
+      intelValue: "Recover Magellan’s Astrolabe",
       connections: ["artie-nielsen", "magellan-astrolabe"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "After the reversal",
+          value: "Adrian pursues the object after the Warehouse uses it to turn back time.",
+          accent: "gold",
+          minSeason: 4,
+        },
+        {
+          label: "CONTEXT",
+          title: "Artie’s dilemma",
+          value: "Returning the astrolabe is bound up with the consequences of Artie’s decision to use it.",
+          accent: "emerald",
+          minSeason: 4,
+        },
+      ],
     },
     {
       id: "paracelsus",
@@ -493,7 +565,25 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2012–2013 // THE ASTROLABE",
       chronologyOrder: 17,
       summary: "Paracelsus comes from an earlier era of the Warehouse and has pursued ways to extend his life.",
+      intelLabel: "PURSUIT",
+      intelValue: "Extend his life through artifacts",
       connections: ["warehouse-13", "claudia-donovan"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "Earlier Warehouse",
+          value: "His connection to the Warehouse predates the current South Dakota facility.",
+          accent: "gold",
+          minSeason: 4,
+        },
+        {
+          label: "CONTEXT",
+          title: "Contested custody",
+          value: "His pursuit of longer life makes him a threat to the team responsible for keeping artifacts contained.",
+          accent: "emerald",
+          minSeason: 4,
+        },
+      ],
     },
     {
       id: "abigail-chow",
@@ -509,7 +599,25 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2012–2013 // THE ASTROLABE",
       chronologyOrder: 18,
       summary: "Abigail provides support to the team and helps at the boarding house.",
+      intelLabel: "POST",
+      intelValue: "Support at the agents’ boarding house",
       connections: ["leena", "claudia-donovan"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "A civilian setting",
+          value: "The boarding house is where Abigail helps support agents away from the facility.",
+          accent: "gold",
+          minSeason: 4,
+        },
+        {
+          label: "CONTEXT",
+          title: "After a mission",
+          value: "Her work concerns the people carrying out retrievals and how they handle the cases they bring home.",
+          accent: "emerald",
+          minSeason: 4,
+        },
+      ],
     },
     {
       id: "borgia-comb",
@@ -525,7 +633,25 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // THE PILOT CASE",
       chronologyOrder: 9,
       summary: "A comb associated with Lucrezia Borgia becomes the focus of the recruits’ first case.",
+      intelLabel: "CASE",
+      intelValue: "First recovery assignment for Pete and Myka",
       connections: ["pete-lattimer", "myka-bering"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "Provenance",
+          value: "The comb is associated with Lucrezia Borgia.",
+          accent: "gold",
+          minSeason: 1,
+        },
+        {
+          label: "CONTEXT",
+          title: "First retrieval",
+          value: "The case brings Pete and Myka together on their first unusual assignment.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+      ],
     },
     {
       id: "alice-liddell-mirror",
@@ -541,7 +667,25 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // MIRROR INCIDENT",
       chronologyOrder: 10,
       summary: "A mirror creates a dangerous exchange between the person in front of it and a presence on the other side.",
+      intelLabel: "HAZARD",
+      intelValue: "Exchanges the person facing it with a presence inside",
       connections: ["myka-bering", "warehouse-13"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "An exchange",
+          value: "A person on either side of the glass can end up where the other had been.",
+          accent: "gold",
+          minSeason: 1,
+        },
+        {
+          label: "CONTEXT",
+          title: "Containment concern",
+          value: "Anyone investigating the mirror must consider what may be on the other side of it.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+      ],
     },
     {
       id: "magellan-astrolabe",
@@ -557,6 +701,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2012–2013 // THE ASTROLABE",
       chronologyOrder: 19,
       summary: "An astrolabe can reverse a recent interval, but the change comes with a cost.",
+      intelLabel: "FUNCTION",
+      intelValue: "Reverses a recent interval at a serious cost",
       connections: ["artie-nielsen", "adrian"],
       lens: [
         {
@@ -596,6 +742,8 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // SOUTH DAKOTA ASSIGNMENT",
       chronologyOrder: 11,
       summary: "The facility stores objects whose histories have given them unusual properties. Agents recover them before they can do more harm.",
+      intelLabel: "MISSION",
+      intelValue: "Recover and contain hazardous objects",
       connections: ["artie-nielsen", "mrs-frederic"],
       image: "images/warehouse-13/warehouse-13.jpg",
       imagePos: "center center",
@@ -637,12 +785,35 @@ window.LORE_SHOWS["warehouse-13"] = {
       timelineDate: "2009 // RECRUITMENT & FIRST RETRIEVALS",
       chronologyOrder: 12,
       summary: "The Regents supervise the Warehouse and determine who can use its resources.",
+      intelLabel: "AUTHORITY",
+      intelValue: "Oversee the Warehouse and its resources",
       connections: ["mrs-frederic", "warehouse-13"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "Oversight",
+          value: "The Regents supervise the institution charged with containing dangerous artifacts.",
+          accent: "gold",
+          minSeason: 1,
+        },
+        {
+          label: "CONTEXT",
+          title: "Custody decisions",
+          value: "They determine who may use Warehouse resources, including when people outside the retrieval team ask for access.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+      ],
     },
   ],
+  // Season overview reference: https://www.syfy.com/warehouse-13/photos
   seasons: [
     {
       season: 1,
+      overview: {
+        synopsis: "Pete and Myka are reassigned from the Secret Service to a remote warehouse. Their cases lead them to ordinary-looking objects with unusual effects.",
+        minSeason: 1,
+      },
       title: "SEASON 1",
       year: "2009",
       episodes: [
@@ -746,6 +917,10 @@ window.LORE_SHOWS["warehouse-13"] = {
     },
     {
       season: 2,
+      overview: {
+        synopsis: "A former Warehouse mission begins to matter again as the agents piece together what happened to several dangerous objects.",
+        minSeason: 1,
+      },
       title: "SEASON 2",
       year: "2010",
       episodes: [
@@ -857,6 +1032,12 @@ window.LORE_SHOWS["warehouse-13"] = {
     },
     {
       season: 3,
+      overview: {
+        synopsis: "A new agent joins the Warehouse as the team faces an adversary with a personal reason to pursue its artifacts.",
+        minSeason: 2,
+        coverImage: "images/warehouse-13/season-3-syfy.jpg",
+        coverMinSeason: 2,
+      },
       title: "SEASON 3",
       year: "2011",
       episodes: [
@@ -968,6 +1149,12 @@ window.LORE_SHOWS["warehouse-13"] = {
     },
     {
       season: 4,
+      overview: {
+        synopsis: "After a disaster, the agents seek a way to reverse what happened. The object they find has a cost of its own.",
+        minSeason: 3,
+        coverImage: "images/warehouse-13/season-4-syfy.jpg",
+        coverMinSeason: 3,
+      },
       title: "SEASON 4",
       year: "2012",
       episodes: [
@@ -1135,6 +1322,12 @@ window.LORE_SHOWS["warehouse-13"] = {
     },
     {
       season: 5,
+      overview: {
+        synopsis: "An adversary uses artifacts to change the Warehouse itself. The agents must recover their home base and decide what it means to keep it running.",
+        minSeason: 4,
+        coverImage: "images/warehouse-13/season-5-syfy.jpg",
+        coverMinSeason: 4,
+      },
       title: "SEASON 5",
       year: "2014",
       episodes: [
@@ -1192,7 +1385,10 @@ window.LORE_SHOWS["warehouse-13"] = {
   credits: {
     creators: [{ personId: "jane-espenson" }, { personId: "d-brent-mote" }],
     directors: [],
-    writers: [],
+    writers: [
+      { personId: "jane-espenson", role: "Story and teleplay · Pilot", season: 1, episode: 1 },
+      { personId: "d-brent-mote", role: "Story and teleplay · Pilot", season: 1, episode: 1 },
+    ],
     cast: [
       { personId: "eddie-mcclintock", character: "Pete Lattimer", dossierId: "pete-lattimer" },
       { personId: "joanne-kelly", character: "Myka Bering", dossierId: "myka-bering" },

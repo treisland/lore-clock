@@ -42,7 +42,18 @@ window.LORE_PEOPLE = [
     "id": "alex-graves",
     "name": "Alex Graves",
     "image": "images/people/alex-graves.jpg",
-    "bio": "Alex Graves is a television creative featured in the Lore-Clock archive who directed for Foundation.",
+    "bio": "Alex Graves directed the first episode of Fringe, which introduced the series’ FBI investigation and the Bishop family.",
+    "bioSource": "https://www.imdb.com/title/tt1248537/fullcredits/",
+    "creditsLens": [
+      {
+        "title": "Directed by · Pilot",
+        "summary": "Graves directed the first episode of the Fox series.",
+        "source": "https://www.imdb.com/title/tt1248537/fullcredits/",
+        "showId": "fringe",
+        "season": 1,
+        "episode": 1
+      }
+    ],
     "roles": [
       "Director"
     ]
@@ -114,7 +125,26 @@ window.LORE_PEOPLE = [
     "id": "anna-torv",
     "name": "Anna Torv",
     "image": "images/people/anna-torv.jpg",
-    "bio": "Anna Torv is a screen performer featured in the Lore-Clock archive who portrays Tess Servopoulos in The Last of Us.",
+    "bio": "Anna Torv played Olivia Dunham in Fringe. She received an Emmy nomination for her guest role as Tess in The Last of Us.",
+    "bioSource": "https://www.televisionacademy.com/bios/anna-torv",
+    "creditsLens": [
+      {
+        "title": "Olivia Dunham",
+        "summary": "Torv led Fringe as the FBI agent drawn into the central investigation.",
+        "source": "https://tv.apple.com/us/season/season-1/umc.cmc.7p61xsb7cljlwu2tvw129yqr?playableId=tvs.sbd.9001%3A290783671&showId=umc.cmc.43ga3zpxgj8x0w2xl0n0d1p2c",
+        "showId": "fringe",
+        "dossierId": "olivia-dunham"
+      },
+      {
+        "title": "Theresa ‘Tess’ Servopoulos",
+        "summary": "Torv’s portrayal of Tess in Infected earned an Emmy nomination.",
+        "source": "https://www.televisionacademy.com/bios/anna-torv",
+        "showId": "the-last-of-us",
+        "dossierId": "tess-servopoulos",
+        "season": 1,
+        "episode": 2
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -132,7 +162,22 @@ window.LORE_PEOPLE = [
     "id": "anthony-russo",
     "name": "Anthony Russo",
     "image": "images/people/anthony-russo.jpg",
-    "bio": "American filmmaker who co-directs major ensemble blockbusters alongside his brother Joe Russo. Together they return to direct Avengers: Doomsday.",
+    "bio": "Anthony Russo directs with Joe Russo. Their Marvel work includes Avengers: Infinity War and Avengers: Doomsday.",
+    "bioSource": "https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/",
+    "creditsLens": [
+      {
+        "title": "Co-director · Infinity War",
+        "summary": "Anthony and Joe Russo share the film’s directing credit.",
+        "source": "https://movies.disney.com/avengers-infinity-war",
+        "showId": "avengers-infinity-war"
+      },
+      {
+        "title": "Co-director · Doomsday",
+        "summary": "Marvel credits Anthony and Joe Russo as the directors of Avengers: Doomsday.",
+        "source": "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit",
+        "showId": "avengers-doomsday"
+      }
+    ],
     "roles": [
       "Director"
     ]
@@ -141,7 +186,26 @@ window.LORE_PEOPLE = [
     "id": "ashley-lyle",
     "name": "Ashley Lyle",
     "image": "",
-    "bio": "Television writer and producer who co-created and co-showruns Yellowjackets. Her work blends psychological horror with dual-timeline character drama.",
+    "bio": "Ashley Lyle co-created and co-showruns Yellowjackets with writing partner Bart Nickerson. They developed the original idea while working on Narcos.",
+    "bioSource": "https://www.televisionacademy.com/features/news/mix/ashley-lyle-and-bart-nickerson",
+    "creditsLens": [
+      {
+        "title": "Written by · Pilot",
+        "summary": "Lyle and Bart Nickerson are credited as the pilot’s writers.",
+        "source": "https://www.televisionacademy.com/shows/yellowjackets",
+        "showId": "yellowjackets",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "title": "Written by · F Sharp",
+        "summary": "Jonathan Lisco, Ashley Lyle and Bart Nickerson share the episode’s writing credit.",
+        "source": "https://www.televisionacademy.com/shows/yellowjackets",
+        "showId": "yellowjackets",
+        "season": 1,
+        "episode": 2
+      }
+    ],
     "roles": [
       "Creator",
       "Writer"
@@ -169,7 +233,26 @@ window.LORE_PEOPLE = [
     "id": "bart-nickerson",
     "name": "Bart Nickerson",
     "image": "",
-    "bio": "Writer, director, and producer who co-created and co-showruns Yellowjackets. He has also written and produced for Narcos and The Originals.",
+    "bio": "Bart Nickerson co-created Yellowjackets with Ashley Lyle. The collaborators also worked together as writers on Narcos.",
+    "bioSource": "https://www.televisionacademy.com/features/news/mix/ashley-lyle-and-bart-nickerson",
+    "creditsLens": [
+      {
+        "title": "Written by · Pilot",
+        "summary": "Nickerson and Ashley Lyle created the series and wrote its pilot.",
+        "source": "https://www.televisionacademy.com/shows/yellowjackets",
+        "showId": "yellowjackets",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "title": "Written by · F Sharp",
+        "summary": "Nickerson shares the episode’s writing credit with Jonathan Lisco and Ashley Lyle.",
+        "source": "https://www.televisionacademy.com/shows/yellowjackets",
+        "showId": "yellowjackets",
+        "season": 1,
+        "episode": 2
+      }
+    ],
     "roles": [
       "Creator",
       "Director",
@@ -628,7 +711,20 @@ window.LORE_PEOPLE = [
     "id": "jane-espenson",
     "name": "Jane Espenson",
     "image": "images/people/jane-espenson.jpg",
-    "bio": "Jane Espenson is a television creative featured in the Lore-Clock archive who wrote for Foundation.",
+
+    "bio": "Jane Espenson helped create Warehouse 13 and wrote its pilot story with Brent Mote. Her television work also includes executive producing Battlestar Galactica: The Face of the Enemy.",
+    "bioSource": "https://www.comingsoon.net/tv/news/49019-sci-fi-channel-picks-up-warehouse-13/xwp_curated_content",
+    "creditsLens": [
+      {
+        "title": "Story and teleplay · Pilot",
+        "showId": "warehouse-13",
+        "season": 1,
+        "episode": 1,
+        "source": "https://www.comingsoon.net/tv/news/49019-sci-fi-channel-picks-up-warehouse-13/xwp_curated_content",
+        "summary": "Espenson shares the pilot story credit with Brent Mote and the teleplay credit with Mote and David Simkins."
+      }
+    ]
+,
     "roles": [
       "Writer"
     ]
@@ -718,7 +814,22 @@ window.LORE_PEOPLE = [
     "id": "joe-russo",
     "name": "Joe Russo",
     "image": "images/people/joe-russo.jpg",
-    "bio": "American filmmaker who co-directs alongside his brother Anthony Russo on Captain America and Avengers entries. He co-directs Avengers: Doomsday.",
+    "bio": "Joe Russo directs with Anthony Russo. Their Marvel work includes Avengers: Infinity War and Avengers: Doomsday.",
+    "bioSource": "https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/",
+    "creditsLens": [
+      {
+        "title": "Co-director · Infinity War",
+        "summary": "Joe Russo directed the 2018 crossover with Anthony Russo.",
+        "source": "https://movies.disney.com/avengers-infinity-war",
+        "showId": "avengers-infinity-war"
+      },
+      {
+        "title": "Co-director · Doomsday",
+        "summary": "Joe Russo shares the directing credit with Anthony Russo.",
+        "source": "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit",
+        "showId": "avengers-doomsday"
+      }
+    ],
     "roles": [
       "Director"
     ]
@@ -764,7 +875,18 @@ window.LORE_PEOPLE = [
     "id": "jonathan-lisco",
     "name": "Jonathan Lisco",
     "image": "images/people/jonathan-lisco.jpg",
-    "bio": "Jonathan Lisco is a television creative featured in the Lore-Clock archive who wrote for Yellowjackets.",
+    "bio": "Jonathan Lisco joined Yellowjackets as a showrunner and executive producer. His earlier television work includes Halt and Catch Fire.",
+    "bioSource": "https://www.televisionacademy.com/features/news/mix/ashley-lyle-and-bart-nickerson",
+    "creditsLens": [
+      {
+        "title": "Written by · F Sharp",
+        "summary": "Lisco shares the episode’s writing credit with the series’ co-creators.",
+        "source": "https://www.televisionacademy.com/shows/yellowjackets",
+        "showId": "yellowjackets",
+        "season": 1,
+        "episode": 2
+      }
+    ],
     "roles": [
       "Writer"
     ]
@@ -1102,7 +1224,16 @@ window.LORE_PEOPLE = [
     "id": "michael-waldron",
     "name": "Michael Waldron",
     "image": "images/people/michael-waldron.jpg",
-    "bio": "Television and film writer who created Loki and wrote Doctor Strange in the Multiverse of Madness. He contributes to the screenplay for Avengers: Doomsday.",
+    "bio": "Michael Waldron shares the writing credit for Avengers: Doomsday with Stephen McFeely.",
+    "bioSource": "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit",
+    "creditsLens": [
+      {
+        "title": "Written by · Doomsday",
+        "summary": "Marvel Studios credits Waldron as co-writer of the film.",
+        "source": "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit",
+        "showId": "avengers-doomsday"
+      }
+    ],
     "roles": [
       "Writer"
     ]
@@ -1278,7 +1409,31 @@ window.LORE_PEOPLE = [
     "id": "robert-downey-jr",
     "name": "Robert Downey Jr.",
     "image": "images/people/robert-downey-jr.jpg",
-    "bio": "Academy Award-winning actor whose portrayal of Tony Stark launched the Marvel Cinematic Universe. He returns to the franchise as Victor Von Doom in Avengers: Doomsday.",
+    "bio": "Robert Downey Jr. made his Marvel Cinematic Universe debut as Tony Stark in Iron Man in 2008. Marvel later announced his return in Avengers: Doomsday.",
+    "bioSource": "https://d23.com/walt-disney-legend/robert-downey-jr/",
+    "creditsLens": [
+      {
+        "title": "Tony Stark in Iron Man",
+        "summary": "Downey first played Tony Stark in the 2008 film directed by Jon Favreau.",
+        "source": "https://d23.com/walt-disney-legend/robert-downey-jr/",
+        "showId": "iron-man",
+        "dossierId": "tony-stark"
+      },
+      {
+        "title": "Tony Stark in Infinity War",
+        "summary": "Downey returned to the Iron Man role for the 2018 Avengers crossover.",
+        "source": "https://movies.disney.com/avengers-infinity-war",
+        "showId": "avengers-infinity-war",
+        "dossierId": "tony-stark"
+      },
+      {
+        "title": "Victor von Doom",
+        "summary": "Marvel Studios announced Downey as Doctor Doom for Avengers: Doomsday.",
+        "source": "https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/",
+        "showId": "avengers-doomsday",
+        "dossierId": "doctor-doom"
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -1316,7 +1471,32 @@ window.LORE_PEOPLE = [
     "id": "ronald-d-moore",
     "name": "Ronald D. Moore",
     "image": "images/people/ronald-d-moore.jpg",
-    "bio": "Emmy-winning television writer and producer behind Battlestar Galactica and Outlander. He co-created the alternate-history space drama For All Mankind.",
+    "bio": "Ronald D. Moore wrote and executive produced the reimagined Battlestar Galactica. He later co-created For All Mankind.",
+    "bioSource": "https://www.televisionacademy.com/bios/ronald-d-moore",
+    "creditsLens": [
+      {
+        "title": "Written by · Occupation",
+        "summary": "Moore received a writing Emmy nomination for the season-opening Occupation/Precipice presentation.",
+        "source": "https://www.televisionacademy.com/bios/ronald-d-moore",
+        "showId": "battlestar-galactica-2004",
+        "season": 3,
+        "episode": 1
+      },
+      {
+        "title": "Written by · Precipice",
+        "summary": "Precipice formed the second half of the season-opening presentation credited to Moore.",
+        "source": "https://www.televisionacademy.com/bios/ronald-d-moore",
+        "showId": "battlestar-galactica-2004",
+        "season": 3,
+        "episode": 2
+      },
+      {
+        "title": "Co-creator · For All Mankind",
+        "summary": "Moore co-created the alternate-history drama with Matt Wolpert and Ben Nedivi.",
+        "source": "https://www.apple.com/tv-pr/news/2020/12/apple-tv-announces-early-season-three-renewal-for-for-all-mankind/",
+        "showId": "for-all-mankind"
+      }
+    ],
     "roles": [
       "Creator",
       "Writer"
@@ -1472,7 +1652,22 @@ window.LORE_PEOPLE = [
     "id": "stephen-mcfeely",
     "name": "Stephen McFeely",
     "image": "",
-    "bio": "Screenwriter known for scripting the Captain America trilogy, Avengers: Infinity War, and Avengers: Endgame. He co-writes the screenplay for Avengers: Doomsday.",
+    "bio": "Stephen McFeely writes for Marvel Studios. His credits include Avengers: Infinity War and Avengers: Doomsday.",
+    "bioSource": "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit",
+    "creditsLens": [
+      {
+        "title": "Written by · Infinity War",
+        "summary": "McFeely co-wrote the screenplay with Christopher Markus.",
+        "source": "https://movies.disney.com/avengers-infinity-war",
+        "showId": "avengers-infinity-war"
+      },
+      {
+        "title": "Written by · Doomsday",
+        "summary": "McFeely and Michael Waldron share the film’s writing credit.",
+        "source": "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit",
+        "showId": "avengers-doomsday"
+      }
+    ],
     "roles": [
       "Writer"
     ]
@@ -1625,7 +1820,17 @@ window.LORE_PEOPLE = [
     "id": "tracy-morgan",
     "name": "Tracy Morgan",
     "image": "images/people/tracy-morgan.jpg",
-    "bio": "Tracy Morgan is an Emmy-nominated comedian and actor who stars as disgraced former NFL running back Reggie Dinkins.",
+    "bio": "Tracy Morgan stars in and executive produces The Fall and Rise of Reggie Dinkins.",
+    "bioSource": "https://www.nbcuniversal.com/article/nbcs-fall-and-rise-reggie-dinkins-premiere-draws-58m-viewers-becoming-seasons-most-watched-comedy",
+    "creditsLens": [
+      {
+        "title": "Reggie Dinkins",
+        "summary": "Morgan plays the former football star at the center of the comedy and is one of the series’ executive producers.",
+        "source": "https://www.nbcuniversal.com/article/nbcs-fall-and-rise-reggie-dinkins-premiere-draws-58m-viewers-becoming-seasons-most-watched-comedy",
+        "showId": "reggie-dinkins",
+        "dossierId": "reggie-dinkins"
+      }
+    ],
     "roles": [
       "Cast",
       "Executive Producer"
@@ -1635,7 +1840,17 @@ window.LORE_PEOPLE = [
     "id": "daniel-radcliffe",
     "name": "Daniel Radcliffe",
     "image": "images/people/daniel-radcliffe.jpg",
-    "bio": "Daniel Radcliffe is a stage and screen actor who portrays anxious documentarian Arthur Tobin in The Fall and Rise of Reggie Dinkins.",
+    "bio": "Daniel Radcliffe played Harry Potter in the eight-film series and won a Tony Award for Merrily We Roll Along. He plays Arthur Tobin in The Fall and Rise of Reggie Dinkins.",
+    "bioSource": "https://www.danieljradcliffe.com/bio",
+    "creditsLens": [
+      {
+        "title": "Arthur Tobin",
+        "summary": "Radcliffe plays the filmmaker who takes on Reggie’s documentary.",
+        "source": "https://www.nbcuniversal.com/article/nbcs-fall-and-rise-reggie-dinkins-premiere-draws-58m-viewers-becoming-seasons-most-watched-comedy",
+        "showId": "reggie-dinkins",
+        "dossierId": "arthur-tobin"
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -1644,7 +1859,17 @@ window.LORE_PEOPLE = [
     "id": "erika-alexander",
     "name": "Erika Alexander",
     "image": "images/people/erika-alexander.jpg",
-    "bio": "Erika Alexander is a television and film actor who portrays Reggie's ex-wife and business manager Monica Reese-Dinkins.",
+    "bio": "Erika Alexander played Maxine Shaw in Living Single and appears as Monica Reese-Dinkins in The Fall and Rise of Reggie Dinkins.",
+    "bioSource": "https://www.avclub.com/random-roles-erika-alexander-living-single-get-out-steven-soderbergh",
+    "creditsLens": [
+      {
+        "title": "Monica Reese-Dinkins",
+        "summary": "Alexander plays the sports agent and former spouse of the series’ title character.",
+        "source": "https://www.avclub.com/random-roles-erika-alexander-living-single-get-out-steven-soderbergh",
+        "showId": "reggie-dinkins",
+        "dossierId": "monica-reese-dinkins"
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -1653,7 +1878,17 @@ window.LORE_PEOPLE = [
     "id": "bobby-moynihan",
     "name": "Bobby Moynihan",
     "image": "images/people/bobby-moynihan.jpg",
-    "bio": "Bobby Moynihan is a comedian and actor who plays Reggie's loyal former teammate and basement-dwelling social media manager Rusty Boyd.",
+    "bio": "Bobby Moynihan appears in The Fall and Rise of Reggie Dinkins as Rusty.",
+    "bioSource": "https://sagaftra.foundation/programs/18801/",
+    "creditsLens": [
+      {
+        "title": "Rusty Boyd",
+        "summary": "Moynihan plays Rusty in the series’ ensemble.",
+        "source": "https://www.youtube.com/watch?v=L8XofPCQRsU",
+        "showId": "reggie-dinkins",
+        "dossierId": "rusty-boyd"
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -1680,7 +1915,16 @@ window.LORE_PEOPLE = [
     "id": "robert-carlock",
     "name": "Robert Carlock",
     "image": "",
-    "bio": "Robert Carlock is an Emmy-winning comedy writer and showrunner who co-created The Fall and Rise of Reggie Dinkins with Sam Means.",
+    "bio": "Robert Carlock worked on 30 Rock and co-created The Fall and Rise of Reggie Dinkins with Sam Means.",
+    "bioSource": "https://together.nbcuni.com/insights/news/nbc-greenlights-the-fall-and-rise-of-reggie-dinkins-starring-tracy-morgan-and-daniel-radcliffe/",
+    "creditsLens": [
+      {
+        "title": "Co-showrunner and writer",
+        "summary": "Carlock and Sam Means co-created the comedy and serve as co-showrunners, writers, and executive producers.",
+        "source": "https://www.nbcuniversal.com/article/nbcs-fall-and-rise-reggie-dinkins-premiere-draws-58m-viewers-becoming-seasons-most-watched-comedy",
+        "showId": "reggie-dinkins"
+      }
+    ],
     "roles": [
       "Creator",
       "Writer"
@@ -1690,7 +1934,16 @@ window.LORE_PEOPLE = [
     "id": "sam-means",
     "name": "Sam Means",
     "image": "images/people/sam-means.jpg",
-    "bio": "Sam Means is an Emmy-winning comedy writer and producer who co-created The Fall and Rise of Reggie Dinkins with Robert Carlock.",
+    "bio": "Sam Means wrote for 30 Rock and Unbreakable Kimmy Schmidt before co-creating The Fall and Rise of Reggie Dinkins.",
+    "bioSource": "https://together.nbcuni.com/insights/news/nbc-greenlights-the-fall-and-rise-of-reggie-dinkins-starring-tracy-morgan-and-daniel-radcliffe/",
+    "creditsLens": [
+      {
+        "title": "Co-showrunner and writer",
+        "summary": "Means shares the comedy’s co-creator and co-showrunner credits with Robert Carlock.",
+        "source": "https://www.nbcuniversal.com/article/nbcs-fall-and-rise-reggie-dinkins-premiere-draws-58m-viewers-becoming-seasons-most-watched-comedy",
+        "showId": "reggie-dinkins"
+      }
+    ],
     "roles": [
       "Creator",
       "Writer"
@@ -1700,7 +1953,18 @@ window.LORE_PEOPLE = [
     "id": "rhys-thomas",
     "name": "Rhys Thomas",
     "image": "images/people/rhys-thomas.jpg",
-    "bio": "Rhys Thomas is a comedy director and executive producer who helms episodes of The Fall and Rise of Reggie Dinkins.",
+    "bio": "Rhys Thomas directed the pilot of The Fall and Rise of Reggie Dinkins and has worked on Saturday Night Live.",
+    "bioSource": "https://au.variety.com/2025/tv/news/tracy-morgan-daniel-radcliffe-nbc-series-30-rock-22514/",
+    "creditsLens": [
+      {
+        "title": "Directed by · Pilot",
+        "summary": "Thomas directed and executive produced the pilot that launched the NBC comedy.",
+        "source": "https://au.variety.com/2025/tv/news/tracy-morgan-daniel-radcliffe-nbc-series-30-rock-22514/",
+        "showId": "reggie-dinkins",
+        "season": 1,
+        "episode": 1
+      }
+    ],
     "roles": [
       "Director",
       "Executive Producer"
@@ -1710,7 +1974,16 @@ window.LORE_PEOPLE = [
     "id": "john-carpenter",
     "name": "John Carpenter",
     "image": "images/people/john-carpenter.jpg",
-    "bio": "Master horror filmmaker and composer who co-created Halloween (1978), directed the original film, and scored its iconic theme.",
+    "bio": "John Carpenter directed, co-wrote, and composed the music for Halloween (1978). He and producer Debra Hill shared the screenplay credit.",
+    "bioSource": "https://theofficialjohncarpenter.com/halloween/",
+    "creditsLens": [
+      {
+        "title": "Director, co-writer and composer",
+        "summary": "Carpenter directed the 1978 film and wrote its score, including the opening theme.",
+        "source": "https://theofficialjohncarpenter.com/halloween/",
+        "showId": "halloween-1978"
+      }
+    ],
     "roles": [
       "Creator",
       "Director",
@@ -1721,7 +1994,16 @@ window.LORE_PEOPLE = [
     "id": "debra-hill",
     "name": "Debra Hill",
     "image": "images/people/debra-hill.jpg",
-    "bio": "Pioneering screenwriter and producer who co-created Halloween (1978) with John Carpenter and shaped the early franchise.",
+    "bio": "Debra Hill produced Halloween (1978) and co-wrote it with John Carpenter.",
+    "bioSource": "https://catalog.afi.com/Catalog/moviedetails/56347",
+    "creditsLens": [
+      {
+        "title": "Producer and co-writer",
+        "summary": "Hill served as producer and shared the original film’s screenplay credit.",
+        "source": "https://catalog.afi.com/Catalog/moviedetails/56347",
+        "showId": "halloween-1978"
+      }
+    ],
     "roles": [
       "Creator",
       "Writer"
@@ -1731,7 +2013,17 @@ window.LORE_PEOPLE = [
     "id": "jamie-lee-curtis",
     "name": "Jamie Lee Curtis",
     "image": "images/people/jamie-lee-curtis.jpg",
-    "bio": "Academy Award-winning actress who originated the role of Laurie Strode in Halloween (1978) and returned across multiple timelines through Halloween Ends.",
+    "bio": "Jamie Lee Curtis made her feature-film debut as Laurie Strode in Halloween (1978).",
+    "bioSource": "https://catalog.afi.com/Catalog/moviedetails/56347",
+    "creditsLens": [
+      {
+        "title": "Laurie Strode",
+        "summary": "Curtis played Laurie Strode in the original film.",
+        "source": "https://catalog.afi.com/Catalog/moviedetails/56347",
+        "showId": "halloween-1978",
+        "dossierId": "laurie-strode-1978"
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -1749,7 +2041,17 @@ window.LORE_PEOPLE = [
     "id": "nick-castle",
     "name": "Nick Castle",
     "image": "images/people/nick-castle.jpg",
-    "bio": "Filmmaker and performer who originated the physical presence of Michael Myers (The Shape) in Halloween (1978) and returned for cameo appearances in the Blumhouse trilogy.",
+    "bio": "Nick Castle is credited as The Shape in Halloween (1978).",
+    "bioSource": "https://catalog.afi.com/Catalog/moviedetails/56347",
+    "creditsLens": [
+      {
+        "title": "The Shape",
+        "summary": "Castle is the credited performer behind the mask as The Shape in the original film.",
+        "source": "https://catalog.afi.com/Catalog/moviedetails/56347",
+        "showId": "halloween-1978",
+        "dossierId": "michael-myers-1978"
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -1814,7 +2116,17 @@ window.LORE_PEOPLE = [
     "id": "jared-padalecki",
     "name": "Jared Padalecki",
     "image": "images/people/jared-padalecki.jpg",
-    "bio": "Jared Padalecki portrays Sam Winchester in Supernatural.",
+    "bio": "Jared Padalecki played Sam Winchester opposite Jensen Ackles on Supernatural.",
+    "bioSource": "https://www.televisionacademy.com/features/online-originals/the-boys-eric-kripke-supernatural",
+    "creditsLens": [
+      {
+        "title": "Sam Winchester",
+        "summary": "Padalecki co-led the long-running series as one of the Winchester brothers.",
+        "source": "https://www.televisionacademy.com/features/online-originals/the-boys-eric-kripke-supernatural",
+        "showId": "supernatural",
+        "dossierId": "sam-winchester"
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -1823,7 +2135,17 @@ window.LORE_PEOPLE = [
     "id": "jensen-ackles",
     "name": "Jensen Ackles",
     "image": "images/people/jensen-ackles.jpg",
-    "bio": "Jensen Ackles portrays Dean Winchester in Supernatural.",
+    "bio": "Jensen Ackles played Dean Winchester opposite Jared Padalecki on Supernatural.",
+    "bioSource": "https://www.televisionacademy.com/features/online-originals/the-boys-eric-kripke-supernatural",
+    "creditsLens": [
+      {
+        "title": "Dean Winchester",
+        "summary": "Ackles co-led the series as Dean Winchester from the pilot.",
+        "source": "https://www.televisionacademy.com/features/online-originals/the-boys-eric-kripke-supernatural",
+        "showId": "supernatural",
+        "dossierId": "dean-winchester"
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -1858,7 +2180,18 @@ window.LORE_PEOPLE = [
   {
     "id": "alex-kurtzman",
     "name": "Alex Kurtzman",
-    "bio": "Co-created Fringe with J. J. Abrams and Roberto Orci.",
+    "bio": "Alex Kurtzman co-created Fringe with J. J. Abrams and Roberto Orci and co-wrote its pilot.",
+    "bioSource": "https://www.imdb.com/title/tt1248537/fullcredits/",
+    "creditsLens": [
+      {
+        "title": "Written by · Pilot",
+        "summary": "Kurtzman shares the pilot writing credit with J. J. Abrams and Roberto Orci.",
+        "source": "https://www.imdb.com/title/tt1248537/fullcredits/",
+        "showId": "fringe",
+        "season": 1,
+        "episode": 1
+      }
+    ],
     "roles": [
       "Creator"
     ],
@@ -1967,7 +2300,18 @@ window.LORE_PEOPLE = [
   {
     "id": "j-h-wyman",
     "name": "J. H. Wyman",
-    "bio": "Wrote and executive-produced Fringe.",
+    "bio": "J. H. Wyman wrote for Fringe, including the second-season episode White Tulip with Jeff Vlaming.",
+    "bioSource": "https://fringeconnections.com/episode/217/white-tulip",
+    "creditsLens": [
+      {
+        "title": "Written by · White Tulip",
+        "summary": "Wyman and Jeff Vlaming are credited as the episode’s writers.",
+        "source": "https://fringeconnections.com/episode/217/white-tulip",
+        "showId": "fringe",
+        "season": 2,
+        "episode": 18
+      }
+    ],
     "roles": [
       "Writer"
     ],
@@ -2004,7 +2348,17 @@ window.LORE_PEOPLE = [
   {
     "id": "jasika-nicole",
     "name": "Jasika Nicole",
-    "bio": "Jasika Nicole portrays Astrid Farnsworth in Fringe.",
+    "bio": "Jasika Nicole worked as a stage performer before appearing in Fringe and The Good Doctor. She also works as an illustrator.",
+    "bioSource": "https://www.televisionacademy.com/features/news/online-originals/all-way-jasika",
+    "creditsLens": [
+      {
+        "title": "Astrid Farnsworth",
+        "summary": "Nicole played Astrid Farnsworth, the FBI agent assigned to assist Walter Bishop.",
+        "source": "https://www.televisionacademy.com/features/news/online-originals/all-way-jasika",
+        "showId": "fringe",
+        "dossierId": "astrid-farnsworth"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -2013,7 +2367,18 @@ window.LORE_PEOPLE = [
   {
     "id": "jj-abrams",
     "name": "J. J. Abrams",
-    "bio": "Co-created Fringe with Alex Kurtzman and Roberto Orci.",
+    "bio": "J. J. Abrams co-created Fringe and shares the writing credit for its pilot with Alex Kurtzman and Roberto Orci.",
+    "bioSource": "https://www.imdb.com/title/tt1248537/fullcredits/",
+    "creditsLens": [
+      {
+        "title": "Written by · Pilot",
+        "summary": "Abrams, Alex Kurtzman, and Roberto Orci share the opening episode’s writing credit.",
+        "source": "https://www.imdb.com/title/tt1248537/fullcredits/",
+        "showId": "fringe",
+        "season": 1,
+        "episode": 1
+      }
+    ],
     "roles": [
       "Creator"
     ],
@@ -2103,7 +2468,17 @@ window.LORE_PEOPLE = [
   {
     "id": "lance-reddick",
     "name": "Lance Reddick",
-    "bio": "Lance Reddick portrays Phillip Broyles in Fringe.",
+    "bio": "Lance Reddick played Phillip Broyles on Fringe, Cedric Daniels on The Wire, and Charon in the John Wick films.",
+    "bioSource": "https://www.televisionacademy.com/bios/lance-reddick",
+    "creditsLens": [
+      {
+        "title": "Phillip Broyles",
+        "summary": "Reddick played the senior official overseeing the Fringe team.",
+        "source": "https://www.televisionacademy.com/bios/lance-reddick",
+        "showId": "fringe",
+        "dossierId": "phillip-broyles"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -2202,7 +2577,18 @@ window.LORE_PEOPLE = [
   {
     "id": "roberto-orci",
     "name": "Roberto Orci",
-    "bio": "Co-created Fringe with J. J. Abrams and Alex Kurtzman.",
+    "bio": "Roberto Orci was a co-creator and writer of Fringe. He and Alex Kurtzman shared the pilot writing credit with J. J. Abrams.",
+    "bioSource": "https://www.imdb.com/title/tt1248537/fullcredits/",
+    "creditsLens": [
+      {
+        "title": "Written by · Pilot",
+        "summary": "Orci co-wrote the pilot that introduced the Fringe investigation.",
+        "source": "https://www.imdb.com/title/tt1248537/fullcredits/",
+        "showId": "fringe",
+        "season": 1,
+        "episode": 1
+      }
+    ],
     "roles": [
       "Creator"
     ],
@@ -2364,7 +2750,17 @@ window.LORE_PEOPLE = [
   {
     "id": "jk-simmons",
     "name": "J.K. Simmons",
-    "bio": "J.K. Simmons voices Nolan Grayson / Omni-Man in Invincible.",
+    "bio": "J. K. Simmons voices Nolan Grayson in the original English-language cast of Invincible.",
+    "bioSource": "https://www.aboutamazon.com/news/entertainment/invincible-season-3-prime-video",
+    "creditsLens": [
+      {
+        "title": "English voice · Nolan Grayson",
+        "summary": "Simmons voices the superhero known as Omni-Man in the animated series.",
+        "source": "https://www.aboutamazon.com/news/entertainment/invincible-season-3-prime-video",
+        "showId": "invincible",
+        "dossierId": "omni-man"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -2400,7 +2796,16 @@ window.LORE_PEOPLE = [
   {
     "id": "robert-kirkman",
     "name": "Robert Kirkman",
-    "bio": "Robert Kirkman co-created the Invincible comic and created the animated adaptation.",
+    "bio": "Robert Kirkman co-created the Invincible comic with Cory Walker. The animated series adapts the comic’s superhero setting.",
+    "bioSource": "https://www.aboutamazon.com/news/entertainment/invincible-season-3-prime-video",
+    "creditsLens": [
+      {
+        "title": "Comic co-creator · Invincible",
+        "summary": "Kirkman and Cory Walker co-created the comics. Ryan Ottley later joined the comic as a contributing creator.",
+        "source": "https://www.aboutamazon.com/news/entertainment/invincible-season-3-prime-video",
+        "showId": "invincible"
+      }
+    ],
     "roles": [
       "Creator"
     ],
@@ -2418,7 +2823,17 @@ window.LORE_PEOPLE = [
   {
     "id": "sandra-oh",
     "name": "Sandra Oh",
-    "bio": "Sandra Oh voices Debbie Grayson in Invincible.",
+    "bio": "Sandra Oh voices Debbie Grayson in the original English-language cast of Invincible.",
+    "bioSource": "https://www.aboutamazon.com/news/entertainment/invincible-season-3-prime-video",
+    "creditsLens": [
+      {
+        "title": "English voice · Debbie Grayson",
+        "summary": "Oh voices Mark’s mother in the animated series.",
+        "source": "https://www.aboutamazon.com/news/entertainment/invincible-season-3-prime-video",
+        "showId": "invincible",
+        "dossierId": "debbie-grayson"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -2445,7 +2860,17 @@ window.LORE_PEOPLE = [
   {
     "id": "steven-yeun",
     "name": "Steven Yeun",
-    "bio": "Steven Yeun voices Mark Grayson / Invincible in Invincible.",
+    "bio": "Steven Yeun voices Mark Grayson in Invincible. He received an Emmy nomination for his voice performance.",
+    "bioSource": "https://www.aboutamazon.com/news/entertainment/emmys-2025-amazon-prime-video",
+    "creditsLens": [
+      {
+        "title": "English voice · Mark Grayson",
+        "summary": "Yeun plays the title character in the animated adaptation.",
+        "source": "https://www.aboutamazon.com/news/entertainment/emmys-2025-amazon-prime-video",
+        "showId": "invincible",
+        "dossierId": "mark-grayson"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -3188,7 +3613,16 @@ window.LORE_PEOPLE = [
     "roles": [
       "Creator"
     ],
-    "bio": "Hajime Isayama is credited on Attack on Titan."
+    "bio": "Hajime Isayama wrote and illustrated the Attack on Titan manga, the source material for the anime adaptation.",
+    "bioSource": "https://shingeki.tv/final/staff/",
+    "creditsLens": [
+      {
+        "title": "Original manga creator",
+        "summary": "The official anime credits identify Isayama as the creator of the source manga.",
+        "source": "https://shingeki.tv/final/staff/",
+        "showId": "attack-on-titan"
+      }
+    ]
   },
   {
     "id": "harriet-sansom-harris",
@@ -3297,7 +3731,16 @@ window.LORE_PEOPLE = [
     "roles": [
       "Writer"
     ],
-    "bio": "John Landis is credited on Clue."
+    "bio": "John Landis shares the story credit on Clue with Jonathan Lynn and served as an executive producer on the film.",
+    "bioSource": "https://catalog.afi.com/Film/57375-CLUE",
+    "creditsLens": [
+      {
+        "title": "Story and executive producer · Clue",
+        "summary": "Landis contributed to the story. Jonathan Lynn wrote the screenplay and directed the film.",
+        "source": "https://catalog.afi.com/Film/57375-CLUE",
+        "showId": "clue"
+      }
+    ]
   },
   {
     "id": "john-murray",
@@ -3316,7 +3759,16 @@ window.LORE_PEOPLE = [
       "Director",
       "Writer"
     ],
-    "bio": "Jonathan Lynn is credited on Clue."
+    "bio": "Jonathan Lynn wrote the screenplay and directed Clue. He also shares the film’s story credit with John Landis.",
+    "bioSource": "https://catalog.afi.com/Film/57375-CLUE",
+    "creditsLens": [
+      {
+        "title": "Director and screenwriter · Clue",
+        "summary": "The film was Lynn’s first feature as director. He wrote the screenplay from a story credited to him and John Landis.",
+        "source": "https://catalog.afi.com/Film/57375-CLUE",
+        "showId": "clue"
+      }
+    ]
   },
   {
     "id": "jonathan-nolan",
@@ -3451,7 +3903,17 @@ window.LORE_PEOPLE = [
     "roles": [
       "Voice cast"
     ],
-    "bio": "Marina Inoue is credited as Armin Arlert in Attack on Titan."
+    "bio": "Marina Inoue voices Armin Arlert in the original Japanese-language production of Attack on Titan.",
+    "bioSource": "https://shingeki.tv/season1/products/bd_03.php",
+    "creditsLens": [
+      {
+        "title": "Japanese voice · Armin Arlert",
+        "summary": "Inoue is credited as Armin in the season-one cast.",
+        "source": "https://shingeki.tv/season1/products/bd_03.php",
+        "showId": "attack-on-titan",
+        "dossierId": "armin-arlert"
+      }
+    ]
   },
   {
     "id": "mark-boone-junior",
@@ -3621,7 +4083,16 @@ window.LORE_PEOPLE = [
     "roles": [
       "Director"
     ],
-    "bio": "Tetsuro Araki is credited on Attack on Titan."
+    "bio": "Tetsurō Araki directed the first season of Attack on Titan.",
+    "bioSource": "https://shingeki.tv/news/archives/635",
+    "creditsLens": [
+      {
+        "title": "Director · first season",
+        "summary": "Araki directed the initial television season of the manga adaptation.",
+        "source": "https://shingeki.tv/news/archives/635",
+        "showId": "attack-on-titan"
+      }
+    ]
   },
   {
     "id": "tim-curry",
@@ -3693,7 +4164,17 @@ window.LORE_PEOPLE = [
     "roles": [
       "Voice cast"
     ],
-    "bio": "Yui Ishikawa is credited as Mikasa Ackerman in Attack on Titan."
+    "bio": "Yui Ishikawa voices Mikasa Ackerman in the original Japanese-language production of Attack on Titan.",
+    "bioSource": "https://shingeki.tv/season1/products/bd_03.php",
+    "creditsLens": [
+      {
+        "title": "Japanese voice · Mikasa Ackerman",
+        "summary": "Ishikawa is credited as Mikasa in the season-one cast.",
+        "source": "https://shingeki.tv/season1/products/bd_03.php",
+        "showId": "attack-on-titan",
+        "dossierId": "mikasa-ackerman"
+      }
+    ]
   },
   {
     "id": "yuichiro-hayashi",
@@ -3702,7 +4183,16 @@ window.LORE_PEOPLE = [
     "roles": [
       "Director"
     ],
-    "bio": "Yuichiro Hayashi is credited on Attack on Titan."
+    "bio": "Yūichirō Hayashi directed Attack on Titan: The Final Season.",
+    "bioSource": "https://shingeki.tv/final/staff/",
+    "creditsLens": [
+      {
+        "title": "Director · The Final Season",
+        "summary": "The official production credits list Hayashi as director for The Final Season.",
+        "source": "https://shingeki.tv/final/staff/",
+        "showId": "attack-on-titan"
+      }
+    ]
   },
   {
     "id": "yuki-kaji",
@@ -3711,7 +4201,17 @@ window.LORE_PEOPLE = [
     "roles": [
       "Voice cast"
     ],
-    "bio": "Yuki Kaji is credited as Eren Yeager in Attack on Titan."
+    "bio": "Yūki Kaji voices Eren Yeager in the original Japanese-language production of Attack on Titan.",
+    "bioSource": "https://shingeki.tv/season1/products/bd_03.php",
+    "creditsLens": [
+      {
+        "title": "Japanese voice · Eren Yeager",
+        "summary": "Kaji is credited as Eren in the season-one cast.",
+        "source": "https://shingeki.tv/season1/products/bd_03.php",
+        "showId": "attack-on-titan",
+        "dossierId": "eren-yeager"
+      }
+    ]
   },
 
   {
@@ -4220,7 +4720,17 @@ window.LORE_PEOPLE = [
   {
     "id": "eddie-mcclintock",
     "name": "Eddie McClintock",
-    "bio": "Eddie McClintock plays Pete Lattimer in Warehouse 13.",
+    "bio": "Eddie McClintock led Warehouse 13 as Pete Lattimer. His television work also includes guest appearances in Modern Family and Agents of S.H.I.E.L.D.",
+    "bioSource": "https://www.syfy.com/syfy-wire/wheres-the-cast-of-syfys-warehouse-13-now",
+    "creditsLens": [
+      {
+        "title": "Pete Lattimer",
+        "summary": "McClintock played one of the two Secret Service agents recruited to retrieve artifacts in Warehouse 13.",
+        "source": "https://www.syfy.com/warehouse-13/photos/cast",
+        "showId": "warehouse-13",
+        "dossierId": "pete-lattimer"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4229,7 +4739,17 @@ window.LORE_PEOPLE = [
   {
     "id": "joanne-kelly",
     "name": "Joanne Kelly",
-    "bio": "Joanne Kelly plays Myka Bering in Warehouse 13.",
+    "bio": "Joanne Kelly played Myka Bering in Warehouse 13 and went on to roles in Hostages, Zoo and City on a Hill.",
+    "bioSource": "https://www.syfy.com/syfy-wire/wheres-the-cast-of-syfys-warehouse-13-now",
+    "creditsLens": [
+      {
+        "title": "Myka Bering",
+        "summary": "Kelly starred opposite Eddie McClintock as Myka, the other half of the series’ core field team.",
+        "source": "https://www.syfy.com/warehouse-13/photos/cast",
+        "showId": "warehouse-13",
+        "dossierId": "myka-bering"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4238,7 +4758,17 @@ window.LORE_PEOPLE = [
   {
     "id": "saul-rubinek",
     "name": "Saul Rubinek",
-    "bio": "Saul Rubinek plays Artie Nielsen in Warehouse 13.",
+    "bio": "Saul Rubinek played Artie Nielsen in Warehouse 13. His film and television work includes Unforgiven, Frasier and For All Mankind.",
+    "bioSource": "https://www.syfy.com/syfy-wire/wheres-the-cast-of-syfys-warehouse-13-now",
+    "creditsLens": [
+      {
+        "title": "Artie Nielsen",
+        "summary": "Rubinek played the veteran Warehouse staff member who guides its field agents.",
+        "source": "https://www.syfy.com/warehouse-13/photos/cast",
+        "showId": "warehouse-13",
+        "dossierId": "artie-nielsen"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4247,7 +4777,25 @@ window.LORE_PEOPLE = [
   {
     "id": "allison-scagliotti",
     "name": "Allison Scagliotti",
-    "bio": "Allison Scagliotti plays Claudia Donovan in Warehouse 13.",
+    "bio": "Allison Scagliotti played Claudia Donovan on Warehouse 13, later joined the main cast of Stitchers and directed episodes of Henry Danger.",
+    "bioSource": "https://www.syfy.com/syfy-wire/wheres-the-cast-of-syfys-warehouse-13-now",
+    "creditsLens": [
+      {
+        "title": "Claudia Donovan",
+        "summary": "Scagliotti played the inventive Warehouse team member.",
+        "source": "https://www.syfy.com/warehouse-13/photos/cast",
+        "showId": "warehouse-13",
+        "dossierId": "claudia-donovan"
+      },
+      {
+        "title": "Claudia visits Eureka",
+        "summary": "Scagliotti guest-starred as Claudia Donovan in the Warehouse 13 crossover episode Crossing Over.",
+        "source": "https://www.syfy.com/syfy-wire/wheres-the-cast-of-syfys-warehouse-13-now",
+        "showId": "eureka",
+        "season": 4,
+        "episode": 5
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4256,7 +4804,17 @@ window.LORE_PEOPLE = [
   {
     "id": "genelle-williams",
     "name": "Genelle Williams",
-    "bio": "Genelle Williams plays Leena in Warehouse 13.",
+    "bio": "Genelle Williams played Leena in Warehouse 13 and previously appeared as radio host Kim Carlisle in Radio Free Roscoe.",
+    "bioSource": "https://www.syfy.com/people/genelle-williams-0",
+    "creditsLens": [
+      {
+        "title": "Leena",
+        "summary": "Williams played the proprietor of the bed-and-breakfast where the Warehouse agents stay.",
+        "source": "https://www.syfy.com/warehouse-13/photos/cast",
+        "showId": "warehouse-13",
+        "dossierId": "leena"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4265,7 +4823,17 @@ window.LORE_PEOPLE = [
   {
     "id": "cch-pounder",
     "name": "CCH Pounder",
-    "bio": "CCH Pounder plays Irene Frederic in Warehouse 13.",
+    "bio": "CCH Pounder plays Mrs. Frederic, one of the figures overseeing the Warehouse and its agents.",
+    "bioSource": "https://www.syfy.com/warehouse-13/photos/cast",
+    "creditsLens": [
+      {
+        "title": "Mrs. Frederic",
+        "summary": "Pounder appears with the core retrieval team as the Warehouse’s caretaker.",
+        "source": "https://www.syfy.com/warehouse-13/photos/cast",
+        "showId": "warehouse-13",
+        "dossierId": "mrs-frederic"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4274,7 +4842,18 @@ window.LORE_PEOPLE = [
   {
     "id": "aaron-ashmore",
     "name": "Aaron Ashmore",
-    "bio": "Aaron Ashmore plays Steve Jinks in Warehouse 13.",
+    "bio": "Aaron Ashmore appeared in Warehouse 13 and played Jimmy Olsen in Smallville. His television work also includes In Plain Sight.",
+    "bioSource": "https://www.syfy.com/people/aaron-ashmore-0",
+    "creditsLens": [
+      {
+        "title": "Steve Jinks joins the team",
+        "summary": "Ashmore joined the series as Steve Jinks in its third season.",
+        "source": "https://www.syfy.com/syfy-wire/wheres-the-cast-of-syfys-warehouse-13-now",
+        "showId": "warehouse-13",
+        "dossierId": "steve-jinks",
+        "minSeason": 3
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4301,7 +4880,20 @@ window.LORE_PEOPLE = [
   {
     "id": "jaime-murray",
     "name": "Jaime Murray",
-    "bio": "Jaime Murray plays Helena G. Wells in Warehouse 13.",
+    "bio": "Jaime Murray appeared in Warehouse 13, Spartacus: Gods of the Arena and Ringer.",
+    "bioSource": "https://www.syfy.com/people/jaime-murray-0",
+    "creditsLens": [
+      {
+        "title": "H.G. Wells",
+        "summary": "Murray debuted in the recurring role in Time Will Tell.",
+        "source": "https://www.syfy.com/warehouse-13/photos/guest-stars",
+        "showId": "warehouse-13",
+        "dossierId": "helena-wells",
+        "season": 2,
+        "episode": 1,
+        "minSeason": 2
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4346,7 +4938,20 @@ window.LORE_PEOPLE = [
   {
     "id": "d-brent-mote",
     "name": "D. Brent Mote",
-    "bio": "D. Brent Mote is credited on Warehouse 13.",
+
+    "bio": "D. Brent Mote helped create Warehouse 13 and shares the pilot’s story and teleplay credits.",
+    "bioSource": "https://www.comingsoon.net/tv/news/49019-sci-fi-channel-picks-up-warehouse-13/xwp_curated_content",
+    "creditsLens": [
+      {
+        "title": "Story and teleplay · Pilot",
+        "showId": "warehouse-13",
+        "season": 1,
+        "episode": 1,
+        "source": "https://www.comingsoon.net/tv/news/49019-sci-fi-channel-picks-up-warehouse-13/xwp_curated_content",
+        "summary": "Mote shares the story credit with Jane Espenson. Both also share the teleplay credit with David Simkins."
+      }
+    ]
+,
     "roles": [
       "Creator"
     ]
@@ -4363,7 +4968,24 @@ window.LORE_PEOPLE = [
   {
     "id": "richard-hatch",
     "name": "Richard Hatch",
-    "bio": "Richard Hatch plays Captain Apollo in Battlestar Galactica (1978).",
+    "bio": "Richard Hatch was an actor, writer, and producer who played Apollo in the original Battlestar Galactica and took a new role in the reimagined series.",
+    "bioSource": "https://www.televisionacademy.com/bios/richard-hatch",
+    "creditsLens": [
+      {
+        "title": "Apollo in the 1978 series",
+        "summary": "Hatch played Captain Apollo in the original Battlestar Galactica.",
+        "source": "https://www.televisionacademy.com/bios/richard-hatch",
+        "showId": "battlestar-galactica-1978",
+        "dossierId": "apollo"
+      },
+      {
+        "title": "Tom Zarek in the reimagining",
+        "summary": "Hatch returned to Battlestar Galactica as Tom Zarek in the reimagined series.",
+        "source": "https://www.televisionacademy.com/bios/richard-hatch",
+        "showId": "battlestar-galactica-2004",
+        "dossierId": "tom-zarek"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4497,7 +5119,17 @@ window.LORE_PEOPLE = [
   {
     "id": "edward-james-olmos",
     "name": "Edward James Olmos",
-    "bio": "Edward James Olmos plays William Adama in Battlestar Galactica (2004).",
+    "bio": "Edward James Olmos played William Adama in Battlestar Galactica. His screen work includes Blade Runner and Mayans M.C.",
+    "bioSource": "https://www.syfy.com/syfy-wire/battlestar-galactica-where-is-the-syfy-series-cast-now",
+    "creditsLens": [
+      {
+        "title": "William Adama",
+        "summary": "Olmos played the commander of Galactica in the reimagined series.",
+        "source": "https://www.syfy.com/syfy-wire/battlestar-galactica-where-is-the-syfy-series-cast-now",
+        "showId": "battlestar-galactica-2004",
+        "dossierId": "william-adama"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4506,7 +5138,17 @@ window.LORE_PEOPLE = [
   {
     "id": "mary-mcdonnell",
     "name": "Mary McDonnell",
-    "bio": "Mary McDonnell plays Laura Roslin in Battlestar Galactica (2004).",
+    "bio": "Mary McDonnell played Laura Roslin in Battlestar Galactica and later led the crime drama Major Crimes.",
+    "bioSource": "https://www.syfy.com/syfy-wire/battlestar-galactica-where-is-the-syfy-series-cast-now",
+    "creditsLens": [
+      {
+        "title": "Laura Roslin",
+        "summary": "McDonnell played the civilian leader working alongside Adama in the reimagined series.",
+        "source": "https://www.syfy.com/syfy-wire/battlestar-galactica-where-is-the-syfy-series-cast-now",
+        "showId": "battlestar-galactica-2004",
+        "dossierId": "laura-roslin"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4533,7 +5175,17 @@ window.LORE_PEOPLE = [
   {
     "id": "katee-sackhoff",
     "name": "Katee Sackhoff",
-    "bio": "Katee Sackhoff plays Kara “Starbuck” Thrace in Battlestar Galactica (2004).",
+    "bio": "Katee Sackhoff played Starbuck on Battlestar Galactica and later appeared as Bo-Katan Kryze in live-action Star Wars television.",
+    "bioSource": "https://www.syfy.com/syfy-wire/battlestar-galactica-where-is-the-syfy-series-cast-now",
+    "creditsLens": [
+      {
+        "title": "Kara ‘Starbuck’ Thrace",
+        "summary": "Sackhoff played Starbuck, a role reimagined for the 2004 series.",
+        "source": "https://www.syfy.com/syfy-wire/battlestar-galactica-cast-exclusive-panel",
+        "showId": "battlestar-galactica-2004",
+        "dossierId": "kara-thrace"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4542,7 +5194,17 @@ window.LORE_PEOPLE = [
   {
     "id": "grace-park",
     "name": "Grace Park",
-    "bio": "Grace Park plays Sharon “Boomer” Valerii in Battlestar Galactica (2004).",
+    "bio": "Grace Park played Sharon Valerii on Battlestar Galactica and later appeared in Hawaii Five-0 and A Million Little Things.",
+    "bioSource": "https://www.syfy.com/syfy-wire/battlestar-galactica-where-is-the-syfy-series-cast-now",
+    "creditsLens": [
+      {
+        "title": "Sharon ‘Boomer’ Valerii",
+        "summary": "Park played the Galactica pilot known as Boomer.",
+        "source": "https://www.syfy.com/syfy-wire/battlestar-galactica-cast-exclusive-panel",
+        "showId": "battlestar-galactica-2004",
+        "dossierId": "sharon-valerii"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -4560,7 +5222,17 @@ window.LORE_PEOPLE = [
   {
     "id": "tricia-helfer",
     "name": "Tricia Helfer",
-    "bio": "Tricia Helfer plays Number Six in Battlestar Galactica (2004).",
+    "bio": "Tricia Helfer played Number Six on Battlestar Galactica. Her other screen work includes Lucifer.",
+    "bioSource": "https://www.syfy.com/syfy-wire/battlestar-galactica-where-is-the-syfy-series-cast-now",
+    "creditsLens": [
+      {
+        "title": "Number Six",
+        "summary": "Helfer played the recurring Number Six model in the reimagined series.",
+        "source": "https://www.syfy.com/syfy-wire/battlestar-galactica-cast-exclusive-panel",
+        "showId": "battlestar-galactica-2004",
+        "dossierId": "number-six"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -5028,7 +5700,16 @@ window.LORE_PEOPLE = [
   {
     "id": "jon-favreau",
     "name": "Jon Favreau",
-    "bio": "Jon Favreau portrays Happy Hogan in Iron Man.",
+    "bio": "Jon Favreau directed Iron Man, the 2008 film starring Robert Downey Jr. as Tony Stark.",
+    "bioSource": "https://www.disneyplus.com/browse/entity-0c520152-b81f-4c20-9310-003debd1947e",
+    "creditsLens": [
+      {
+        "title": "Directed by · Iron Man",
+        "summary": "Favreau directed the first Iron Man film.",
+        "source": "https://www.disneyplus.com/browse/entity-0c520152-b81f-4c20-9310-003debd1947e",
+        "showId": "iron-man"
+      }
+    ],
     "roles": [
       "Cast"
     ],
@@ -5297,6 +5978,142 @@ window.LORE_PEOPLE = [
     "bio": "Christopher Markus is credited on Avengers: Infinity War.",
     "roles": [
       "Writer"
+    ]
+  },
+  {
+    "id": "eric-kripke",
+    "name": "Eric Kripke",
+    "image": "images/people/eric-kripke.jpg",
+    "imageSource": "https://www.televisionacademy.com/bios/eric-kripke",
+    "roles": [
+      "Creator",
+      "Writer"
+    ],
+    "bio": "Eric Kripke created Supernatural and wrote the pilot. He went on to develop the television adaptation of The Boys.",
+    "bioSource": "https://www.televisionacademy.com/features/online-originals/the-boys-eric-kripke-supernatural",
+    "creditsLens": [
+      {
+        "title": "Written by · Pilot",
+        "summary": "Kripke wrote the opening episode that introduced Sam and Dean Winchester.",
+        "source": "https://www.televisionacademy.com/features/online-originals/the-boys-eric-kripke-supernatural",
+        "showId": "supernatural",
+        "season": 1,
+        "episode": 1
+      }
+    ]
+  },
+  {
+    "id": "wally-pfister",
+    "name": "Wally Pfister",
+    "image": "images/people/wally-pfister.jpg",
+    "imageSource": "https://theasc.com/article/batman-begins-the-bat-takes-wing/",
+    "bio": "Wally Pfister photographed Memento, one of several collaborations with Christopher Nolan that also included Batman Begins and Inception.",
+    "bioSource": "https://theasc.com/news/asc-master-class-online-2024-cady-kelly-pfister/",
+    "roles": [
+      "Cinematographer"
+    ],
+    "creditsLens": [
+      {
+        "title": "Director of photography",
+        "summary": "Pfister was the cinematographer on Nolan’s film, which uses contrasting monochrome and color sequences.",
+        "source": "https://theasc.com/video/wally-pfister-asc-memento/",
+        "showId": "memento"
+      }
+    ]
+  },
+  {
+    "id": "dody-dorn",
+    "name": "Dody Dorn",
+    "image": "images/people/dody-dorn.jpg",
+    "imageSource": "https://editfestglobal.com/dody-dorn-breakout/",
+    "bio": "Dody Dorn edited Memento and received an Academy Award nomination for the film.",
+    "bioSource": "https://editfestglobal.com/ace-presents-memento/",
+    "roles": [
+      "Editor"
+    ],
+    "creditsLens": [
+      {
+        "title": "Edited by",
+        "summary": "Dorn cut the two narrative strands together. American Cinema Editors hosted a discussion with her about editing the film.",
+        "source": "https://editfestglobal.com/ace-presents-memento/",
+        "showId": "memento"
+      }
+    ]
+  },
+  {
+    "id": "david-julyan",
+    "name": "David Julyan",
+    "image": "images/people/david-julyan.jpg",
+    "imageSource": "https://www.bucksmusicgroup.com/artists/1840-david-julyan",
+    "bio": "David Julyan composed the score for Memento. He also worked with Christopher Nolan on Following, Insomnia, and The Prestige.",
+    "bioSource": "https://www.bucksmusicgroup.com/artists/1840-david-julyan",
+    "roles": [
+      "Composer"
+    ],
+    "creditsLens": [
+      {
+        "title": "Original score",
+        "summary": "Julyan wrote the score for Memento after working on Nolan’s early shorts and debut feature.",
+        "source": "https://www.bucksmusicgroup.com/artists/1840-david-julyan",
+        "showId": "memento"
+      }
+    ]
+  },
+  {
+    "id": "patti-podesta",
+    "name": "Patti Podesta",
+    "image": "images/people/patti-podesta.jpg",
+    "imageSource": "https://www.fortla.org/leadership/patti-podesta/",
+    "bio": "Patti Podesta designed Memento and later worked on Love & Other Drugs, Hannibal, and American Gods.",
+    "bioSource": "https://www.artcenter.edu/about/get-to-know-artcenter/people/detail.html?accdID=0012948",
+    "roles": [
+      "Production Designer"
+    ],
+    "creditsLens": [
+      {
+        "title": "Production design",
+        "summary": "Podesta is credited as production designer for the film.",
+        "source": "https://watch.afi.com/movie/memento",
+        "showId": "memento"
+      }
+    ]
+  },
+  {
+    "id": "dean-cundey",
+    "name": "Dean Cundey",
+    "image": "images/people/dean-cundey.jpg",
+    "imageSource": "https://theasc.com/news/asc-international-master-class-to-arrive-in-malaysia/",
+    "bio": "Dean Cundey photographed Halloween and continued working with John Carpenter on The Fog and The Thing. His later credits include Jurassic Park and the Back to the Future films.",
+    "bioSource": "https://theasc.com/news/asc-international-master-class-to-arrive-in-malaysia/",
+    "roles": [
+      "Cinematographer"
+    ],
+    "creditsLens": [
+      {
+        "title": "Director of photography",
+        "summary": "Cundey photographed the original Halloween for Carpenter.",
+        "source": "https://theofficialjohncarpenter.com/halloween/",
+        "showId": "halloween-1978"
+      }
+    ]
+  },
+  {
+    "id": "victor-j-kemper",
+    "name": "Victor J. Kemper",
+    "roles": [
+      "Cinematographer"
+    ],
+    "image": "images/people/victor-j-kemper.jpg",
+    "imageSource": "https://theasc.com/news/in-memoriam-victor-j-kemper-1927-2023/",
+    "bio": "Victor J. Kemper photographed Clue, Dog Day Afternoon, and Pee-wee’s Big Adventure. He served as president of the American Society of Cinematographers.",
+    "bioSource": "https://theasc.com/news/in-memoriam-victor-j-kemper-1927-2023/",
+    "creditsLens": [
+      {
+        "title": "Director of photography · Clue",
+        "summary": "Kemper was the cinematographer on Jonathan Lynn’s 1985 mystery comedy.",
+        "showId": "clue",
+        "source": "https://theasc.com/article/victor-j-kemper-fitting-candidate-for-kudos/"
+      }
     ]
   },
 ];

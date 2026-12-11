@@ -2,6 +2,31 @@ window.LORE_SHOWS = window.LORE_SHOWS || {};
 
 window.LORE_SHOWS.foundation = {
   id: "foundation",
+  dossierFilterGroups: {
+    "TRANTOR & IMPERIUM": [
+      "hari-seldon",
+      "gaal-dornick",
+      "brother-day-cleon",
+      "demerzel",
+      "prime-radiant",
+      "bel-riose"
+    ],
+    "TERMINUS & THE OUTER REACH": [
+      "hari-seldon",
+      "salvor-hardin",
+      "the-vault-terminus",
+      "whisper-ships-and-invictus"
+    ],
+    "SECOND FOUNDATION & THIRD CRISIS": [
+      "gaal-dornick",
+      "second-foundation-ignis",
+      "the-mule",
+      "bayta-mallow",
+      "toran-mallow",
+      "ebling-mis",
+      "magnifico-giganticus"
+    ]
+  },
   medium: "tv",
   title: "FOUNDATION",
   titleLeft: "FOUND",
@@ -565,7 +590,25 @@ window.LORE_SHOWS.foundation = {
       timelineDate: "THIRD SELDON CRISIS",
       chronologyOrder: 12,
       summary: "Bayta and Toran enter a struggle that brings them face to face with the Mule.",
+      intelLabel: "ALLY",
+      intelValue: "Toran Mallow",
       connections: ["the-mule"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "Travel with Toran",
+          value: "Bayta and Toran travel together as conflict spreads.",
+          accent: "gold",
+          minSeason: 3,
+        },
+        {
+          label: "CONTEXT",
+          title: "Encounter with the Mule",
+          value: "Their journey brings Bayta into contact with a threat that psychohistory struggles to predict.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+      ],
     },
     {
       id: "toran-mallow",
@@ -581,7 +624,25 @@ window.LORE_SHOWS.foundation = {
       timelineDate: "THIRD SELDON CRISIS",
       chronologyOrder: 13,
       summary: "Toran accompanies Bayta as the Mule threatens the Foundation.",
+      intelLabel: "ALLY",
+      intelValue: "Bayta Mallow",
       connections: ["the-mule"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "At Bayta's side",
+          value: "Toran accompanies Bayta through the political turmoil of the Third Crisis.",
+          accent: "gold",
+          minSeason: 3,
+        },
+        {
+          label: "CONTEXT",
+          title: "A growing threat",
+          value: "Their travels bring them closer to the confrontation between the Foundation and the Mule.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+      ],
     },
     {
       id: "ebling-mis",
@@ -597,7 +658,25 @@ window.LORE_SHOWS.foundation = {
       timelineDate: "THIRD SELDON CRISIS",
       chronologyOrder: 14,
       summary: "Ebling studies psychohistory and follows the search for the Second Foundation.",
+      intelLabel: "FIELD",
+      intelValue: "Psychohistory",
       connections: ["the-mule"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "Research focus",
+          value: "Ebling studies the ways psychohistory models large populations.",
+          accent: "gold",
+          minSeason: 3,
+        },
+        {
+          label: "CONTEXT",
+          title: "Search for another foundation",
+          value: "His work draws him into the search for the other institution associated with Seldon's plan.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+      ],
     },
     {
       id: "magnifico-giganticus",
@@ -613,12 +692,35 @@ window.LORE_SHOWS.foundation = {
       timelineDate: "THIRD SELDON CRISIS",
       chronologyOrder: 15,
       summary: "A musician whose performances draw the attention of the Mule and the Foundation.",
+      intelLabel: "SKILL",
+      intelValue: "Musical performance",
       connections: ["the-mule"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "A performer",
+          value: "Magnifico uses music, turning performance into one of the ways he is heard amid the political conflict.",
+          accent: "gold",
+          minSeason: 3,
+        },
+        {
+          label: "CONTEXT",
+          title: "Attention from both sides",
+          value: "His performances draw interest from people connected to the Mule and to the Foundation.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+      ],
     },
   ],
+  // Season overview reference: https://www.apple.com/tv-pr/originals/foundation/
   seasons: [
     {
       season: 1,
+      overview: {
+        synopsis: "Mathematician Hari Seldon predicts the fall of the Galactic Empire. His followers leave the capital to preserve knowledge on a distant world.",
+        minSeason: 1,
+      },
       title: "Season 1",
       episodes: [
         {
@@ -695,6 +797,10 @@ window.LORE_SHOWS.foundation = {
     },
     {
       season: 2,
+      overview: {
+        synopsis: "More than a century later, the Foundation has grown into a power of its own. Empire faces dissent at home, and Seldon’s predictions encounter a new kind of uncertainty.",
+        minSeason: 1,
+      },
       title: "Season 2",
       episodes: [
         {
@@ -771,6 +877,10 @@ window.LORE_SHOWS.foundation = {
     },
     {
       season: 3,
+      overview: {
+        synopsis: "As the balance between Empire and Foundation shifts again, a new figure threatens to change the course Seldon’s followers have tried to predict.",
+        minSeason: 2,
+      },
       title: "Season 3",
       episodes: [
         {

@@ -29,12 +29,15 @@
 
   function renderExtras(entry) {
     extras.replaceChildren();
-    if (entry.overviewLens?.length) {
+    const spoilerLevel = window.LORE_HUB?.getCatalogSpoilerLevel(entry.id) ?? 1;
+    const allows = (threshold = 1) => threshold <= spoilerLevel;
+    const notes = (entry.overviewLens || []).filter(note => allows(note.minSeason));
+    if (notes.length) {
       const lens = document.createElement('details');
       const summary = document.createElement('summary');
       summary.textContent = 'Catalog Lens';
       lens.append(summary);
-      for (const note of entry.overviewLens) {
+      for (const note of notes) {
         const card = document.createElement('article');
         const title = document.createElement('h3');
         const copy = document.createElement('p');
@@ -43,8 +46,13 @@
         card.append(title, copy);
         if (note.item) {
           const link = document.createElement('a');
-          link.href = '?show=' + encodeURIComponent(note.item) + (note.view ? '&view=' + encodeURIComponent(note.view) : '');
-          link.textContent = note.action || 'Explore archive';
+          const route = new URLSearchParams({ show: note.item });
+          for (const field of ['view', 'season', 'card', 'branch']) {
+            if (note[field]) route.set(field, String(note[field]));
+          }
+          link.href = '?' + route;
+          link.textContent = note.action || (note.card ? 'Open dossier'
+            : note.season ? 'View episodes' : note.view === 'episodes' ? 'Open watch guide' : 'Explore archive');
           card.append(link);
         }
         lens.append(card);
@@ -64,7 +72,10 @@
       button.className = 'util-btn';
       const art = document.createElement('img');
       art.alt = '';
-      art.src = season.overview?.coverImage || entry.coverImage;
+      const priorSeason = Math.max(1, season.season - 1);
+      const cover = allows(season.overview?.coverMinSeason ?? season.overview?.minSeason ?? priorSeason)
+        ? season.overview?.coverImage : "";
+      art.src = cover || entry.coverImage;
       button.append(art, 'Season ' + season.season);
       button.onclick = () => select(season);
       rail.append(button);
@@ -92,7 +103,8 @@
       const progress = document.createElement('p');
       progress.textContent = (watchedCounts.get(season.season) || 0) + ' / ' + (season.episodes?.length || 0) + ' watched';
       panel.append(progress);
-      if (season.overview?.synopsis) {
+      const priorSeason = Math.max(1, season.season - 1);
+      if (season.overview?.synopsis && allows(season.overview.minSeason ?? priorSeason)) {
         const copy = document.createElement('p');
         copy.textContent = season.overview.synopsis;
         panel.append(copy);
@@ -102,13 +114,17 @@
       episodes.textContent = 'View episodes';
       episodes.onclick = () => exploreArchive(season.season);
       panel.append(episodes);
-      if (season.overview?.trailer) {
+      if (season.overview?.trailer && allows(season.overview.trailerMinSeason ?? priorSeason)) {
         const link = document.createElement('a');
         link.href = season.overview.trailer;
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
         link.textContent = season.season > 1 ? 'Watch season trailer (prior-season spoilers)' : 'Watch season trailer';
         panel.append(link);
+      } else if (season.overview?.trailer) {
+        const locked = document.createElement('p');
+        locked.textContent = 'Season trailer is locked by Spoiler Guard.';
+        panel.append(locked);
       }
     }
     rail.onkeydown = event => {
