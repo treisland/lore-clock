@@ -61,7 +61,7 @@ window.LORE_SHOWS["<slug>"] = {
       era: "SEASON 1 – PRESENT",
       status: "ACTIVE",
       accent: "emerald", // "emerald" | "crimson" | "gold"
-      minSeason: 1, // 1..4
+      minSeason: 1, // 1..4, or through the highest listed season for longer TV series
       timelineDate: "YEAR / CHAPTER",
       chronologyOrder: 1,
       summary: "Concise 1–2 sentence strictly in-universe summary.",

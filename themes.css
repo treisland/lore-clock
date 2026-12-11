@@ -639,3 +639,23 @@ html:has(.lore-show-intro[open]) {
   .lore-show-intro[open] { transition: none; }
   .lore-show-intro.is-behind-theater { transform: none; }
 }
+
+html[data-theme="eureka-grid"] {
+  --bg-void: #07121b;
+  --accent-red: #ff7959;
+  --accent-red-glow: rgba(255, 121, 89, 0.5);
+  --accent-primary: #51dced;
+  --accent-primary-glow: rgba(81, 220, 237, 0.4);
+  --accent-gold: #ffcf73;
+  --accent-gold-glow: rgba(255, 207, 115, 0.38);
+}
+
+html[data-theme="fringe-amber"] {
+  --bg-void: #0c090e;
+  --accent-red: #f26e7e;
+  --accent-red-glow: rgba(242, 110, 126, 0.5);
+  --accent-primary: #f8b354;
+  --accent-primary-glow: rgba(248, 179, 84, 0.42);
+  --accent-gold: #fce398;
+  --accent-gold-glow: rgba(252, 227, 152, 0.38);
+}

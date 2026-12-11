@@ -253,6 +253,9 @@ function validate() {
 
     // 4. Dossiers
     const dossiers = show.dossiers || [];
+    const maxSpoilerSeason = show.medium === "tv"
+      ? Math.max(4, ...(show.seasons || []).map((season) => season.season || season.number || 1))
+      : 4;
     const dossierIds = new Set();
     for (const d of dossiers) {
       if (!d.id) {
@@ -279,8 +282,8 @@ function validate() {
       if (!VALID_ACCENTS.has(d.accent)) {
         errors.push(`${ctx} Invalid accent "${d.accent}"`);
       }
-      if (!Number.isInteger(d.minSeason) || d.minSeason < 1 || d.minSeason > 4) {
-        errors.push(`${ctx} Invalid minSeason "${d.minSeason}" (must be 1..4)`);
+      if (!Number.isInteger(d.minSeason) || d.minSeason < 1 || d.minSeason > maxSpoilerSeason) {
+        errors.push(`${ctx} Invalid minSeason "${d.minSeason}" (must be 1..${maxSpoilerSeason})`);
       }
 
       if (d.image !== undefined) {
@@ -319,7 +322,7 @@ function validate() {
             if (!VALID_ACCENTS.has(card.accent)) {
               errors.push(`${lCtx} invalid accent "${card.accent}"`);
             }
-            if (!Number.isInteger(card.minSeason) || card.minSeason < 1 || card.minSeason > 4) {
+            if (!Number.isInteger(card.minSeason) || card.minSeason < 1 || card.minSeason > maxSpoilerSeason) {
               errors.push(`${lCtx} invalid minSeason "${card.minSeason}"`);
             }
             checkLeaks(card.label, `${lCtx}.label`, errors);

@@ -1814,4 +1814,420 @@ window.LORE_PEOPLE = [
       "Cast"
     ]
   },
+  {
+    "id": "alex-kurtzman",
+    "name": "Alex Kurtzman",
+    "bio": "Co-created Fringe with J. J. Abrams and Roberto Orci.",
+    "roles": [
+      "Creator"
+    ],
+    "image": "images/people/alex-kurtzman.jpg"
+  },
+  {
+    "id": "andrew-cosby",
+    "name": "Andrew Cosby",
+    "bio": "Andrew Cosby co-created Eureka with Jaime Paglia and co-founded BOOM! Studios.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ],
+    "image": "images/people/andrew-cosby.jpg"
+  },
+  {
+    "id": "blair-brown",
+    "name": "Blair Brown",
+    "bio": "Blair Brown portrays Nina Sharp in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/blair-brown.jpg"
+  },
+  {
+    "id": "chris-gauthier",
+    "name": "Chris Gauthier",
+    "bio": "Chris Gauthier portrays Vincent in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/chris-gauthier.jpg"
+  },
+  {
+    "id": "colin-ferguson",
+    "name": "Colin Ferguson",
+    "bio": "Colin Ferguson portrays Jack Carter in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/colin-ferguson.jpg"
+  },
+  {
+    "id": "debrah-farentino",
+    "name": "Debrah Farentino",
+    "bio": "Debrah Farentino portrays Beverly Barlowe in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/debrah-farentino.jpg"
+  },
+  {
+    "id": "ed-quinn",
+    "name": "Ed Quinn",
+    "bio": "Ed Quinn portrays Nathan Stark in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ed-quinn.jpg"
+  },
+  {
+    "id": "erica-cerra",
+    "name": "Erica Cerra",
+    "bio": "Erica Cerra portrays Jo Lupo in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/erica-cerra.jpg"
+  },
+  {
+    "id": "felicia-day",
+    "name": "Felicia Day",
+    "bio": "Felicia Day portrays Holly Marten in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/felicia-day.jpg"
+  },
+  {
+    "id": "frances-fisher",
+    "name": "Frances Fisher",
+    "bio": "Frances Fisher portrays Eva Thorne in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/frances-fisher.jpg"
+  },
+  {
+    "id": "georgina-haig",
+    "name": "Georgina Haig",
+    "bio": "Georgina Haig portrays Henrietta Bishop in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/georgina-haig.jpg"
+  },
+  {
+    "id": "greg-germann",
+    "name": "Greg Germann",
+    "bio": "Greg Germann portrays Warren King in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/greg-germann.jpg"
+  },
+  {
+    "id": "j-h-wyman",
+    "name": "J. H. Wyman",
+    "bio": "Wrote and executive-produced Fringe.",
+    "roles": [
+      "Writer"
+    ],
+    "image": "images/people/j-h-wyman.jpg"
+  },
+  {
+    "id": "jaime-paglia",
+    "name": "Jaime Paglia",
+    "bio": "Co-created Eureka with Andrew Cosby.",
+    "roles": [
+      "Creator",
+      "Writer"
+    ],
+    "image": "images/people/jaime-paglia.jpg"
+  },
+  {
+    "id": "jaime-ray-newman",
+    "name": "Jaime Ray Newman",
+    "bio": "Jaime Ray Newman portrays Tess Fontana in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jaime-ray-newman.jpg"
+  },
+  {
+    "id": "james-callis",
+    "name": "James Callis",
+    "bio": "James Callis portrays Trevor Grant in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/james-callis.jpg"
+  },
+  {
+    "id": "jasika-nicole",
+    "name": "Jasika Nicole",
+    "bio": "Jasika Nicole portrays Astrid Farnsworth in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jasika-nicole.jpg"
+  },
+  {
+    "id": "jj-abrams",
+    "name": "J. J. Abrams",
+    "bio": "Co-created Fringe with Alex Kurtzman and Roberto Orci.",
+    "roles": [
+      "Creator"
+    ],
+    "image": "images/people/jj-abrams.jpg"
+  },
+  {
+    "id": "joe-morton",
+    "name": "Joe Morton",
+    "bio": "Joe Morton portrays Henry Deacon in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/joe-morton.jpg"
+  },
+  {
+    "id": "john-noble",
+    "name": "John Noble",
+    "bio": "John Noble portrays Walter Bishop in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/john-noble.jpg"
+  },
+  {
+    "id": "jordan-danger",
+    "name": "Jordan Danger",
+    "bio": "Jordan Danger portrays Zoe Carter, billed as Jordan Hinson in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jordan-danger.jpg"
+  },
+  {
+    "id": "joshua-jackson",
+    "name": "Joshua Jackson",
+    "bio": "Joshua Jackson portrays Peter Bishop in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/joshua-jackson.jpg"
+  },
+  {
+    "id": "kavan-smith",
+    "name": "Kavan Smith",
+    "bio": "Kavan Smith portrays Deputy Andy in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kavan-smith.jpg"
+  },
+  {
+    "id": "kevin-corrigan",
+    "name": "Kevin Corrigan",
+    "bio": "Kevin Corrigan portrays Sam Weiss in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kevin-corrigan.jpg"
+  },
+  {
+    "id": "kirk-acevedo",
+    "name": "Kirk Acevedo",
+    "bio": "Kirk Acevedo portrays Charlie Francis in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kirk-acevedo.jpg"
+  },
+  {
+    "id": "lance-reddick",
+    "name": "Lance Reddick",
+    "bio": "Lance Reddick portrays Phillip Broyles in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/lance-reddick.jpg"
+  },
+  {
+    "id": "leonard-nimoy",
+    "name": "Leonard Nimoy",
+    "bio": "Leonard Nimoy portrays William Bell in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/leonard-nimoy.jpg"
+  },
+  {
+    "id": "mark-valley",
+    "name": "Mark Valley",
+    "bio": "Mark Valley portrays John Scott in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/mark-valley.jpg"
+  },
+  {
+    "id": "matt-frewer",
+    "name": "Matt Frewer",
+    "bio": "Matt Frewer portrays Jim Taggart in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/matt-frewer.jpg"
+  },
+  {
+    "id": "meshach-peters",
+    "name": "Meshach Peters",
+    "bio": "Meshach Peters portrays Kevin Blake in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/meshach-peters.jpg"
+  },
+  {
+    "id": "michael-cerveris",
+    "name": "Michael Cerveris",
+    "bio": "Michael Cerveris portrays the Observer known as September in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michael-cerveris.jpg"
+  },
+  {
+    "id": "michael-kopsa",
+    "name": "Michael Kopsa",
+    "bio": "Michael Kopsa portrays Captain Windmark in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michael-kopsa.jpg"
+  },
+  {
+    "id": "neil-grayston",
+    "name": "Neil Grayston",
+    "bio": "Neil Grayston portrays Douglas Fargo and the voice of S.A.R.A.H. in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/neil-grayston.jpg"
+  },
+  {
+    "id": "niall-matter",
+    "name": "Niall Matter",
+    "bio": "Niall Matter portrays Zane Donovan in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/niall-matter.jpg"
+  },
+  {
+    "id": "orla-brady",
+    "name": "Orla Brady",
+    "bio": "Orla Brady portrays Elizabeth Bishop in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/orla-brady.jpg"
+  },
+  {
+    "id": "peter-ofallon",
+    "name": "Peter O'Fallon",
+    "bio": "Peter O’Fallon directed the Eureka pilot and co-created Legit.",
+    "roles": [
+      "Director"
+    ],
+    "image": "images/people/peter-ofallon.jpg"
+  },
+  {
+    "id": "roberto-orci",
+    "name": "Roberto Orci",
+    "bio": "Co-created Fringe with J. J. Abrams and Alex Kurtzman.",
+    "roles": [
+      "Creator"
+    ],
+    "image": "images/people/roberto-orci.jpg"
+  },
+  {
+    "id": "salli-richardson-whitfield",
+    "name": "Salli Richardson-Whitfield",
+    "bio": "Salli Richardson-Whitfield portrays Allison Blake in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/salli-richardson-whitfield.jpg"
+  },
+  {
+    "id": "sebastian-roche",
+    "name": "Sebastian Roché",
+    "bio": "Sebastian Roché portrays Thomas Jerome Newton in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/sebastian-roche.jpg"
+  },
+  {
+    "id": "seth-gabel",
+    "name": "Seth Gabel",
+    "bio": "Seth Gabel portrays Lincoln Lee in Fringe.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/seth-gabel.jpg"
+  },
+  {
+    "id": "tamlyn-tomita",
+    "name": "Tamlyn Tomita",
+    "bio": "Tamlyn Tomita portrays Kim Anderson in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tamlyn-tomita.jpg"
+  },
+  {
+    "id": "tembi-locke",
+    "name": "Tembi Locke",
+    "bio": "Tembi Locke portrays Grace Monroe in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tembi-locke.jpg"
+  },
+  {
+    "id": "trevor-jackson",
+    "name": "Trevor Jackson",
+    "bio": "Trevor Jackson portrays Kevin Blake in the altered timeline in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/trevor-jackson.jpg"
+  },
+  {
+    "id": "ty-olsson",
+    "name": "Ty Olsson",
+    "bio": "Ty Olsson portrays the original Deputy Andy in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ty-olsson.jpg"
+  },
+  {
+    "id": "wil-wheaton",
+    "name": "Wil Wheaton",
+    "bio": "Wil Wheaton portrays Isaac Parrish in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/wil-wheaton.jpg"
+  },
+  {
+    "id": "ever-carradine",
+    "name": "Ever Carradine",
+    "bio": "Ever Carradine portrays Lexi Carter in Eureka.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ever-carradine.jpg"
+  },
 ];
