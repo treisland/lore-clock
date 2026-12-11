@@ -100,13 +100,13 @@
     return request;
   }
 
-  async function refreshPublished(id, release) {
+  async function refreshPublished(id, release, people) {
     if (!/^[a-f0-9]{64}$/.test(release) || typeof window.LORE_HUB?.refreshArchive !== "function") {
       throw new Error("This app cannot refresh the archive in place.");
     }
     const archive = await publicJson("/api/v1/archive/" + encodeURIComponent(id) + "?release=" + release);
     if (archive.id !== id || !Array.isArray(archive.categories)) throw new Error("Invalid archive");
-    window.LORE_HUB.refreshArchive(archive);
+    window.LORE_HUB.refreshArchive(archive, people);
   }
 
   window.LORE_ARCHIVE_SOURCE = { fetchShow, loadDirectory, refreshPublished };
