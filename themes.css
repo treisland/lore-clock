@@ -446,6 +446,8 @@ html[data-theme="supernatural-roadhouse"] {
 
 /* Keep the complete sentence in the DOM; clamp only its visual rendering. */
 #ch-hub-home .show-tile-desc {
+  font-size: 0.875rem;
+  color: #cbd6e6;
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
