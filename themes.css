@@ -897,6 +897,17 @@ html[data-theme="marvel-legacy"] {
   display: none;
 }
 
+.lore-studio-pencil {
+  min-width: 2.25rem;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.lore-studio-pencil[aria-expanded="true"] {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
 #lore-account {
   display: inline-flex;
   align-items: center;

@@ -75,7 +75,29 @@
     const button = document.createElement("button");
     button.type = "button";
     button.className = "util-btn lore-studio-context";
-    button.textContent = label;
+    if (needsCard) {
+      button.textContent = "✎";
+      button.classList.add("lore-studio-pencil");
+      button.setAttribute("aria-label", label);
+      button.title = label + " · E";
+      button.setAttribute("aria-keyshortcuts", "E");
+      button.setAttribute("aria-expanded", "false");
+      document.addEventListener("lore:editor-toggle", event => {
+        button.setAttribute("aria-expanded", String(event.detail.open));
+      });
+      document.addEventListener("keydown", event => {
+        if (!studioRole || event.key.toLowerCase() !== "e" || event.repeat ||
+            event.ctrlKey || event.metaKey || event.altKey || event.defaultPrevented ||
+            event.target?.closest?.("input, textarea, select, [contenteditable]:not([contenteditable='false'])") ||
+            document.querySelector("dialog[open]") || button.disabled || !button.getClientRects().length ||
+            !new URLSearchParams(location.search).has("card")) return;
+        event.preventDefault();
+        event.stopPropagation();
+        button.click();
+      }, true);
+    } else {
+      button.textContent = label;
+    }
     const syncVisibility = () => {
       button.hidden = !studioRole || anchor.classList.contains("hidden") || anchor.hidden;
     };
@@ -92,7 +114,7 @@
       try {
         await loadStudio();
         if (studioRole) {
-          if (needsCard) await window.LoreStudio.editPublished(studioRole, slug, card);
+          if (needsCard) await window.LoreStudio.togglePublished(studioRole, slug, card, button);
           else await window.LoreStudio.manageArchive(studioRole, slug);
         }
       } catch {
