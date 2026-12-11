@@ -325,6 +325,10 @@ window.LORE_SHOWS["halloween-3-1982"] = {
     ],
     directors: [],
     writers: [],
-    cast: [],
+    cast: [
+      {"personId": "tom-atkins", "character": "Dan Challis", "dossierId": "dan-challis"},
+      {"personId": "stacey-nelkin", "character": "Ellie Grimbridge", "dossierId": "ellie-grimbridge"},
+      {"personId": "dan-o-herlihy", "character": "Conal Cochran", "dossierId": "conal-cochran"},
+    ],
   },
 };

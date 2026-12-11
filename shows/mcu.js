@@ -123,20 +123,18 @@ window.LORE_SHOWS.mcu = {
       type: "phenomenon",
       categoryLabel: "COSMOLOGICAL STRUCTURE",
       title: "THE SACRED TIMELINE",
-      subtitle: "Earth-616 // Yggdrasil World Tree",
-      era: "ALL ERAS",
-      status: "UNBOUNDED",
+      subtitle: "Timeline managed by the TVA",
+      era: "TVA RECORDS",
+      status: "ON RECORD",
       accent: "emerald",
       minSeason: 1,
       branches: ["infinity", "multiverse"],
-      timelineDate: "2008 – 2027",
+      timelineDate: "TVA // EARTH-616",
       chronologyOrder: 1,
-      summary:
-        "Once woven into a single isolated loop, Earth-616 and its sister branches now bloom as a living cosmic tree sustained at the End of Time.",
-      briefing:
-        "During the Infinity Saga, the Sacred Timeline's isolation prevented cross-universal warfare. Once the Citadel fell, every branch expanded simultaneously—connecting Earth-616 to parallel realities including Earth-828 and mutant-populated universes.",
+      summary: "The TVA refers to the histories it protects as the Sacred Timeline.",
+      briefing: "Its agents intervene when a branch diverges from the history the organization expects.",
       intelLabel: "COSMIC STATUS",
-      intelValue: "Infinite Branching // Sustained by Loki",
+      intelValue: "Timeline management",
       appearances: ["Avengers: Endgame", "Loki", "Avengers: Doomsday"],
       connections: ["tva", "multiverse-incursions", "infinity-stones"],
       lens: [
@@ -219,41 +217,39 @@ window.LORE_SHOWS.mcu = {
       type: "location",
       categoryLabel: "CONVERGENCE DOMAIN",
       title: "BATTLEWORLD",
-      subtitle: "Patchwork Remnant of Colliding Realities",
-      era: "PHASE VI // CONVERGENCE",
-      status: "IMMINENT",
+      subtitle: "Realm from the Secret Wars comics",
+      era: "COMICS CONTEXT",
+      status: "SCREEN CONTINUITY UNCONFIRMED",
       accent: "emerald",
       minSeason: 4,
       branches: ["multiverse", "cosmic"],
-      timelineDate: "2026 – 2027",
+      timelineDate: "COMICS // SECRET WARS",
       chronologyOrder: 10,
-      summary:
-        "A fractured patchwork domain forged from the surviving shards of realities shattered by unchecked multiversal incursions.",
-      briefing:
-        "As competing timelines collapse into one another, only a sovereign architect wielding immense sorcery and hyper-science can bind the remnants together. Victor Von Doom's designs point toward a single iron-ruled realm replacing the dying multiverse.",
+      summary: "A patchwork realm assembled from surviving fragments of alternate worlds in the comics.",
+      briefing: "This file records comics background for readers following incursions and Doctor Doom. Its place in screen continuity has not been established here.",
       intelLabel: "STATUS",
-      intelValue: "Projected Post-Incursion Singularity",
-      appearances: ["Avengers: Doomsday"],
+      intelValue: "Comics background",
+      appearances: ["Secret Wars comics"],
       connections: ["latveria-doom", "multiverse-incursions", "tva"],
       lens: [
         {
           label: "GENESIS",
           title: "SHARD CONVERGENCE",
-          value: "Formed when dying universes are stitched together rather than surrendered to the Void.",
+          value: "In the Secret Wars comics, Battleworld joins fragments of different worlds into a single realm.",
           accent: "emerald",
           minSeason: 4,
         },
         {
           label: "SOVEREIGNTY",
           title: "DOOM'S DESIGN",
-          value: "Victor Von Doom seeks absolute control over the surviving patchwork domains.",
+          value: "In the comics, Doom governs the patchwork realm and controls travel between its domains.",
           accent: "crimson",
           minSeason: 4,
         },
         {
           label: "RESISTANCE",
           title: "DISPLACED HEROES",
-          value: "Survivors from Earth-616, Earth-828, and mutant branches converge to contest its rule.",
+          value: "Different domains are home to versions of familiar characters with their own histories.",
           accent: "gold",
           minSeason: 4,
         },
@@ -482,11 +478,12 @@ window.LORE_SHOWS.mcu = {
   installments: [
     {
       branch: "infinity",
-      title: "INFINITY SAGA",
+      title: "INFINITY SAGA // SELECTED CHAPTERS",
       summary: "Foundational Earth-616 chapters establishing armored defense, the Avengers charter, and the Infinity Stone conflict.",
       films: [
         {
           number: 1,
+          minSeason: 2,
           medium: "film",
           title: "Iron Man",
           year: 2008,
@@ -498,6 +495,7 @@ window.LORE_SHOWS.mcu = {
         },
         {
           number: 2,
+          minSeason: 2,
           medium: "film",
           title: "The Avengers",
           year: 2012,
@@ -508,7 +506,17 @@ window.LORE_SHOWS.mcu = {
           dossiers: ["infinity-stones", "avengers-compound", "sacred-timeline"],
         },
         {
+          number: 11,
+          minSeason: 2,
+          title: "Avengers: Infinity War",
+          year: 2018,
+          runtime: "149 min",
+          summary: "The Avengers and their allies try to stop Thanos from assembling the Infinity Stones.",
+          dossiers: ["infinity-stones"],
+        },
+        {
           number: 3,
+          minSeason: 2,
           medium: "film",
           title: "Avengers: Endgame",
           year: 2019,
@@ -527,6 +535,7 @@ window.LORE_SHOWS.mcu = {
       films: [
         {
           number: 4,
+          minSeason: 2,
           medium: "tv",
           title: "Loki",
           year: 2021,
@@ -538,6 +547,7 @@ window.LORE_SHOWS.mcu = {
         },
         {
           number: 5,
+          minSeason: 2,
           medium: "film",
           title: "Doctor Strange in the Multiverse of Madness",
           year: 2022,
@@ -549,6 +559,7 @@ window.LORE_SHOWS.mcu = {
         },
         {
           number: 6,
+          minSeason: 2,
           medium: "film",
           title: "Deadpool & Wolverine",
           year: 2024,
@@ -560,6 +571,7 @@ window.LORE_SHOWS.mcu = {
         },
         {
           number: 7,
+          minSeason: 2,
           medium: "film",
           title: "Avengers: Doomsday",
           year: 2026,
@@ -579,6 +591,7 @@ window.LORE_SHOWS.mcu = {
       films: [
         {
           number: 8,
+          minSeason: 2,
           medium: "film",
           title: "The Marvels",
           year: 2023,
@@ -590,6 +603,7 @@ window.LORE_SHOWS.mcu = {
         },
         {
           number: 9,
+          minSeason: 2,
           medium: "film",
           title: "The Fantastic Four: First Steps",
           year: 2025,
@@ -608,6 +622,7 @@ window.LORE_SHOWS.mcu = {
       films: [
         {
           number: 10,
+          minSeason: 2,
           medium: "film",
           title: "Thunderbolts*",
           year: 2025,
@@ -631,18 +646,18 @@ window.LORE_SHOWS.mcu = {
       { personId: "michael-waldron", role: "Creator (Loki) & Screenwriter (Doomsday)" },
     ],
     cast: [
-      { personId: "robert-downey-jr", role: "Tony Stark / Victor Von Doom", dossierId: "latveria-doom" },
-      { personId: "anthony-mackie", role: "Sam Wilson / Captain America", dossierId: "avengers-compound" },
-      { personId: "chris-evans", role: "Steve Rogers", dossierId: "avengers-compound" },
-      { personId: "tom-hiddleston", role: "Loki", dossierId: "sacred-timeline" },
-      { personId: "benedict-cumberbatch", role: "Dr. Stephen Strange", dossierId: "sanctum-sanctorum" },
-      { personId: "pedro-pascal", role: "Reed Richards / Mister Fantastic", dossierId: "fantastic-four-828" },
-      { personId: "vanessa-kirby", role: "Sue Storm / Invisible Woman", dossierId: "fantastic-four-828" },
-      { personId: "joseph-quinn", role: "Johnny Storm / Human Torch", dossierId: "fantastic-four-828" },
-      { personId: "ebon-moss-bachrach", role: "Ben Grimm / The Thing", dossierId: "fantastic-four-828" },
-      { personId: "florence-pugh", role: "Yelena Belova", dossierId: "thunderbolts-watchtower" },
-      { personId: "sebastian-stan", role: "Bucky Barnes", dossierId: "thunderbolts-watchtower" },
-      { personId: "brie-larson", role: "Carol Danvers / Captain Marvel", dossierId: "multiverse-incursions" },
+      { personId: "robert-downey-jr", character: "Tony Stark in the Infinity Saga; announced for Avengers: Doomsday", dossierId: "latveria-doom" },
+      { personId: "anthony-mackie", character: "Sam Wilson / Captain America", dossierId: "avengers-compound" },
+      { personId: "chris-evans", character: "Steve Rogers / Captain America", dossierId: "avengers-compound" },
+      { personId: "tom-hiddleston", character: "Loki", dossierId: "sacred-timeline" },
+      { personId: "benedict-cumberbatch", character: "Stephen Strange / Doctor Strange", dossierId: "sanctum-sanctorum" },
+      { personId: "pedro-pascal", character: "Reed Richards / Mister Fantastic", dossierId: "fantastic-four-828" },
+      { personId: "vanessa-kirby", character: "Sue Storm / Invisible Woman", dossierId: "fantastic-four-828" },
+      { personId: "joseph-quinn", character: "Johnny Storm / Human Torch", dossierId: "fantastic-four-828" },
+      { personId: "ebon-moss-bachrach", character: "Ben Grimm / The Thing", dossierId: "fantastic-four-828" },
+      { personId: "florence-pugh", character: "Yelena Belova", dossierId: "thunderbolts-watchtower" },
+      { personId: "sebastian-stan", character: "Bucky Barnes", dossierId: "thunderbolts-watchtower" },
+      { personId: "brie-larson", character: "Carol Danvers / Captain Marvel", dossierId: "multiverse-incursions" },
     ],
   },
 };

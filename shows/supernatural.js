@@ -1516,7 +1516,8 @@ window.LORE_SHOWS.supernatural = {
         "personId": "lauren-cohan",
         "character": "Bela Talbot",
         "dossierId": "bela-talbot"
-      }
+      },
+      {"personId": "jim-beaver", "character": "Bobby Singer", "dossierId": "bobby-singer"},
     ]
   }
 };

@@ -3870,4 +3870,292 @@ window.LORE_PEOPLE = [
     ],
     "image": "images/people/robert-mark-kamen.jpg"
   },
+  {
+    "id": "brian-andrews",
+    "name": "Brian Andrews",
+    "image": "images/people/brian-andrews.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Brian Andrews plays Tommy Doyle in Halloween (1978)."
+  },
+  {
+    "id": "sandy-johnson",
+    "name": "Sandy Johnson",
+    "image": "images/people/sandy-johnson.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Sandy Johnson plays Judith Myers in Halloween (1978)."
+  },
+  {
+    "id": "nancy-loomis",
+    "name": "Nancy Loomis",
+    "image": "images/people/nancy-loomis.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Nancy Loomis plays Annie Brackett in Halloween (1978)."
+  },
+  {
+    "id": "p-j-soles",
+    "name": "P. J. Soles",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "P. J. Soles plays Lynda Van Der Klok in Halloween (1978).",
+    "image": "images/people/p-j-soles.jpg"
+  },
+  {
+    "id": "charles-cyphers",
+    "name": "Charles Cyphers",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/charles-cyphers.jpg",
+    "bio": "Charles Cyphers plays Sheriff Leigh Brackett in Halloween (1978)."
+  },
+  {
+    "id": "tom-atkins",
+    "name": "Tom Atkins",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tom-atkins.jpg",
+    "bio": "Tom Atkins plays Dan Challis in Halloween III: Season of the Witch."
+  },
+  {
+    "id": "stacey-nelkin",
+    "name": "Stacey Nelkin",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/stacey-nelkin.jpg",
+    "bio": "Stacey Nelkin plays Ellie Grimbridge in Halloween III: Season of the Witch."
+  },
+  {
+    "id": "dan-o-herlihy",
+    "name": "Dan O’Herlihy",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/dan-o-herlihy.jpg",
+    "bio": "Dan O’Herlihy plays Conal Cochran in Halloween III: Season of the Witch."
+  },
+  {
+    "id": "synnove-karlsen",
+    "name": "Synnøve Karlsen",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/synnove-karlsen.jpg",
+    "bio": "Synnøve Karlsen plays Bayta Mallow in Foundation."
+  },
+  {
+    "id": "cody-fern",
+    "name": "Cody Fern",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/cody-fern.jpg",
+    "bio": "Cody Fern plays Toran Mallow in Foundation."
+  },
+  {
+    "id": "alexander-siddig",
+    "name": "Alexander Siddig",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/alexander-siddig.jpg",
+    "bio": "Alexander Siddig plays Ebling Mis in Foundation."
+  },
+  {
+    "id": "tomas-lemarquis",
+    "name": "Tómas Lemarquis",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tomas-lemarquis.jpg",
+    "bio": "Tómas Lemarquis plays Magnifico Giganticus in Foundation."
+  },
+  {
+    "id": "jim-beaver",
+    "name": "Jim Beaver",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jim-beaver.jpg",
+    "bio": "Jim Beaver plays Bobby Singer in Supernatural."
+  },
+  {
+    "id": "paul-rudd",
+    "name": "Paul Rudd",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/paul-rudd.jpg",
+    "bio": "Paul Rudd is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "wyatt-russell",
+    "name": "Wyatt Russell",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/wyatt-russell.jpg",
+    "bio": "Wyatt Russell is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "channing-tatum",
+    "name": "Channing Tatum",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/channing-tatum.jpg",
+    "bio": "Channing Tatum is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "simu-liu",
+    "name": "Simu Liu",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/simu-liu.jpg",
+    "bio": "Simu Liu is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "ian-mckellen",
+    "name": "Ian McKellen",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ian-mckellen.jpg",
+    "bio": "Ian McKellen is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "hayley-atwell",
+    "name": "Hayley Atwell",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/hayley-atwell.jpg",
+    "bio": "Hayley Atwell is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "james-marsden",
+    "name": "James Marsden",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/james-marsden.jpg",
+    "bio": "James Marsden is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "patrick-stewart",
+    "name": "Patrick Stewart",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/patrick-stewart.jpg",
+    "bio": "Patrick Stewart is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "david-harbour",
+    "name": "David Harbour",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/david-harbour.jpg",
+    "bio": "David Harbour is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "lewis-pullman",
+    "name": "Lewis Pullman",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/lewis-pullman.jpg",
+    "bio": "Lewis Pullman is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "kelsey-grammer",
+    "name": "Kelsey Grammer",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kelsey-grammer.jpg",
+    "bio": "Kelsey Grammer is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "kathryn-newton",
+    "name": "Kathryn Newton",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kathryn-newton.jpg",
+    "bio": "Kathryn Newton is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "danny-ramirez",
+    "name": "Danny Ramirez",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/danny-ramirez.jpg",
+    "bio": "Danny Ramirez is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "winston-duke",
+    "name": "Winston Duke",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/winston-duke.jpg",
+    "bio": "Winston Duke is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "alan-cumming",
+    "name": "Alan Cumming",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/alan-cumming.jpg",
+    "bio": "Alan Cumming is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "hannah-john-kamen",
+    "name": "Hannah John-Kamen",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/hannah-john-kamen.jpg",
+    "bio": "Hannah John-Kamen is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "rebecca-romijn",
+    "name": "Rebecca Romijn",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/rebecca-romijn.jpg",
+    "bio": "Rebecca Romijn is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "mabel-cadena",
+    "name": "Mabel Cadena",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/mabel-cadena.jpg",
+    "bio": "Mabel Cadena is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "tenoch-huerta-mejia",
+    "name": "Tenoch Huerta Mejía",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Tenoch Huerta Mejía is part of the studio-announced Avengers: Doomsday cast.",
+    "image": "images/people/tenoch-huerta-mejia.jpg"
+  },
 ];

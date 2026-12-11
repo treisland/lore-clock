@@ -67,40 +67,38 @@ window.LORE_SHOWS["avengers-doomsday"] = {
       type: "character",
       categoryLabel: "CHARACTER DOSSIER",
       title: "DOCTOR DOOM",
-      subtitle: "Victor Von Doom // Sovereign of Latveria",
-      era: "MULTIVERSAL THREAT",
-      status: "OMEGA ALERT",
+      subtitle: "Armored ruler in the comics",
+      era: "DOOMSDAY PREVIEW",
+      status: "ANNOUNCED CHARACTER",
       accent: "emerald",
       minSeason: 3,
-      timelineDate: "2026 // DOOMSDAY APPROACH",
+      timelineDate: "PREVIEW // FILM STORY PENDING",
       chronologyOrder: 16,
-      summary:
-        "Armored monarch, master of both bleeding-edge hyper-science and the mystic arts. Driven by an unyielding conviction that only his absolute rule can save a collapsing multiverse from total annihilation.",
-      briefing:
-        "Operating from Latveria across fractured dimensional boundaries, Victor Von Doom combines Doombots, arcane mastery rivaling the Sorcerer Supreme, and cold strategic brilliance. With incursions accelerating and no unified Avengers command on Earth-616, Doom views himself as the sole architect capable of forging order from multiversal ruin.",
+      summary: "The armored figure is identified as Doctor Doom in the film’s official promotion.",
+      briefing: "The dossier’s background on Latveria, armor, and sorcery describes the character’s comics history. His plans in the film are outside this preview.",
       intelLabel: "THREAT VECTOR",
-      intelValue: "Sorcery + Technopathy + Incursion Mastery",
+      intelValue: "Comics context and official preview",
       appearances: ["The Fantastic Four: First Steps", "Avengers: Doomsday"],
       connections: ["fantastic-four", "loki-god-of-stories", "doctor-strange"],
       lens: [
         {
           "label": "SOVEREIGNTY",
           "title": "LATVERIAN CITADEL",
-          "value": "Rules Latveria with legions of Doombots and absolute technocratic discipline.",
+          "value": "In the comics, Doom rules Latveria and uses robotic doubles called Doombots.",
           "accent": "emerald",
           "minSeason": 3
         },
         {
           "label": "ARSENAL",
           "title": "SORCERY & ARMOR",
-          "value": "Fuses mystic arts rivaling the Sorcerer Supreme with cosmic-grade titanium plating.",
+          "value": "In the comics, Doom combines armored technology with sorcery.",
           "accent": "gold",
           "minSeason": 3
         },
         {
           "label": "DOCTRINE",
           "title": "ARCHITECT OF ORDER",
-          "value": "Convinced only his iron rule can salvage a multiverse collapsing from incursions.",
+          "value": "Doom’s belief that he should rule the people he claims to protect is a recurring part of his comics history.",
           "accent": "crimson",
           "minSeason": 3
         }
@@ -820,6 +818,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
   watchOrder: [
     {
       id: "wo-endgame",
+      minSeason: 2,
       order: 1,
       medium: "film",
       phase: "PHASE III",
@@ -833,6 +832,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-wandavision",
+      minSeason: 2,
       order: 2,
       medium: "tv",
       phase: "PHASE IV",
@@ -846,6 +846,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-loki",
+      minSeason: 2,
       order: 3,
       medium: "tv",
       phase: "PHASE IV–V",
@@ -859,6 +860,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-no-way-home",
+      minSeason: 2,
       order: 4,
       medium: "film",
       phase: "PHASE IV",
@@ -872,6 +874,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-multiverse-of-madness",
+      minSeason: 2,
       order: 5,
       medium: "film",
       phase: "PHASE IV",
@@ -885,6 +888,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-love-and-thunder",
+      minSeason: 2,
       order: 6,
       medium: "film",
       phase: "PHASE IV",
@@ -898,6 +902,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-wakanda-forever",
+      minSeason: 2,
       order: 7,
       medium: "film",
       phase: "PHASE IV",
@@ -911,6 +916,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-the-marvels",
+      minSeason: 2,
       order: 8,
       medium: "film",
       phase: "PHASE V",
@@ -924,6 +930,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-deadpool-wolverine",
+      minSeason: 2,
       order: 9,
       medium: "film",
       phase: "PHASE V",
@@ -937,6 +944,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-brave-new-world",
+      minSeason: 2,
       order: 10,
       medium: "film",
       phase: "PHASE V",
@@ -950,6 +958,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-thunderbolts",
+      minSeason: 2,
       order: 11,
       medium: "film",
       phase: "PHASE V",
@@ -963,6 +972,7 @@ window.LORE_SHOWS["avengers-doomsday"] = {
     },
     {
       id: "wo-fantastic-four",
+      minSeason: 2,
       order: 12,
       medium: "film",
       phase: "PHASE VI",
@@ -1004,13 +1014,13 @@ window.LORE_SHOWS["avengers-doomsday"] = {
         "dossierId": "doctor-doom"
       },
       {
-        "personId": "anthony-mackie",
-        "character": "Sam Wilson / Captain America",
-        "dossierId": "captain-america-sam"
-      },
-      {
         "personId": "chris-evans",
         "character": "Steve Rogers"
+      },
+      {
+        "personId": "chris-hemsworth",
+        "character": "Thor Odinson",
+        "dossierId": "thor-odinson"
       },
       {
         "personId": "pedro-pascal",
@@ -1018,13 +1028,21 @@ window.LORE_SHOWS["avengers-doomsday"] = {
         "dossierId": "fantastic-four"
       },
       {
-        "personId": "vanessa-kirby",
-        "character": "Sue Storm / Invisible Woman",
-        "dossierId": "fantastic-four"
+        "personId": "paul-rudd",
+        "role": "Announced cast"
       },
       {
-        "personId": "joseph-quinn",
-        "character": "Johnny Storm / Human Torch",
+        "personId": "anthony-mackie",
+        "character": "Sam Wilson / Captain America",
+        "dossierId": "captain-america-sam"
+      },
+      {
+        "personId": "florence-pugh",
+        "character": "Yelena Belova"
+      },
+      {
+        "personId": "vanessa-kirby",
+        "character": "Sue Storm / Invisible Woman",
         "dossierId": "fantastic-four"
       },
       {
@@ -1033,9 +1051,24 @@ window.LORE_SHOWS["avengers-doomsday"] = {
         "dossierId": "fantastic-four"
       },
       {
-        "personId": "benedict-cumberbatch",
-        "character": "Stephen Strange / Doctor Strange",
-        "dossierId": "doctor-strange"
+        "personId": "wyatt-russell",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "channing-tatum",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "simu-liu",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "ian-mckellen",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "hayley-atwell",
+        "role": "Announced cast"
       },
       {
         "personId": "tom-hiddleston",
@@ -1043,14 +1076,25 @@ window.LORE_SHOWS["avengers-doomsday"] = {
         "dossierId": "loki-god-of-stories"
       },
       {
-        "personId": "chris-hemsworth",
-        "character": "Thor Odinson",
-        "dossierId": "thor-odinson"
+        "personId": "james-marsden",
+        "role": "Announced cast"
       },
       {
-        "personId": "tom-holland",
-        "character": "Peter Parker / Spider-Man",
-        "dossierId": "spiderman-peter"
+        "personId": "patrick-stewart",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "joseph-quinn",
+        "character": "Johnny Storm / Human Torch",
+        "dossierId": "fantastic-four"
+      },
+      {
+        "personId": "sebastian-stan",
+        "character": "Bucky Barnes / Winter Soldier"
+      },
+      {
+        "personId": "david-harbour",
+        "role": "Announced cast"
       },
       {
         "personId": "letitia-wright",
@@ -1058,17 +1102,44 @@ window.LORE_SHOWS["avengers-doomsday"] = {
         "dossierId": "shuri-black-panther"
       },
       {
-        "personId": "brie-larson",
-        "character": "Carol Danvers / Captain Marvel",
-        "dossierId": "captain-marvel-breach"
+        "personId": "lewis-pullman",
+        "role": "Announced cast"
       },
       {
-        "personId": "sebastian-stan",
-        "character": "Bucky Barnes / Winter Soldier"
+        "personId": "kelsey-grammer",
+        "role": "Announced cast"
       },
       {
-        "personId": "florence-pugh",
-        "character": "Yelena Belova"
+        "personId": "kathryn-newton",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "danny-ramirez",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "winston-duke",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "alan-cumming",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "hannah-john-kamen",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "rebecca-romijn",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "mabel-cadena",
+        "role": "Announced cast"
+      },
+      {
+        "personId": "tenoch-huerta-mejia",
+        "role": "Announced cast"
       }
     ]
   },
