@@ -13,7 +13,7 @@ Baseline is Lore-Clock v2.7.0 and Clock Engine v1.19.0. The catalog audit covers
 | Sourced Credits Lens content | 6 cards across 4 people |
 | Watch Order Board data | 4 archives with structured guides |
 
-Use the original six dimensions. A **7** is the threshold for sufficient coverage and evidence. Scores below 7 identify the next work. A **9–10** requires broad coverage, verified factual claims, and user-flow checks. A **5–6** represents a usable but incomplete surface or an identified gap. A **1–4** represents missing or misleading information. **N/A** is reserved for entries without a meaningful viewing sequence beyond their normal episodes or single-film presentation.
+Use the original six dimensions plus the card field note. A **7** is the threshold for sufficient coverage and evidence. Scores below 7 identify the next work. A **9–10** requires broad coverage, verified factual claims, and user-flow checks. A **5–6** represents a usable but incomplete surface or an identified gap. A **1–4** represents missing or misleading information. **N/A** is reserved for entries without a meaningful viewing sequence beyond their normal episodes or single-film presentation.
 
 The baseline ratings are triage estimates from shipped data and targeted inspection. Check authoritative sources and confirm in the running app before raising a rating. An ordered field or populated spoiler threshold establishes that a field exists. Accuracy requires checking what the viewer sees.
 
@@ -24,6 +24,7 @@ The baseline ratings are triage estimates from shipped data and targeted inspect
 | Spoiler Guard | Check setup and reveal thresholds at each supported level. Cover card images, variants, titles, relationship labels, season summaries, credits, linked destinations, and board strings. |
 | Timeline accuracy | Verify a sample of milestone anchors and reveal chronology, then inspect the remaining ordering for gaps. Use relative dates where canon is ambiguous and label separate timelines explicitly. |
 | Watch Order accuracy | Check sequence, editions, branch entry points, optional titles, prerequisites, and links. Mark-through, single-title progress, and Undo must respect the selected continuity. |
+| Card field note | Provide a meaningful in-universe label and value for each dossier and applicable variant. Omit absent or incomplete pairs safely in the UI. |
 | Cast info | Verify major roles, actors by era or voice where applicable, and links to the correct dossiers. Add short sourced bios and sourced Credits Lens cards for high-value cross-catalog, shared-role, or crew credits. |
 
 ## Rollout order
@@ -37,54 +38,54 @@ The baseline ratings are triage estimates from shipped data and targeted inspect
 ## Review and implementation gates
 
 - Record sources beside the claims they support. Prefer official credits and press material, original episode or film credits, and verified edition guides. Write original, concise summaries.
-- Run `node scripts/validate-shows.mjs` and `node --check` for changed show scripts. Review a before-and-after score for all six dimensions on each content PR.
+- Run `node scripts/validate-shows.mjs` and `node --check` for changed show scripts. Review a before-and-after score for all seven dimensions on each content PR.
 - Verify artwork provenance and framing. Keep real-world material in Cast & Crew and shared people records.
 - Treat My Progress and Achievements as a separate pending milestone. The data should support that future dashboard through consistent episode and continuity identifiers. This rollout does not require shipping the dashboard.
 
 ## Catalog scorecard
 
-Scores below are provisional and out of 10. A range indicates an area that needs factual review before a single score is defensible.
+Scores below are provisional and out of 10. Card field note scores measure coverage, as complete pairs ÷ card presentations × 10, rounded to a whole score. Parent values inherited by variants count. Source accuracy and quality still need review.
 
-| Entry | Filters | Lens | Guard | Timeline | Watch Order | Cast |
-|---|---:|---:|---:|---:|---:|---:|
-| YELLOWJACKETS | 8 | 9 | 8 | 8 | — | 9 |
-| FROM | 7 | 9 | 8 | 8 | — | 8 |
-| AVENGERS: DOOMSDAY | 7 | 9 | **6** | **6** | 7 | **6** |
-| SILO | **6** | 8 | **6** | **5** | — | 7 |
-| SEVERANCE | **6** | 8 | 8 | 7 | — | 7 |
-| THE LAST OF US | **5** | 7 | 8 | 8 | — | 8 |
-| FOUNDATION | **5** | **6** | 7 | **6** | — | 7 |
-| FOR ALL MANKIND | **5** | 8 | 8 | 7 | — | 7 |
-| EVIL | 8 | 8 | 8 | 7 | — | 7 |
-| THE GOOD PLACE | 8 | 8 | 8 | 7 | — | 8 |
-| THE FALL AND RISE OF REGGIE DINKINS | **5** | **5** | **6** | **6** | — | **6** |
-| MARVEL CINEMATIC UNIVERSE | 8 | **4** | 7 | 7 | 7 | 7 |
-| HALLOWEEN | 8 | **6** | **5** | 7 | 8 | 7 |
-| HALLOWEEN (1978) | 8 | **5** | 7 | 7 | — | 7 |
-| Halloween (2018) | **6** | **5** | **6** | 7 | — | 7 |
-| HALLOWEEN III: SEASON OF THE WITCH | **6** | 8 | 7 | 7 | — | 7 |
-| SUPERNATURAL | 7 | 8 | 7 | 7 | — | **6** |
-| EUREKA | 7 | 8 | 8 | 7 | — | 8 |
-| FRINGE | 8 | 9 | 8 | 8 | — | 8 |
-| INVINCIBLE | 8 | 9 | 8 | 8 | **6** | 8 |
-| HOUSE OF THE DRAGON | 8 | 8 | 8 | 7 | — | 8 |
-| BLACK MONDAY | 7 | 8 | 8 | 8 | — | 7 |
-| THE SECRET LIVES OF MORMON WIVES | **6** | 8 | 7 | **6** | — | 7 |
-| Attack on Titan | 7 | **5** | 7 | 7 | **5** | 8 |
-| Scrooged | 7 | **6** | 7 | 7 | — | 7 |
-| Memento | 7 | **5** | 7 | 7 | — | 7 |
-| Clue | 8 | **5** | 7 | 7 | — | 7 |
-| Attack the Block | **5** | **6** | **5** | **6** | — | 7 |
-| The Fifth Element | **6** | **5** | **6** | 7 | — | 7 |
-| Warehouse 13 | 8 | **5** | 8 | 7 | 7 | 8 |
-| Battlestar Galactica (1978) | **6** | **5** | 8 | 7 | **6** | 8 |
-| Battlestar Galactica (2004) | **6** | **5** | 8 | 7 | **6** | 8 |
-| Iron Man | 8 | 8 | 8 | 8 | — | 7 |
-| The Avengers (2012) | 7 | 8 | 8 | 8 | — | 7 |
-| Avengers: Infinity War | 8 | **5** | 8 | 8 | — | 7 |
-| Marvel Screen Legacy | **6** | **4** | 7 | 7 | 7 | 7 |
+| Entry | Filters | Lens | Guard | Timeline | Watch Order | Cast | Card field note |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| YELLOWJACKETS | 8 | 9 | 8 | 8 | — | 9 | 10 (23/23) |
+| FROM | 7 | 9 | 8 | 8 | — | 8 | 10 (31/31) |
+| AVENGERS: DOOMSDAY | 7 | 9 | **6** | **6** | 7 | **6** | 10 (16/16) |
+| SILO | **6** | 8 | **6** | **5** | — | 7 | 10 (12/12) |
+| SEVERANCE | **6** | 8 | 8 | 7 | — | 7 | 10 (12/12) |
+| THE LAST OF US | **5** | 7 | 8 | 8 | — | 8 | 9 (12/14) |
+| FOUNDATION | **5** | **6** | 7 | **6** | — | 7 | 7 (11/15) |
+| FOR ALL MANKIND | **5** | 8 | 8 | 7 | — | 7 | 10 (12/12) |
+| EVIL | 8 | 8 | 8 | 7 | — | 7 | 10 (14/14) |
+| THE GOOD PLACE | 8 | 8 | 8 | 7 | — | 8 | 10 (16/16) |
+| THE FALL AND RISE OF REGGIE DINKINS | **5** | **5** | **6** | **6** | — | **6** | 10 (9/9) |
+| MARVEL CINEMATIC UNIVERSE | 8 | **4** | 7 | 7 | 7 | 7 | **1** (10/88) |
+| HALLOWEEN | 8 | **6** | **5** | 7 | 8 | 7 | 10 (18/18) |
+| HALLOWEEN (1978) | 8 | **5** | 7 | 7 | — | 7 | 7 (8/11) |
+| Halloween (2018) | **6** | **5** | **6** | 7 | — | 7 | **0** (0/17) |
+| HALLOWEEN III: SEASON OF THE WITCH | **6** | 8 | 7 | 7 | — | 7 | 10 (6/6) |
+| SUPERNATURAL | 7 | 8 | 7 | 7 | — | **6** | 10 (14/14) |
+| EUREKA | 7 | 8 | 8 | 7 | — | 8 | 10 (30/30) |
+| FRINGE | 8 | 9 | 8 | 8 | — | 8 | 10 (28/28) |
+| INVINCIBLE | 8 | 9 | 8 | 8 | **6** | 8 | 10 (34/34) |
+| HOUSE OF THE DRAGON | 8 | 8 | 8 | 7 | — | 8 | 10 (33/33) |
+| BLACK MONDAY | 7 | 8 | 8 | 8 | — | 7 | 10 (15/15) |
+| THE SECRET LIVES OF MORMON WIVES | **6** | 8 | 7 | **6** | — | 7 | 10 (10/10) |
+| Attack on Titan | 7 | **5** | 7 | 7 | **5** | 8 | **0** (0/25) |
+| Scrooged | 7 | **6** | 7 | 7 | — | 7 | **0** (0/13) |
+| Memento | 7 | **5** | 7 | 7 | — | 7 | **0** (0/11) |
+| Clue | 8 | **5** | 7 | 7 | — | 7 | 10 (16/16) |
+| Attack the Block | **5** | **6** | **5** | **6** | — | 7 | **0** (0/13) |
+| The Fifth Element | **6** | **5** | **6** | 7 | — | 7 | **0** (0/17) |
+| Warehouse 13 | 8 | **5** | 8 | 7 | 7 | 8 | **0** (0/19) |
+| Battlestar Galactica (1978) | **6** | **5** | 8 | 7 | **6** | 8 | **0** (0/19) |
+| Battlestar Galactica (2004) | **6** | **5** | 8 | 7 | **6** | 8 | **0** (0/29) |
+| Iron Man | 8 | 8 | 8 | 8 | — | 7 | **0** (0/14) |
+| The Avengers (2012) | 7 | 8 | 8 | 8 | — | 7 | **0** (0/15) |
+| Avengers: Infinity War | 8 | **5** | 8 | 8 | — | 7 | **0** (0/36) |
+| Marvel Screen Legacy | **6** | **4** | 7 | 7 | 7 | 7 | **0** (0/54) |
 
-**26 of 36** entries have at least one score below 7. A dash marks Watch Order as N/A. Ratings for announced or archive-limited titles apply to their declared scope.
+**28 of 36** entries have at least one score below 7. A dash marks Watch Order as N/A. Ratings for announced or archive-limited titles apply to their declared scope.
 
 ### Evidence for the first batches
 
@@ -101,3 +102,9 @@ Scores below are provisional and out of 10. A range indicates an area that needs
 - **TV crew**. Verify creators and showrunners at series level. Pilot episode-level writing and directing credits in Yellowjackets and Fringe, with the exact screen credit, a source, and a link to the credited episode.
 - **Film crew**. Add verified department leads for directing, writing, cinematography, editing, music, and production design. Start with self-contained films and their linked franchise archives.
 - **Profiles**. Add concise career bios and sourced Credits Lens cards for roles shared across eras, cross-catalog credits, and notable crew work. Apply Spoiler Guard to role names, cards, and destinations that reveal protected details.
+
+### Card field notes and missing values
+
+The card footer in the Warehouse 13 example uses `intelLabel` and `intelValue`. Clock Engine currently interpolates both directly in the carousel. All 19 Warehouse 13 cards omit both, including Myka, Artie, and Claudia. The separate **Field Notes** text area in an open dossier stores notes entered by the viewer.
+
+The audit counted 390 complete pairs across 759 card presentations, including variants. 17 archives have missing pairs and 13 have no complete pairs. First add a Clock Engine fallback that hides the intel row if either field is missing, blank, or a placeholder. Then add concise sourced in-universe pairs, starting with Warehouse 13, other zero-coverage archives, and the MCU. Check the carousel, dossier drawer, and variants at baseline and unlocked Spoiler Guard levels. Add validation for incomplete or placeholder pairs and report missing coverage during the rollout.
