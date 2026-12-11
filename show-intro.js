@@ -23,20 +23,126 @@
   }
 
   const img = dialog.querySelector('img');
-  const extras = document.createElement('div');
-  extras.className = 'lore-intro-extras';
-  dialog.querySelector('.lore-intro-actions').after(extras);
+  const overview = dialog.querySelector('.lore-intro-grid');
+  const panel = dialog.querySelector('.lore-intro-panel');
+  const tabs = [...panel.querySelectorAll('[role="tab"]')];
+  const panes = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  const triggers = [dialog.querySelector('[data-intro-lens]'), dialog.querySelector('[data-intro-seasons]')];
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const desktop = matchMedia('(min-width: 960px)');
+  const animation = { duration: 600, easing: 'cubic-bezier(.4, 0, .2, 1)' };
+  let panelAnimation;
+  let cardAnimation;
+  let activeTab = -1;
+  let panelTrigger;
+
+  function changeLayout(update) {
+    const first = overview.getBoundingClientRect();
+    cardAnimation?.cancel();
+    update();
+    if (motion.matches || !desktop.matches || !first.width) return;
+    const last = overview.getBoundingClientRect();
+    if (!last.width) return;
+    cardAnimation = overview.animate([
+      { transformOrigin: 'top left', transform: `translate(${first.left - last.left}px, ${first.top - last.top}px) scale(${first.width / last.width}, ${first.height / last.height})` },
+      { transformOrigin: 'top left', transform: 'none' }
+    ], animation);
+  }
+
+  function setTab(index) {
+    activeTab = index;
+    tabs.forEach((tab, i) => {
+      tab.setAttribute('aria-selected', String(i === index));
+      tab.tabIndex = i === index ? 0 : -1;
+      panes[i].hidden = i !== index;
+      triggers[i].setAttribute('aria-expanded', String(i === index));
+    });
+  }
+
+  function showPanel(index, trigger = triggers[index]) {
+    if (triggers[index].hidden) return;
+    const wasOpen = activeTab >= 0;
+    if (!wasOpen || triggers.includes(trigger)) panelTrigger = trigger;
+    setTab(index);
+    if (!wasOpen) {
+      panelAnimation?.cancel();
+      changeLayout(() => {
+        dialog.classList.add('has-title-panel');
+        panel.hidden = false;
+        panel.inert = false;
+      });
+      if (!motion.matches) panelAnimation = panel.animate([
+        { opacity: 0, transform: 'translateX(18px) scale(.97)' },
+        { opacity: 1, transform: 'none' }
+      ], animation);
+    }
+    tabs[index].focus({ preventScroll: desktop.matches });
+  }
+
+  function closePanel({ restoreFocus = true, immediate = false } = {}) {
+    if (activeTab < 0 && (panel.hidden || !immediate)) return;
+    panelAnimation?.cancel();
+    activeTab = -1;
+    triggers.forEach(trigger => trigger.setAttribute('aria-expanded', 'false'));
+    if (restoreFocus) panelTrigger?.focus({ preventScroll: true });
+    panel.inert = true;
+    const hide = () => {
+      const update = () => {
+        panel.hidden = true;
+        dialog.classList.remove('has-title-panel');
+        setTab(-1);
+      };
+      if (immediate) {
+        cardAnimation?.cancel();
+        update();
+      } else changeLayout(update);
+    };
+    if (immediate || motion.matches) {
+      hide();
+      return;
+    }
+    const closing = panel.animate([
+      { opacity: 1, transform: 'none' },
+      { opacity: 0, transform: 'translateX(18px) scale(.97)' }
+    ], { ...animation, fill: 'forwards' });
+    panelAnimation = closing;
+    closing.finished.then(() => {
+      if (panelAnimation !== closing) return;
+      hide();
+      closing.cancel();
+    }, () => {});
+  }
+
+  function togglePanel(index) {
+    if (activeTab === index) closePanel();
+    else showPanel(index);
+  }
+
+  triggers.forEach((trigger, index) => trigger.addEventListener('click', () => togglePanel(index)));
+  tabs.forEach((tab, index) => tab.addEventListener('click', () => showPanel(index, tab)));
+  panel.querySelector('[data-intro-panel-close]').addEventListener('click', () => closePanel());
+  panel.querySelector('[role="tablist"]').addEventListener('keydown', event => {
+    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+    const visible = tabs.map((tab, index) => tab.hidden ? -1 : index).filter(index => index >= 0);
+    if (!visible.length) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const step = event.key === 'ArrowLeft' ? -1 : 1;
+    const index = event.key === 'Home' ? visible[0] : event.key === 'End' ? visible.at(-1)
+      : visible[(visible.indexOf(activeTab) + step + visible.length) % visible.length];
+    showPanel(index, tabs[index]);
+  });
 
   function renderExtras(entry) {
-    extras.replaceChildren();
+    closePanel({ restoreFocus: false, immediate: true });
+    panes.forEach(pane => pane.replaceChildren());
     const spoilerLevel = window.LORE_HUB?.getCatalogSpoilerLevel(entry.id) ?? 1;
     const allows = (threshold = 1) => threshold <= spoilerLevel;
     const notes = (entry.overviewLens || []).filter(note => allows(note.minSeason));
+    triggers[0].hidden = tabs[0].hidden = !notes.length;
+    triggers[0].textContent = 'Catalog Lens (' + notes.length + ')';
+    triggers[1].hidden = tabs[1].hidden = !entry.seasons.some(season => season.overview);
     if (notes.length) {
-      const lens = document.createElement('details');
-      const summary = document.createElement('summary');
-      summary.textContent = 'Catalog Lens';
-      lens.append(summary);
       for (const note of notes) {
         const card = document.createElement('article');
         const title = document.createElement('h3');
@@ -55,11 +161,10 @@
             : note.season ? 'View episodes' : note.view === 'episodes' ? 'Open watch guide' : 'Explore archive');
           card.append(link);
         }
-        lens.append(card);
+        panes[0].append(card);
       }
-      extras.append(lens);
     }
-    if (!entry.seasons.some(season => season.overview)) return;
+    if (triggers[1].hidden) return;
     const rail = document.createElement('div');
     rail.className = 'lore-season-rail';
     rail.setAttribute('role', 'group');
@@ -137,7 +242,7 @@
       buttons[nextIndex].focus();
       select(entry.seasons[nextIndex]);
     };
-    extras.append(rail, panel);
+    panes[1].append(rail, panel);
     select([...entry.seasons].reverse().find(season => watchedCounts.get(season.season)) || entry.seasons[0]);
   }
   const heading = dialog.querySelector('h2');
@@ -356,12 +461,23 @@
   directory.addEventListener('click', startPreview, true);
   directory.addEventListener('keydown', startPreview, true);
   trailerButton.addEventListener('click', openOverviewTheater);
-  dialog.addEventListener('close', () => { if (!dialog.open) closeOverviewTheater(); });
+  dialog.addEventListener('close', () => {
+    if (!dialog.open) {
+      closeOverviewTheater();
+      closePanel({ restoreFocus: false, immediate: true });
+    }
+  });
   previous.addEventListener('click', () => step(-1));
   next.addEventListener('click', () => step(1));
   dialog.addEventListener('keydown', event => {
-    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
-    if (browse.hidden) return;
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.key.toLowerCase() === 'l' && !event.repeat && !triggers[0].hidden &&
+        !event.target.closest('input, textarea, select, [contenteditable="true"]')) {
+      event.preventDefault();
+      togglePanel(0);
+      return;
+    }
+    if (!['ArrowLeft', 'ArrowRight'].includes(event.key) || panel.contains(event.target) || browse.hidden) return;
     event.preventDefault();
     event.stopPropagation();
     step(event.key === 'ArrowLeft' ? -1 : 1);
@@ -369,6 +485,10 @@
   dialog.querySelector('[data-intro-back]').addEventListener('click', leavePreview);
   dialog.addEventListener('cancel', event => {
     event.preventDefault();
+    if (!panel.hidden) {
+      closePanel();
+      return;
+    }
     leavePreview();
   });
   dialog.querySelector('[data-intro-explore]').addEventListener('click', exploreArchive);

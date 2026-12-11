@@ -80,7 +80,7 @@ See [AGENTS.md](AGENTS.md) for the full authoring & multi-agent architecture gui
 
 ## Catalog and board controls
 
-- Open **Catalog Lens** from the title overview for viewing notes and links. All internal catalog titles include Catalog Lens notes.
+- Open **Catalog Lens** from the title overview for viewing notes and links, or press **L**. On TV titles, **Seasons** opens the same panel. **Esc** closes the panel before closing the overview. All internal catalog titles include Catalog Lens notes.
 - In TV catalog overviews, use the season carousel to open a synopsis, a season trailer where available, or the corresponding Episodes view. Episodes supports marking the eligible remainder of a season watched, marking selected episodes watched or unwatched, and Undo.
 - Use **Open Watch Order Board** in the Watch Guide or **Watch Order** on the dossier board. Drag the background to pan, scroll to zoom at the pointer, and drag cards directly to rearrange them. **Reset Layout** appears after a move. Use Left/Right or Home/End to navigate, **F** to focus or fit again, and Enter or double-click to open the details drawer. With the drawer open, click a card to switch details.
 - Hover, focus, or select a card to highlight its viewing path. The continuity legend highlights paths by color. The checkbox records one title, including out-of-order viewing. The double check records or clears progress through that title in its continuity. The board and guide share progress and support Undo.
