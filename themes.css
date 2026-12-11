@@ -1006,19 +1006,16 @@ html[data-theme="marvel-legacy"] {
 }
 
 #lore-studio-shortcut {
-  position: fixed;
-  inset: auto max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) auto;
-  z-index: 900;
   display: inline-flex;
   align-items: center;
-  gap: .5rem;
-  min-height: 2.75rem;
-  padding: .55rem .9rem;
-  border: 1px solid var(--accent-primary);
-  border-radius: 999px;
-  background: #101722;
-  color: #f8fafc;
-  box-shadow: 0 .4rem 1rem rgb(0 0 0 / 30%);
+  gap: .4rem;
+  border-color: var(--accent-primary);
+}
+
+.lore-tile-manage {
+  margin-inline-start: auto;
+  min-width: 2rem;
+  font-size: 1rem;
 }
 
 #lore-studio-shortcut [data-studio-count] {

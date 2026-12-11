@@ -25,6 +25,7 @@
     clearInterval(studioTimer);
     studioRole = role;
     shortcut.hidden = !role;
+    window.LORE_HUB.setCatalogItemAction?.(role ? buildCatalogAction : undefined);
     contextButtons.forEach(refresh => refresh());
     jobCount.hidden = true;
     if (!role) return;
@@ -33,15 +34,37 @@
       try {
         const response = await request("/api/admin/jobs?count=1");
         if (!response.ok || studioRole !== role) return;
-        const { active } = await response.json();
-        jobCount.textContent = String(active);
-        jobCount.hidden = !Number.isInteger(active) || active < 1;
+        const { active, review = 0 } = await response.json();
+        const count = active + review;
+        jobCount.textContent = String(count);
+        jobCount.hidden = !Number.isInteger(count) || count < 1;
       } catch {
         jobCount.hidden = true;
       }
     };
     check();
     studioTimer = setInterval(check, 20000);
+  }
+
+  function buildCatalogAction(item) {
+    if (item.isExternal) return;
+    const control = document.createElement("button");
+    control.type = "button";
+    control.className = "util-btn lore-tile-manage";
+    control.textContent = "⋯";
+    control.title = "Manage catalog item";
+    control.setAttribute("aria-label", "Manage catalog item: " + item.title);
+    control.onclick = async () => {
+      if (!studioRole) return;
+      try {
+        await loadStudio();
+        if (studioRole) window.LoreStudio.manageArchive(studioRole, item.id, item, control);
+      } catch {
+        status.textContent = "Could not open AI Studio. Try again.";
+        dialog.showModal();
+      }
+    };
+    return control;
   }
 
   function loadStudio() {
@@ -264,7 +287,7 @@
 
   window.LORE_READY.then(() => {
     installStudioAction("ch-m-share", "Research & edit", true);
-    installStudioAction("ch-share-show", "Manage archive", false);
+    document.getElementById("ch-open-about")?.before(shortcut);
     document.getElementById("ch-open-about")?.before(button);
     button.hidden = false;
     refresh();
