@@ -354,4 +354,17 @@ window.LORE_CATALOG = [
     tags: ["alien invasion", "south london", "action", "archive"],
     isExternal: false,
   },
+  {
+    id: "the-fifth-element",
+    medium: "film",
+    title: "The Fifth Element",
+    subtitle: "The Race for the Elemental Stones",
+    overviewSynopsis: "A fugitive falls into a New York cab and pulls its driver into a race to recover four ancient stones. A priest believes they can stop a dark sphere approaching Earth, if the stones reach the temple before it does.",
+    coverImage: "images/the-fifth-element/cover.jpg",
+    coverPos: "center 40%",
+    trailerUrl: "https://www.youtube.com/watch?v=5Sg2RkdkSvk",
+    folders: ["sci-fi"],
+    tags: ["sci-fi", "space-opera", "future", "archive"],
+    isExternal: false,
+  },
 ];

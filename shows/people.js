@@ -3753,4 +3753,121 @@ window.LORE_PEOPLE = [
       "Writer"
     ]
   },
+  {
+    "id": "bruce-willis",
+    "name": "Bruce Willis",
+    "bio": "Bruce Willis appears as Korben Dallas in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/bruce-willis.jpg"
+  },
+  {
+    "id": "milla-jovovich",
+    "name": "Milla Jovovich",
+    "bio": "Milla Jovovich appears as Leeloo in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/milla-jovovich.jpg"
+  },
+  {
+    "id": "ian-holm",
+    "name": "Ian Holm",
+    "bio": "Ian Holm appears as Vito Cornelius in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ian-holm.jpg"
+  },
+  {
+    "id": "chris-tucker",
+    "name": "Chris Tucker",
+    "bio": "Chris Tucker appears as Ruby Rhod in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/chris-tucker.jpg"
+  },
+  {
+    "id": "gary-oldman",
+    "name": "Gary Oldman",
+    "bio": "Gary Oldman appears as Jean-Baptiste Emanuel Zorg in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/gary-oldman.jpg"
+  },
+  {
+    "id": "maiwenn",
+    "name": "Maïwenn",
+    "bio": "Maïwenn appears as Diva Plavalaguna in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/maiwenn.jpg"
+  },
+  {
+    "id": "charlie-creed-miles",
+    "name": "Charlie Creed-Miles",
+    "bio": "Charlie Creed-Miles appears as David in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/charlie-creed-miles.jpg"
+  },
+  {
+    "id": "brion-james",
+    "name": "Brion James",
+    "bio": "Brion James appears as General Munro in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/brion-james.jpg"
+  },
+  {
+    "id": "tommy-lister-jr",
+    "name": "Tommy Lister Jr.",
+    "bio": "Tommy Lister Jr. appears as President Lindberg in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tommy-lister-jr.jpg"
+  },
+  {
+    "id": "john-bluthal",
+    "name": "John Bluthal",
+    "bio": "John Bluthal appears as Professor Pacoli in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/john-bluthal.jpg"
+  },
+  {
+    "id": "luke-perry",
+    "name": "Luke Perry",
+    "bio": "Luke Perry appears as Billy in The Fifth Element.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/luke-perry.jpg"
+  },
+  {
+    "id": "luc-besson",
+    "name": "Luc Besson",
+    "bio": "Luc Besson is credited on The Fifth Element.",
+    "roles": [
+      "Director and writer"
+    ],
+    "image": "images/people/luc-besson.jpg"
+  },
+  {
+    "id": "robert-mark-kamen",
+    "name": "Robert Mark Kamen",
+    "bio": "Robert Mark Kamen is credited on The Fifth Element.",
+    "roles": [
+      "Writer"
+    ],
+    "image": "images/people/robert-mark-kamen.jpg"
+  },
 ];

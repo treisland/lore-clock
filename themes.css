@@ -759,3 +759,13 @@ html[data-theme="hall-2018"] {
   --accent-gold: #f2bb72;
   --accent-gold-glow: rgba(242, 187, 114, 0.35);
 }
+
+html[data-theme="fifth-element"] {
+  --bg-void: #0b101b;
+  --accent-red: #ec544d;
+  --accent-red-glow: rgba(236, 84, 77, 0.35);
+  --accent-primary: #ff9852;
+  --accent-primary-glow: rgba(255, 152, 82, 0.4);
+  --accent-gold: #f3cc86;
+  --accent-gold-glow: rgba(243, 204, 134, 0.35);
+}
