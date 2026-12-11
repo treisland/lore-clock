@@ -35,6 +35,7 @@ const ASSETS = [
   "./shows/memento.js",
   "./shows/clue.js",
   "./shows/attack-the-block.js",
+  "./shows/halloween-2018.js",
   "./shows/registry.js",
 ];
 

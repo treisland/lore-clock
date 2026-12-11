@@ -3655,4 +3655,102 @@ window.LORE_PEOPLE = [
     "bio": "Yuki Kaji is credited as Eren Yeager in Attack on Titan."
   },
 
+  {
+    "id": "james-jude-courtney",
+    "name": "James Jude Courtney",
+    "bio": "James Jude Courtney appears as Michael Myers in Halloween (2018).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/james-jude-courtney.jpg"
+  },
+  {
+    "id": "will-patton",
+    "name": "Will Patton",
+    "bio": "Will Patton appears as Frank Hawkins in Halloween (2018).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/will-patton.jpg"
+  },
+  {
+    "id": "haluk-bilginer",
+    "name": "Haluk Bilginer",
+    "bio": "Haluk Bilginer appears as Dr. Ranbir Sartain in Halloween (2018).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/haluk-bilginer.jpg"
+  },
+  {
+    "id": "toby-huss",
+    "name": "Toby Huss",
+    "bio": "Toby Huss appears as Ray Nelson in Halloween (2018).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/toby-huss.jpg"
+  },
+  {
+    "id": "jefferson-hall",
+    "name": "Jefferson Hall",
+    "bio": "Jefferson Hall appears as Aaron Korey in Halloween (2018).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jefferson-hall.jpg"
+  },
+  {
+    "id": "rhian-rees",
+    "name": "Rhian Rees",
+    "bio": "Rhian Rees appears as Dana Haines in Halloween (2018).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/rhian-rees.jpg"
+  },
+  {
+    "id": "virginia-gardner",
+    "name": "Virginia Gardner",
+    "bio": "Virginia Gardner appears as Vicky in Halloween (2018).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/virginia-gardner.jpg"
+  },
+  {
+    "id": "jibrail-nantambu",
+    "name": "Jibrail Nantambu",
+    "bio": "Jibrail Nantambu appears as Julian in Halloween (2018).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jibrail-nantambu.jpg"
+  },
+  {
+    "id": "dylan-arnold",
+    "name": "Dylan Arnold",
+    "bio": "Dylan Arnold appears as Cameron Elam in Halloween (2018).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/dylan-arnold.jpg"
+  },
+  {
+    "id": "drew-scheid",
+    "name": "Drew Scheid",
+    "bio": "Drew Scheid appears as Oscar in Halloween (2018).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/drew-scheid.jpg"
+  },
+  {
+    "id": "jeff-fradley",
+    "name": "Jeff Fradley",
+    "bio": "Jeff Fradley is credited as a writer on Halloween (2018).",
+    "roles": [
+      "Writer"
+    ]
+  },
 ];
