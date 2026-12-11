@@ -484,7 +484,8 @@ html:has(.lore-show-intro[open]) {
 }
 
 .lore-show-intro[open] {
-  animation: lore-intro-enter 200ms ease-out both;
+  animation: lore-intro-enter 200ms ease-out;
+  transition: opacity 360ms ease, transform 360ms cubic-bezier(.2, .7, .25, 1);
 }
 
 .lore-show-intro::backdrop {
@@ -587,55 +588,36 @@ html:has(.lore-show-intro[open]) {
   margin-top: 1rem;
 }
 .lore-intro-actions button { min-height: 44px; }
-.lore-intro-trailer-link { color: #d8e7ff; font-size: .875rem; }
-.lore-intro-actions [hidden], .lore-intro-trailer[hidden] { display: none; }
+.lore-intro-actions [hidden] { display: none; }
 
-.lore-intro-trailer {
-  display: grid;
-  align-content: center;
+.lore-show-intro.is-behind-theater {
+  opacity: .55;
+  transform: translateX(-2.5rem) scale(.97);
+}
+
+.lore-theater-bridge {
+  position: fixed;
+  inset: 0;
   width: 100%;
   height: 100%;
-  padding: .75rem;
-  animation: lore-intro-trailer-enter 600ms cubic-bezier(.2, .7, .25, 1) both;
-}
-.lore-intro-trailer iframe {
-  display: block;
-  width: 100%;
-  min-height: 200px;
-  aspect-ratio: 16 / 9;
-  border: 0;
-  background: #060914;
-}
-
-@media (min-width: 641px) {
-  .lore-show-intro.is-trailer .lore-intro-grid {
-    grid-template-columns: minmax(200px, 56%) minmax(0, 1fr);
-  }
-}
-
-@media (min-width: 641px) and (prefers-reduced-motion: no-preference) {
-  .lore-show-intro:is(.is-trailer, .is-trailer-exiting) .lore-intro-grid {
-    transition: grid-template-columns 600ms cubic-bezier(.2, .7, .25, 1);
-  }
-}
-
-.lore-intro-trailer.is-leaving {
-  position: absolute;
-  inset: 0;
+  max-width: none;
+  max-height: none;
+  margin: 0;
   padding: 0;
-  pointer-events: none;
-  background: #060914;
-  animation: lore-intro-trailer-exit 600ms cubic-bezier(.2, .7, .25, 1) both;
+  border: 0;
+  background: transparent;
+  color: inherit;
 }
 
-@keyframes lore-intro-trailer-enter {
-  from { opacity: 0; transform: translateX(-2rem); }
+.lore-theater-bridge::backdrop { background: rgba(5, 8, 16, .34); }
+.lore-theater-bridge > .theater-backdrop { background: transparent; backdrop-filter: none; }
+.lore-theater-bridge[open] .theater-modal-card {
+  animation: lore-theater-enter 320ms cubic-bezier(.2, .7, .25, 1);
+}
+
+@keyframes lore-theater-enter {
+  from { opacity: 0; transform: translateX(1.5rem); }
   to { opacity: 1; transform: translateX(0); }
-}
-
-@keyframes lore-intro-trailer-exit {
-  from { opacity: .68; transform: translateX(0); }
-  to { opacity: 0; transform: translateX(-2rem); }
 }
 
 @keyframes lore-intro-enter {
@@ -649,5 +631,7 @@ html:has(.lore-show-intro[open]) {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .lore-show-intro[open], .lore-intro-trailer, .lore-intro-trailer.is-leaving { animation: none; }
+  .lore-show-intro[open], .lore-theater-bridge[open] .theater-modal-card { animation: none; }
+  .lore-show-intro[open] { transition: none; }
+  .lore-show-intro.is-behind-theater { transform: none; }
 }

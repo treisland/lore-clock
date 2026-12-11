@@ -7,27 +7,6 @@
   const directory = document.getElementById('ch-home-body');
   if (!dialog?.showModal || !directory) return;
 
-  function youtubeId(value) {
-    if (typeof value !== 'string') return null;
-    const idPattern = /^[A-Za-z0-9_-]{11}$/;
-    if (idPattern.test(value)) return value;
-    try {
-      const url = new URL(value);
-      if (url.protocol !== 'https:') return null;
-      const host = url.hostname;
-      const path = url.pathname.split('/').filter(Boolean);
-      let id;
-      if (host === 'youtu.be') id = path[0];
-      else if (['youtube.com', 'www.youtube.com', 'm.youtube.com', 'www.youtube-nocookie.com'].includes(host)) {
-        id = url.pathname === '/watch' ? url.searchParams.get('v') :
-          (['embed', 'shorts'].includes(path[0]) ? path[1] : null);
-      }
-      return id && idPattern.test(id) ? id : null;
-    } catch {
-      return null;
-    }
-  }
-
   const byTitle = new Map();
   const byId = new Map();
   for (const entry of window.LORE_CATALOG || []) {
@@ -35,7 +14,6 @@
     if (entry.isExternal || !show || !(entry.overviewSynopsis || show.synopsis)) continue;
     const data = {
       ...entry,
-      videoId: [entry.trailerUrl, entry.trailerId, show.trailerUrl, show.trailerId].map(youtubeId).find(Boolean),
       synopsis: entry.overviewSynopsis || show.synopsis,
       scope: [show.archiveStats?.seasons, show.archiveStats?.episodes].filter(Boolean).join(' · ')
     };
@@ -45,9 +23,7 @@
 
   const img = dialog.querySelector('img');
   const heading = dialog.querySelector('h2');
-  const trailerStage = dialog.querySelector('#lore-intro-trailer');
   const trailerButton = dialog.querySelector('[data-intro-trailer]');
-  const trailerLink = dialog.querySelector('.lore-intro-trailer-link');
   const synopsis = dialog.querySelector('.lore-intro-synopsis');
   const scope = dialog.querySelector('.lore-intro-scope');
   const kicker = dialog.querySelector('.lore-intro-kicker');
@@ -55,6 +31,18 @@
   const position = dialog.querySelector('.lore-intro-position');
   const previous = browse.querySelector('[data-intro-previous]');
   const next = browse.querySelector('[data-intro-next]');
+  const theater = document.getElementById('ch-theater-modal');
+  const theaterClose = document.getElementById('ch-theater-close');
+  const theaterBridge = document.createElement('dialog');
+  theaterBridge.className = 'lore-theater-bridge';
+  theaterBridge.setAttribute('aria-labelledby', 'ch-theater-title');
+  const theaterSlot = document.createComment('Clock Hub theater original position');
+  const theaterAria = ['role', 'aria-modal', 'aria-label'].map(name => [name, theater?.getAttribute(name)]);
+  if (theater && theaterClose) {
+    theater.before(theaterSlot);
+    theater.after(theaterBridge);
+  }
+
   const controls = '.show-tile-cover, .show-tile-open';
   const homeVisible = () => !document.getElementById('ch-hub-home').classList.contains('hidden');
   const allTiles = () => Array.from(directory.querySelectorAll('.show-tile'));
@@ -106,60 +94,64 @@
       window.scrollTo({ top: saved.scroll, behavior: 'instant' });
     });
   }
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let trailerExitTimer;
-  function finishTrailerExit() {
-    window.clearTimeout(trailerExitTimer);
-    trailerStage.classList.remove('is-leaving');
-    dialog.classList.remove('is-trailer-exiting');
-    trailerStage.hidden = true;
+  function catalogTrailer(id) {
+    return tilesFor(id).find(tile => tile.querySelector('.show-tile-trailer'))
+      ?.querySelector('.show-tile-trailer');
   }
-  function stopTrailer(slideOut = false) {
-    const playExit = slideOut && dialog.classList.contains('is-trailer') && !reduceMotion.matches;
-    finishTrailerExit();
-    // Remove the frame immediately. Only the empty player surface animates out;
-    // playback must not continue while the poster comes back.
-    trailerStage.replaceChildren();
-    trailerLink.hidden = true;
-    trailerLink.removeAttribute('href');
-    dialog.classList.remove('is-trailer');
-    img.hidden = !current?.coverImage;
-    trailerButton.textContent = 'Watch trailer';
-    trailerButton.setAttribute('aria-expanded', 'false');
-    if (playExit) {
-      trailerStage.classList.add('is-leaving');
-      dialog.classList.add('is-trailer-exiting');
-      trailerStage.hidden = false;
-      trailerExitTimer = window.setTimeout(finishTrailerExit, 650);
+  function returnFromTheater(restoreFocus = true) {
+    if (!theaterBridge.open) return;
+    theaterBridge.close();
+    theaterSlot.after(theater);
+    for (const [name, value] of theaterAria) {
+      if (value !== null) theater.setAttribute(name, value);
     }
+    dialog.classList.remove('is-behind-theater');
+    trailerButton.setAttribute('aria-expanded', 'false');
+    if (restoreFocus && dialog.open) trailerButton.focus({ preventScroll: true });
   }
-  function toggleTrailer() {
-    if (!current?.videoId) return;
-    if (dialog.classList.contains('is-trailer')) {
-      stopTrailer(true);
+  function closeOverviewTheater() {
+    if (!theaterBridge.open) return;
+    theaterClose.click(); // Clock Hub clears the existing player immediately.
+    returnFromTheater(false);
+  }
+  function openOverviewTheater() {
+    const source = catalogTrailer(current?.id);
+    if (!source || !theaterClose || !theater || theaterBridge.open || !theater.classList.contains('hidden')) return;
+    // Native dialogs are above ordinary page overlays. Temporarily move the
+    // existing theater into a top-layer host, before Clock Hub loads its iframe.
+    // The catalog button still supplies the title and player behavior.
+    for (const [name] of theaterAria) theater.removeAttribute(name);
+    theaterBridge.append(theater);
+    theaterBridge.showModal();
+    dialog.classList.add('is-behind-theater');
+    trailerButton.setAttribute('aria-expanded', 'true');
+    source.click();
+    if (theater.classList.contains('hidden')) {
+      returnFromTheater();
       return;
     }
-    finishTrailerExit();
-    const videoId = current.videoId;
-    const iframe = document.createElement('iframe');
-    iframe.title = `${current.title} trailer player`;
-    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    iframe.allowFullscreen = true;
-    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-    iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&playsinline=1&rel=0`;
-    trailerLink.href = `https://www.youtube.com/watch?v=${videoId}`;
-    trailerLink.hidden = false;
-    trailerStage.replaceChildren(iframe);
-    trailerStage.hidden = false;
-    img.hidden = true;
-    dialog.classList.add('is-trailer');
-    trailerButton.textContent = 'Back to poster';
-    trailerButton.setAttribute('aria-expanded', 'true');
+    theaterClose.focus({ preventScroll: true });
   }
+  if (theater && theaterClose) {
+    new MutationObserver(() => {
+      if (theaterBridge.open && theater.classList.contains('hidden')) returnFromTheater();
+    }).observe(theater, { attributes: true, attributeFilter: ['class'] });
+    theaterBridge.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      // Consume Escape at the top layer so the underlying overview stays open.
+      event.preventDefault();
+      event.stopPropagation();
+      theaterClose.click();
+    });
+    theaterBridge.addEventListener('cancel', event => {
+      event.preventDefault();
+      theaterClose.click();
+    });
+  }
+
   function render(entry) {
     current = entry;
-    stopTrailer();
-    trailerButton.hidden = !entry.videoId;
+    trailerButton.hidden = !theater || !theaterClose || !catalogTrailer(entry.id);
     img.style.setProperty('--lore-overview-cover-position', entry.coverPos || 'center 18%');
     if (entry.coverImage) {
       img.src = entry.coverImage;
@@ -211,7 +203,7 @@
   }
   function finishPreview() {
     const selected = current;
-    stopTrailer();
+    closeOverviewTheater();
     dialog.close();
     if (!exploring || !selected || !homeVisible()) {
       exploring = false;
@@ -242,11 +234,8 @@
 
   directory.addEventListener('click', startPreview, true);
   directory.addEventListener('keydown', startPreview, true);
-  trailerButton.addEventListener('click', toggleTrailer);
-  dialog.addEventListener('close', () => { if (!dialog.open) stopTrailer(); });
-  trailerStage.addEventListener('animationend', event => {
-    if (event.target === trailerStage && event.animationName === 'lore-intro-trailer-exit') finishTrailerExit();
-  });
+  trailerButton.addEventListener('click', openOverviewTheater);
+  dialog.addEventListener('close', () => { if (!dialog.open) closeOverviewTheater(); });
   previous.addEventListener('click', () => step(-1));
   next.addEventListener('click', () => step(1));
   dialog.addEventListener('keydown', event => {
