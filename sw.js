@@ -40,6 +40,10 @@ const ASSETS = [
   "./shows/warehouse-13.js",
   "./shows/battlestar-galactica-1978.js",
   "./shows/battlestar-galactica-2004.js",
+  "./shows/iron-man.js",
+  "./shows/the-avengers-2012.js",
+  "./shows/avengers-infinity-war.js",
+  "./shows/marvel-legacy.js",
   "./shows/registry.js",
 ];
 

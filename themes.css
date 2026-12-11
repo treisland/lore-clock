@@ -799,3 +799,13 @@ html[data-theme="galactica-fleet"] {
   --accent-gold: #edbc69;
   --accent-gold-glow: rgba(237, 188, 105, .35);
 }
+
+html[data-theme="marvel-legacy"] {
+  --bg-void: #070b12;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.55);
+  --accent-primary: #10b981;
+  --accent-primary-glow: rgba(16, 185, 129, 0.45);
+  --accent-gold: #f59e0b;
+  --accent-gold-glow: rgba(245, 158, 11, 0.42);
+}
