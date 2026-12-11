@@ -13,7 +13,7 @@ Baseline is Lore-Clock v2.7.0 and Clock Engine v1.19.0. The catalog audit covers
 | Sourced Credits Lens content | 6 cards across 4 people |
 | Watch Order Board data | 4 archives with structured guides |
 
-Use the original six dimensions plus the card field note. A **7** is the threshold for sufficient coverage and evidence. Scores below 7 identify the next work. A **9–10** requires broad coverage, verified factual claims, and user-flow checks. A **5–6** represents a usable but incomplete surface or an identified gap. A **1–4** represents missing or misleading information. **N/A** is reserved for entries without a meaningful viewing sequence beyond their normal episodes or single-film presentation.
+Use the original six dimensions plus the Card Intel. A **7** is the threshold for sufficient coverage and evidence. Scores below 7 identify the next work. A **9–10** requires broad coverage, verified factual claims, and user-flow checks. A **5–6** represents a usable but incomplete surface or an identified gap. A **1–4** represents missing or misleading information. **N/A** is reserved for entries without a meaningful viewing sequence beyond their normal episodes or single-film presentation.
 
 The baseline ratings are triage estimates from shipped data and targeted inspection. Check authoritative sources and confirm in the running app before raising a rating. An ordered field or populated spoiler threshold establishes that a field exists. Accuracy requires checking what the viewer sees.
 
