@@ -22,7 +22,7 @@ window.LORE_SHOWS.supernatural = {
   "subtitle": "Seasons 1–2 Archive & Winchester Case Files",
   "synopsis": "When their father vanishes, Sam and Dean Winchester pick up his trail across the American backroads. Local legends become active cases, and the brothers have to decide which clues to trust and what they owe the family that trained them to hunt.",
   "coverImage": "images/supernatural/cover.jpg",
-  "coverPos": "center 27%",
+  "coverPos": "center 12%",
   "tags": [
     "mystery",
     "horror",
@@ -1152,6 +1152,11 @@ window.LORE_SHOWS.supernatural = {
         "personId": "jensen-ackles",
         "character": "Dean Winchester",
         "dossierId": "dean-winchester"
+      },
+      {
+        "personId": "jeffrey-dean-morgan",
+        "character": "John Winchester",
+        "dossierId": "john-winchester"
       }
     ]
   }

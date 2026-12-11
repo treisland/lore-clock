@@ -190,7 +190,7 @@ window.LORE_CATALOG = [
     title: "SUPERNATURAL",
     subtitle: "Seasons 1–2 Archive & Winchester Case Files",
     coverImage: "images/supernatural/cover.jpg",
-    coverPos: "center 27%",
+    coverPos: "center 12%",
     folders: ["mystery","horror"],
     tags: ["horror", "mystery", "hunters", "road trip", "archive"],
     isExternal: false,

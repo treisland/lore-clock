@@ -1787,4 +1787,13 @@ window.LORE_PEOPLE = [
       "Cast"
     ]
   },
+  {
+    "id": "jeffrey-dean-morgan",
+    "name": "Jeffrey Dean Morgan",
+    "image": "images/people/jeffrey-dean-morgan.jpg",
+    "bio": "Jeffrey Dean Morgan portrays John Winchester in Supernatural.",
+    "roles": [
+      "Cast"
+    ]
+  },
 ];
