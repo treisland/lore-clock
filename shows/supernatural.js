@@ -7,19 +7,19 @@ window.LORE_SHOWS.supernatural = {
   "mode": "archive",
   "archiveStats": {
     "status": "CASEBOOK",
-    "span": "2005–2007",
-    "seasons": "SEASONS 1–2",
-    "episodes": "44 EPISODES",
+    "span": "2005–2008",
+    "seasons": "SEASONS 1–3",
+    "episodes": "60 EPISODES",
     "network": "THE WB / THE CW"
   },
   "title": "SUPERNATURAL",
   "titleLeft": "SUPER",
   "titleRight": "NATURAL",
   "badge": "WINCHESTER CASE FILES",
-  "archiveLabel": "WINCHESTER FIELD JOURNAL // SEASONS 1–2",
-  "statusPill": "CASEBOOK OPEN // TWO SEASONS",
-  "eyebrow": "AMERICAN BACKROADS // 2005–2007",
-  "subtitle": "Seasons 1–2 Archive & Winchester Case Files",
+  "archiveLabel": "WINCHESTER FIELD JOURNAL // SEASONS 1–3",
+  "statusPill": "CASEBOOK OPEN // THREE SEASONS",
+  "eyebrow": "AMERICAN BACKROADS // 2005–2008",
+  "subtitle": "Seasons 1–3 Archive & Winchester Case Files",
   "synopsis": "When their father vanishes, Sam and Dean Winchester pick up his trail across the American backroads. Local legends become active cases, and the brothers have to decide which clues to trust and what they owe the family that trained them to hunt.",
   "coverImage": "images/supernatural/cover.jpg",
   "coverPos": "center 12%",
@@ -615,6 +615,156 @@ window.LORE_SHOWS.supernatural = {
           "minSeason": 2
         }
       ]
+    },
+    {
+      "id": "ruby",
+      "title": "RUBY",
+      "type": "hunter",
+      "subtitle": "Uneasy Ally // Unverified Motives",
+      "accent": "crimson",
+      "summary": "A demon offers Sam information and help that other hunters would refuse on principle.",
+      "briefing": "Ruby seems to understand the threats the brothers are facing. Sam weighs the value of her help against the risk of relying on someone whose motives he cannot verify.",
+      "connections": [
+        "sam-winchester",
+        "dean-winchester"
+      ],
+      "iconKey": "badge",
+      "categoryLabel": "HUNTERS & ALLIES",
+      "era": "THE THIRD CASEBOOK",
+      "status": "ON FILE",
+      "minSeason": 3,
+      "timelineDate": "SEASON 3",
+      "chronologyOrder": 12,
+      "intelLabel": "FIELD NOTE",
+      "intelValue": "Evaluate the source, not just the lead",
+      "appearances": [
+        "Season 3"
+      ],
+      "image": "images/supernatural/ruby.jpg",
+      "imagePos": "center 12%",
+      "lens": [
+        {
+          "label": "CONTACT",
+          "title": "Unexpected help",
+          "value": "Ruby steps into the hunters’ orbit when several hostile forces are already in motion.",
+          "accent": "crimson",
+          "minSeason": 3
+        },
+        {
+          "label": "TRUST",
+          "title": "An open question",
+          "value": "What Ruby knows and why she chooses to share it are separate questions.",
+          "accent": "crimson",
+          "minSeason": 3
+        },
+        {
+          "label": "CASEWORK",
+          "title": "A contested lead",
+          "value": "Sam and Dean do not always agree on the risk of acting on Ruby’s advice.",
+          "accent": "crimson",
+          "minSeason": 3
+        }
+      ]
+    },
+    {
+      "id": "bela-talbot",
+      "title": "BELA TALBOT",
+      "type": "hunter",
+      "subtitle": "Relic Broker // Rival Operator",
+      "accent": "gold",
+      "summary": "Bela acquires unusual objects for clients and rarely shares what she stands to gain.",
+      "briefing": "She and the Winchesters pursue some of the same relics for very different reasons. They can cooperate when their interests align, but the agreement may not last past the job.",
+      "connections": [
+        "sam-winchester",
+        "dean-winchester"
+      ],
+      "iconKey": "badge",
+      "categoryLabel": "HUNTERS & ALLIES",
+      "era": "THE THIRD CASEBOOK",
+      "status": "ON FILE",
+      "minSeason": 3,
+      "timelineDate": "SEASON 3",
+      "chronologyOrder": 13,
+      "intelLabel": "FIELD NOTE",
+      "intelValue": "Check who benefits from the exchange",
+      "appearances": [
+        "Season 3"
+      ],
+      "image": "images/supernatural/bela-talbot.jpg",
+      "imagePos": "center 12%",
+      "lens": [
+        {
+          "label": "TRADE",
+          "title": "A commercial interest",
+          "value": "Bela treats supernatural artifacts as valuable inventory, not just evidence.",
+          "accent": "gold",
+          "minSeason": 3
+        },
+        {
+          "label": "CONTACT",
+          "title": "A rival with leverage",
+          "value": "Her information can be useful even when she is not forthcoming about how she got it.",
+          "accent": "gold",
+          "minSeason": 3
+        },
+        {
+          "label": "CASEWORK",
+          "title": "Shared objectives",
+          "value": "Cases involving rare objects sometimes force her and the brothers to work together.",
+          "accent": "gold",
+          "minSeason": 3
+        }
+      ]
+    },
+    {
+      "id": "ghostfacers",
+      "title": "GHOSTFACERS",
+      "type": "case",
+      "subtitle": "Field Crew // Found Footage",
+      "accent": "emerald",
+      "summary": "A crew of self-styled paranormal investigators tries to document an allegedly haunted house.",
+      "briefing": "Their cameras record a parallel account of the investigation. The footage shows why keeping track of who saw what matters when nobody has the whole story.",
+      "connections": [
+        "sam-winchester",
+        "dean-winchester"
+      ],
+      "iconKey": "case",
+      "categoryLabel": "CASE FILES",
+      "era": "THE THIRD CASEBOOK",
+      "status": "ON FILE",
+      "minSeason": 3,
+      "timelineDate": "SEASON 3",
+      "chronologyOrder": 14,
+      "intelLabel": "FIELD NOTE",
+      "intelValue": "Separate footage from interpretation",
+      "appearances": [
+        "Season 3"
+      ],
+      "image": "images/supernatural/ghostfacers.jpg",
+      "imagePos": "center center",
+      "lens": [
+        {
+          "label": "CREW",
+          "title": "An independent team",
+          "value": "The crew arrives with its own plan and little knowledge of the brothers’ investigation.",
+          "accent": "emerald",
+          "minSeason": 3
+        },
+        {
+          "label": "EVIDENCE",
+          "title": "Witnesses with cameras",
+          "value": "Multiple recordings give different views of the same event.",
+          "accent": "emerald",
+          "minSeason": 3
+        },
+        {
+          "label": "FIELD NOTES",
+          "title": "Competing priorities",
+          "value": "Getting a usable recording and getting everyone out safely do not always point to the same decision.",
+          "accent": "emerald",
+          "minSeason": 3
+        }
+      ]
     }
   ],
   "seasons": [
@@ -1136,6 +1286,205 @@ window.LORE_SHOWS.supernatural = {
           "airdate": "2007-05-17"
         }
       ]
+    },
+    {
+      "season": 3,
+      "title": "SEASON 3",
+      "year": "2007–2008",
+      "minSeason": 3,
+      "summary": "As new threats scatter across the backroads, Sam and Dean follow a wider trail of cases while trying to buy more time. A broker and an unlikely source both offer help on terms the brothers are reluctant to accept.",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "The Magnificent Seven",
+          "airdate": "2007-10-04",
+          "minSeason": 3,
+          "summary": "An outbreak of strange deaths brings several hunters together to investigate what escaped the Devil’s Gate.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "ruby",
+            "bobby-singer"
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "The Kids Are Alright",
+          "airdate": "2007-10-11",
+          "minSeason": 3,
+          "summary": "Dean stops to see an old friend while a cluster of frightening incidents points the brothers toward a group of children.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "ruby"
+          ]
+        },
+        {
+          "episode": 3,
+          "title": "Bad Day at Black Rock",
+          "airdate": "2007-10-18",
+          "minSeason": 3,
+          "summary": "A stolen rabbit’s foot leaves its owner with uncanny luck, and losing it turns out to be worse than finding it.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "bela-talbot"
+          ]
+        },
+        {
+          "episode": 4,
+          "title": "Sin City",
+          "airdate": "2007-10-25",
+          "minSeason": 3,
+          "summary": "The brothers investigate a town where unsettling changes in behavior have become an everyday occurrence.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester"
+          ]
+        },
+        {
+          "episode": 5,
+          "title": "Bedtime Stories",
+          "airdate": "2007-11-01",
+          "minSeason": 3,
+          "summary": "A series of attacks follows the pattern of old fairy tales, but the details keep putting the investigators off the trail.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester"
+          ]
+        },
+        {
+          "episode": 6,
+          "title": "Red Sky at Morning",
+          "airdate": "2007-11-08",
+          "minSeason": 3,
+          "summary": "A ghost ship appears to people shortly before their deaths, and the brothers have to work with a rival to trace the sightings.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "bela-talbot"
+          ]
+        },
+        {
+          "episode": 7,
+          "title": "Fresh Blood",
+          "airdate": "2007-11-15",
+          "minSeason": 3,
+          "summary": "An encounter with a vampire draws a hostile hunter back into the brothers’ path.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "bela-talbot"
+          ]
+        },
+        {
+          "episode": 8,
+          "title": "A Very Supernatural Christmas",
+          "airdate": "2007-12-13",
+          "minSeason": 3,
+          "summary": "A holiday case has the Winchesters revisiting their own traditions as they investigate a string of disappearances.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester"
+          ]
+        },
+        {
+          "episode": 9,
+          "title": "Malleus Maleficarum",
+          "airdate": "2008-01-31",
+          "minSeason": 3,
+          "summary": "A suspicious death leads to a coven, and Ruby has her own reasons for taking an interest in the case.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "ruby"
+          ]
+        },
+        {
+          "episode": 10,
+          "title": "Dream a Little Dream of Me",
+          "airdate": "2008-02-07",
+          "minSeason": 3,
+          "summary": "When Bobby cannot wake up, the brothers search for a way to reach him inside a dream.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "bobby-singer",
+            "bela-talbot"
+          ]
+        },
+        {
+          "episode": 11,
+          "title": "Mystery Spot",
+          "airdate": "2008-02-14",
+          "minSeason": 3,
+          "summary": "Sam wakes to the same Tuesday again and again, with each attempt to change the day taking him down a new path.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester"
+          ]
+        },
+        {
+          "episode": 12,
+          "title": "Jus in Bello",
+          "airdate": "2008-02-21",
+          "minSeason": 3,
+          "summary": "A police station becomes a siege site, forcing the brothers to find common ground with people who want them in custody.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "ruby",
+            "bela-talbot"
+          ]
+        },
+        {
+          "episode": 13,
+          "title": "Ghostfacers",
+          "airdate": "2008-04-24",
+          "minSeason": 3,
+          "summary": "A team of amateur investigators enters a haunted house, where their footage captures more than they expected.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "ghostfacers"
+          ]
+        },
+        {
+          "episode": 14,
+          "title": "Long Distance Call",
+          "airdate": "2008-05-01",
+          "minSeason": 3,
+          "summary": "Calls that seem to come from dead loved ones make it hard for the brothers to tell a genuine lead from a trap.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester"
+          ]
+        },
+        {
+          "episode": 15,
+          "title": "Time is on My Side",
+          "airdate": "2008-05-08",
+          "minSeason": 3,
+          "summary": "Sam investigates a man who seems to have survived far beyond an ordinary lifetime as time grows short for Dean.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "bela-talbot"
+          ]
+        },
+        {
+          "episode": 16,
+          "title": "No Rest for the Wicked",
+          "airdate": "2008-05-15",
+          "minSeason": 3,
+          "summary": "With Dean’s deadline approaching, the brothers look for one last way to confront the force behind his bargain.",
+          "dossiers": [
+            "sam-winchester",
+            "dean-winchester",
+            "ruby"
+          ]
+        }
+      ]
     }
   ],
   "credits": {
@@ -1157,6 +1506,16 @@ window.LORE_SHOWS.supernatural = {
         "personId": "jeffrey-dean-morgan",
         "character": "John Winchester",
         "dossierId": "john-winchester"
+      },
+      {
+        "personId": "katie-cassidy",
+        "character": "Ruby",
+        "dossierId": "ruby"
+      },
+      {
+        "personId": "lauren-cohan",
+        "character": "Bela Talbot",
+        "dossierId": "bela-talbot"
       }
     ]
   }

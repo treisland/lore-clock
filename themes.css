@@ -364,13 +364,15 @@ html[data-theme="supernatural-roadhouse"] {
   --accent-gold-glow: rgba(239, 187, 118, 0.42);
 }
 
-/* Winchester character stills fill the left column on desktop. Keep the
+/* Supernatural character stills fill the left column on desktop. Keep the
    whole frame on mobile and leave board drawers to the engine. */
 #ch-modal:not(.is-side-drawer) #ch-modal-flip-inner:has(
   #ch-m-img[style*="display: block"]:is(
     [src="images/supernatural/s1e05.jpg"],
     [src="images/supernatural/s1e06.jpg"],
-    [src="images/supernatural/s1e21.jpg"]
+    [src="images/supernatural/s1e21.jpg"],
+    [src="images/supernatural/ruby.jpg"],
+    [src="images/supernatural/bela-talbot.jpg"]
   )
 ) {
   & #ch-m-img {
@@ -394,19 +396,27 @@ html[data-theme="supernatural-roadhouse"] {
 
     & #ch-m-img {
       object-fit: cover;
-      object-position: var(--winchester-focus-x, 50%) center !important;
+      object-position: var(--supernatural-focus-x, 50%) center !important;
     }
 
     & #ch-m-img[src="images/supernatural/s1e05.jpg"] {
-      --winchester-focus-x: 53%;
+      --supernatural-focus-x: 53%;
     }
 
     & #ch-m-img[src="images/supernatural/s1e06.jpg"] {
-      --winchester-focus-x: 68%;
+      --supernatural-focus-x: 68%;
     }
 
     & #ch-m-img[src="images/supernatural/s1e21.jpg"] {
-      --winchester-focus-x: 60%;
+      --supernatural-focus-x: 60%;
+    }
+
+    & #ch-m-img[src="images/supernatural/ruby.jpg"] {
+      --supernatural-focus-x: 72%;
+    }
+
+    & #ch-m-img[src="images/supernatural/bela-talbot.jpg"] {
+      --supernatural-focus-x: 62%;
     }
 
     & .modal-card-front .modal-content {

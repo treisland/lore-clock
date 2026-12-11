@@ -20,7 +20,7 @@ An interactive, spoiler-safe countdown clock, conspiracy board, and dossier arch
 - **Evil** (`?show=evil`) — Complete 4-season archive (50 episodes), Papal Assessor Casebook.
 - **The Good Place** (`?show=the-good-place`) — Complete 4-season archive (52 episodes), Neighborhood 12358W.
 - **The Fall and Rise of Reggie Dinkins** (`?show=reggie-dinkins`) — Season 2 countdown, Dinkins Comeback Documentary dossiers, 2 seasons / 20 episodes.
-- **Supernatural** (`?show=supernatural`) — Winchester Case Files archive, Seasons 1–2 only (44 episodes).
+- **Supernatural** (`?show=supernatural`) — Winchester Case Files archive, Seasons 1–3 only (60 episodes).
 
 ### Films (`film`)
 - **Avengers: Doomsday** (`?show=avengers-doomsday`) — Live countdown & Post-Endgame tactical intelligence briefing (linked to `MCU`).
