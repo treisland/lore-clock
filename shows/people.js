@@ -2779,4 +2779,121 @@ window.LORE_PEOPLE = [
     ],
     "image": "images/people/tom-glynn-carney.jpg"
   },
+  {
+    "id": "adrienne-wells",
+    "name": "Adrienne Wells",
+    "bio": "Adrienne Wells portrays Nomi in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/adrienne-wells.jpg"
+  },
+  {
+    "id": "casey-wilson",
+    "name": "Casey Wilson",
+    "bio": "Casey Wilson portrays Tiffany “Tiff” Georgina in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/casey-wilson.jpg"
+  },
+  {
+    "id": "david-caspe",
+    "name": "David Caspe",
+    "bio": "David Caspe co-created Black Monday.",
+    "roles": [
+      "Creator"
+    ],
+    "image": "images/people/david-caspe.jpg"
+  },
+  {
+    "id": "don-cheadle",
+    "name": "Don Cheadle",
+    "bio": "Don Cheadle portrays Maurice “Mo” Monroe in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/don-cheadle.jpg"
+  },
+  {
+    "id": "horatio-sanz",
+    "name": "Horatio Sanz",
+    "bio": "Horatio Sanz portrays Wayne in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/horatio-sanz.jpg"
+  },
+  {
+    "id": "jordan-cahan",
+    "name": "Jordan Cahan",
+    "image": "images/people/jordan-cahan.jpg",
+    "bio": "Jordan Cahan co-created Black Monday.",
+    "roles": [
+      "Creator"
+    ]
+  },
+  {
+    "id": "june-diane-raphael",
+    "name": "June Diane Raphael",
+    "bio": "June Diane Raphael portrays Corkie Harris in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/june-diane-raphael.jpg"
+  },
+  {
+    "id": "ken-marino",
+    "name": "Ken Marino",
+    "bio": "Ken Marino portrays Larry and Lenny Leighman in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ken-marino.jpg"
+  },
+  {
+    "id": "michael-hitchcock",
+    "name": "Michael Hitchcock",
+    "bio": "Michael Hitchcock portrays Pastor Newell in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michael-hitchcock.jpg"
+  },
+  {
+    "id": "paul-scheer",
+    "name": "Paul Scheer",
+    "bio": "Paul Scheer portrays Keith Shankar in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/paul-scheer.jpg"
+  },
+  {
+    "id": "regina-hall",
+    "name": "Regina Hall",
+    "bio": "Regina Hall portrays Dawn Towner in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/regina-hall.jpg"
+  },
+  {
+    "id": "tuc-watkins",
+    "name": "Tuc Watkins",
+    "bio": "Tuc Watkins portrays Roger Harris in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tuc-watkins.jpg"
+  },
+  {
+    "id": "yassir-lester",
+    "name": "Yassir Lester",
+    "bio": "Yassir Lester portrays Yassir X in Black Monday.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/yassir-lester.jpg"
+  },
 ];

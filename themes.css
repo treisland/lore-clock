@@ -679,3 +679,13 @@ html[data-theme="dragon-ember"] {
   --accent-gold: #f7cc80;
   --accent-gold-glow: rgba(247, 204, 128, 0.40);
 }
+
+html[data-theme="black-monday-ticker"] {
+  --bg-void: #0e0811;
+  --accent-red: #ff6571;
+  --accent-red-glow: rgba(255, 101, 113, 0.47);
+  --accent-primary: #54d9bb;
+  --accent-primary-glow: rgba(84, 217, 187, 0.42);
+  --accent-gold: #f6c479;
+  --accent-gold-glow: rgba(246, 196, 121, 0.4);
+}

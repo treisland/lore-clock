@@ -248,4 +248,16 @@ window.LORE_CATALOG = [
     tags: ["fantasy", "dragons", "royal succession", "westeros", "archive"],
     isExternal: false,
   },
+  {
+    id: "black-monday",
+    medium: "tv",
+    title: "BLACK MONDAY",
+    subtitle: "An upstart Wall Street firm chases a takeover on the eve of the 1987 market crash.",
+    overviewSynopsis: "In 1987, rookie trader Blair Pfaff crosses paths with Mo Monroe and Dawn Towner. Their independent firm targets a family clothing company while rival traders, personal relationships, and the approaching crash complicate the deal.",
+    coverImage: "images/black-monday/cover.jpg",
+    coverPos: "center 22%",
+    folders: ["comedy"],
+    tags: ["wall street", "satire", "1987", "trading", "archive"],
+    isExternal: false,
+  },
 ];
