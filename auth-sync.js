@@ -85,6 +85,19 @@
       document.addEventListener("lore:editor-toggle", event => {
         button.setAttribute("aria-expanded", String(event.detail.open));
       });
+      const modal = document.getElementById("ch-modal");
+      const title = document.getElementById("ch-m-title");
+      const followCard = () => {
+        if (!studioRole || !button.isConnected || button.getAttribute("aria-expanded") !== "true") return;
+        const params = new URLSearchParams(location.search);
+        const active = modal && !modal.classList.contains("hidden") && !modal.classList.contains("is-closing");
+        window.LoreStudio?.followPublished?.(studioRole, active ? params.get("show") : null,
+          active ? params.get("card") : null, button);
+      };
+      const navigation = new MutationObserver(followCard);
+      if (modal) navigation.observe(modal, { attributes: true, attributeFilter: ["class"] });
+      if (title) navigation.observe(title, { childList: true });
+      window.addEventListener("popstate", () => queueMicrotask(followCard));
       document.addEventListener("keydown", event => {
         if (!studioRole || event.key.toLowerCase() !== "e" || event.repeat ||
             event.ctrlKey || event.metaKey || event.altKey || event.defaultPrevented ||
