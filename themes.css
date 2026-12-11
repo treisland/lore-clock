@@ -549,6 +549,24 @@ html:has(.lore-show-intro[open]) {
 /* Keep the approved poster treatment across different image proportions. */
 .lore-intro-art img { width: 100%; max-height: min(75dvh, 560px); }
 .lore-intro-art img[hidden], .lore-intro-navigation[hidden] { display: none; }
+
+@media (min-width: 641px) {
+  .lore-intro-art {
+    position: relative;
+    min-height: min(460px, 75dvh);
+    overflow: hidden;
+  }
+
+  .lore-intro-art img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: cover;
+    object-position: var(--lore-overview-cover-position, center 18%);
+  }
+}
 .lore-intro-navigation {
   display: flex;
   flex-wrap: wrap;

@@ -83,6 +83,7 @@
   }
   function render(entry) {
     current = entry;
+    img.style.setProperty('--lore-overview-cover-position', entry.coverPos || 'center 18%');
     if (entry.coverImage) {
       img.src = entry.coverImage;
       img.hidden = false;
