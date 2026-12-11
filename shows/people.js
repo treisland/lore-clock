@@ -1768,5 +1768,50 @@ window.LORE_PEOPLE = [
       "Director",
       "Writer"
     ]
-  }
+  },
+  {
+    "id": "jared-padalecki",
+    "name": "Jared Padalecki",
+    "image": "images/people/jared-padalecki.jpg",
+    "bio": "Jared Padalecki portrays Sam Winchester in Supernatural.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jensen-ackles",
+    "name": "Jensen Ackles",
+    "image": "images/people/jensen-ackles.jpg",
+    "bio": "Jensen Ackles portrays Dean Winchester in Supernatural.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jeffrey-dean-morgan",
+    "name": "Jeffrey Dean Morgan",
+    "image": "images/people/jeffrey-dean-morgan.jpg",
+    "bio": "Jeffrey Dean Morgan portrays John Winchester in Supernatural.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "katie-cassidy",
+    "name": "Katie Cassidy",
+    "image": "images/people/katie-cassidy.jpg",
+    "bio": "Katie Cassidy portrays Ruby in Season 3 of Supernatural.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "lauren-cohan",
+    "name": "Lauren Cohan",
+    "image": "images/people/lauren-cohan.jpg",
+    "bio": "Lauren Cohan portrays Bela Talbot in Season 3 of Supernatural.",
+    "roles": [
+      "Cast"
+    ]
+  },
 ];

@@ -354,3 +354,113 @@ html[data-theme="hall-ends"] {
   --accent-gold-glow: rgba(249, 115, 22, 0.42);
 }
 
+html[data-theme="supernatural-roadhouse"] {
+  --bg-void: #13100d;
+  --accent-red: #ce6856;
+  --accent-red-glow: rgba(206, 104, 86, 0.55);
+  --accent-primary: #a9b78a;
+  --accent-primary-glow: rgba(169, 183, 138, 0.44);
+  --accent-gold: #efbb76;
+  --accent-gold-glow: rgba(239, 187, 118, 0.42);
+}
+
+/* Supernatural character stills fill the left column on desktop. Keep the
+   whole frame on mobile and leave board drawers to the engine. */
+#ch-modal:not(.is-side-drawer) #ch-modal-flip-inner:has(
+  #ch-m-img[style*="display: block"]:is(
+    [src="images/supernatural/s1e05.jpg"],
+    [src="images/supernatural/s1e06.jpg"],
+    [src="images/supernatural/s1e21.jpg"],
+    [src="images/supernatural/ruby.jpg"],
+    [src="images/supernatural/bela-talbot.jpg"]
+  )
+) {
+  & #ch-m-img {
+    object-fit: contain;
+    object-position: center !important;
+  }
+
+  @media (min-width: 721px) {
+    max-width: 880px;
+
+    & .modal-card-front {
+      display: grid;
+      grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+      overflow: hidden;
+    }
+
+    & .modal-card-front .modal-hero {
+      height: auto;
+      min-height: min(440px, 82vh);
+    }
+
+    & #ch-m-img {
+      object-fit: cover;
+      object-position: var(--supernatural-focus-x, 50%) center !important;
+    }
+
+    & #ch-m-img[src="images/supernatural/s1e05.jpg"] {
+      --supernatural-focus-x: 53%;
+    }
+
+    & #ch-m-img[src="images/supernatural/s1e06.jpg"] {
+      --supernatural-focus-x: 68%;
+    }
+
+    & #ch-m-img[src="images/supernatural/s1e21.jpg"] {
+      --supernatural-focus-x: 60%;
+    }
+
+    & #ch-m-img[src="images/supernatural/ruby.jpg"] {
+      --supernatural-focus-x: 72%;
+    }
+
+    & #ch-m-img[src="images/supernatural/bela-talbot.jpg"] {
+      --supernatural-focus-x: 62%;
+    }
+
+    & .modal-card-front .modal-content {
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 24px 26px;
+    }
+
+    & .modal-card-front .modal-title-row {
+      padding-right: 44px;
+    }
+  }
+}
+
+/* Cover-first media cards on Lore Clock's home directory only. The browse
+   picker and dossier modals keep their existing dimensions. */
+#ch-hub-home .show-tile-cover {
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 365px;
+  flex-shrink: 0;
+}
+
+#ch-hub-home .show-tile-scrim {
+  background: linear-gradient(180deg, rgba(6, 8, 13, 0.12), transparent 28%, transparent 76%, rgba(6, 8, 13, 0.38));
+}
+
+/* Keep the complete sentence in the DOM; clamp only its visual rendering. */
+#ch-hub-home .show-tile-desc {
+  font-size: 0.875rem;
+  color: #cbd6e6;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  flex: 0 0 auto;
+  min-height: 2.9em;
+  max-height: 2.9em;
+}
+
+@media (max-width: 600px) {
+  #ch-hub-home .show-tile-cover {
+    aspect-ratio: 5 / 4;
+    max-height: 300px;
+  }
+}

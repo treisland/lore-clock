@@ -7,7 +7,7 @@ An interactive, spoiler-safe countdown clock, conspiracy board, and dossier arch
 
 ---
 
-## Included Archives (15 Titles)
+## Included Archives (16 Titles)
 
 ### TV Series (`tv`)
 - **Yellowjackets** (`?show=yellowjackets`) — Season 4 countdown, 1996 vs. Present Day dual-timeline dossiers, 4 seasons / 39 episodes.
@@ -20,6 +20,7 @@ An interactive, spoiler-safe countdown clock, conspiracy board, and dossier arch
 - **Evil** (`?show=evil`) — Complete 4-season archive (50 episodes), Papal Assessor Casebook.
 - **The Good Place** (`?show=the-good-place`) — Complete 4-season archive (52 episodes), Neighborhood 12358W.
 - **The Fall and Rise of Reggie Dinkins** (`?show=reggie-dinkins`) — Season 2 countdown, Dinkins Comeback Documentary dossiers, 2 seasons / 20 episodes.
+- **Supernatural** (`?show=supernatural`) — Winchester Case Files archive, Seasons 1–3 only (60 episodes).
 
 ### Films (`film`)
 - **Avengers: Doomsday** (`?show=avengers-doomsday`) — Live countdown & Post-Endgame tactical intelligence briefing (linked to `MCU`).
@@ -72,4 +73,5 @@ See [AGENTS.md](AGENTS.md) for the full authoring & multi-agent architecture gui
   This creates `shows/<slug>.js` and `images/<slug>/` and idempotently wires `index.html`, `sw.js`, `shows/registry.js`, and `themes.css` (supports `--wire-only` for integrator merges).
 - **In-Universe Only:** Keep `dossiers`, `lens`, `seasons`, and `installments` strictly in-universe; real-world cast/crew belong exclusively in `credits` and `shows/people.js` (which powers the `R` / corner 3D card flip).
 - **Official Images First:** Store official promotional/publicity images locally under `images/<slug>/` or `images/people/` (only generate art if official images don't exist).
+- **Directory synopsis:** Use a short, spoiler-free premise for the catalog entry’s `subtitle`. The homepage displays up to two lines; keep the longer `synopsis` in the show file.
 - **Themes & Validation:** Define matching `html[data-theme="<id>"]` blocks in `themes.css`, and run `node scripts/validate-shows.mjs` before finishing.
