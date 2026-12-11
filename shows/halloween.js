@@ -219,20 +219,18 @@ window.LORE_SHOWS.halloween = {
       type: "character",
       categoryLabel: "PSYCHIATRIST DOSSIER",
       title: "DR. SAM LOOMIS",
-      subtitle: "Smith's Grove Psychiatrist // The Hunter",
+      subtitle: "Smith's Grove psychiatrist",
       era: "1978 – 1995",
-      status: "DECEASED",
+      status: "SEARCHING FOR MYERS",
       accent: "gold",
       minSeason: 1,
       branches: ["thorn", "h20", "blumhouse", "reboot"],
-      timelineDate: "1963 – 1995",
+      timelineDate: "HALLOWEEN NIGHT // 1978",
       chronologyOrder: 4,
-      summary:
-        "Michael Myers's longtime psychiatrist at Smith's Grove Sanitarium who recognized the boy's inhuman emptiness and dedicated his life to preventing Myers from ever walking free.",
-      briefing:
-        "Armed with a revolver and desperate warnings that Haddonfield authorities rarely heed in time, Loomis tracks The Shape from Lampkin Lane to Haddonfield Memorial Hospital, Ridgemont Federal, and the underground halls of Smith's Grove.",
+      summary: "Michael's psychiatrist has spent years observing him at Smith's Grove.",
+      briefing: "After Michael disappears, Loomis heads to Haddonfield to warn the authorities.",
       intelLabel: "DIRECTIVE",
-      intelValue: "Containment & Termination of Patient #6",
+      intelValue: "Smith's Grove patient files",
       appearances: ["Halloween (1978)", "Halloween II", "Halloween 4–6", "Reboot"],
       connections: ["halloween-1978", "michael-myers", "smiths-grove", "haddonfield-memorial", "jamie-lloyd", "cult-of-thorn"],
       lens: [
@@ -486,20 +484,18 @@ window.LORE_SHOWS.halloween = {
       type: "character",
       categoryLabel: "SURVIVOR DOSSIER",
       title: "TOMMY DOYLE",
-      subtitle: "1978 Survivor // Thorn Investigator & Mob Leader",
+      subtitle: "Child in Laurie Strode's care",
       era: "THORN & BLUMHOUSE",
-      status: "DECEASED (BLUMHOUSE)",
+      status: "1978 WITNESS",
       accent: "gold",
       minSeason: 1,
       branches: ["thorn", "blumhouse"],
-      timelineDate: "1978 / 1995 / 2018",
+      timelineDate: "HALLOWEEN NIGHT // 1978",
       chronologyOrder: 11,
-      summary:
-        "The eight-year-old boy Laurie Strode babysat on Halloween 1978, whose lifelong obsession with the Boogeyman takes drastically different forms across two timelines.",
-      briefing:
-        "In the Thorn branch, Tommy studies the occult runes across the street from Lampkin Lane and rescues Jamie Lloyd's infant son. In the Blumhouse branch, he rallies a vigilante mob chanting 'Evil dies tonight!'—only to fall in Haddonfield's streets.",
+      summary: "Laurie babysits Tommy on Halloween night in 1978.",
+      briefing: "Tommy tries to tell Laurie that he has seen someone outside the house. His later story differs by continuity.",
       intelLabel: "TRAJECTORY",
-      intelValue: "1978 Witness -> 1995 Occultist / 2018 Vigilante",
+      intelValue: "Laurie's babysitting charge",
       appearances: ["Halloween (1978)", "Halloween 6", "Halloween Kills"],
       connections: ["halloween-1978", "laurie-strode", "cult-of-thorn", "frank-hawkins"],
     },
@@ -755,6 +751,8 @@ window.LORE_SHOWS.halloween = {
       films: [
         {
           number: 1,
+          position: 1,
+          minSeason: 2,
           title: "Halloween",
           year: 1978,
           runtime: "91 min",
@@ -766,6 +764,8 @@ window.LORE_SHOWS.halloween = {
         },
         {
           number: 2,
+          position: 2,
+          minSeason: 2,
           title: "Halloween II",
           year: 1981,
           runtime: "92 min",
@@ -776,6 +776,8 @@ window.LORE_SHOWS.halloween = {
         },
         {
           number: 4,
+          position: 3,
+          minSeason: 2,
           title: "Halloween 4: The Return of Michael Myers",
           year: 1988,
           runtime: "88 min",
@@ -786,6 +788,8 @@ window.LORE_SHOWS.halloween = {
         },
         {
           number: 5,
+          position: 4,
+          minSeason: 2,
           title: "Halloween 5: The Revenge of Michael Myers",
           year: 1989,
           runtime: "96 min",
@@ -796,6 +800,8 @@ window.LORE_SHOWS.halloween = {
         },
         {
           number: 6,
+          position: 5,
+          minSeason: 2,
           title: "Halloween: The Curse of Michael Myers",
           year: 1995,
           runtime: "87 min",
@@ -812,6 +818,8 @@ window.LORE_SHOWS.halloween = {
       films: [
         {
           number: 3,
+          position: 1,
+          minSeason: 2,
           title: "Halloween III: Season of the Witch",
           year: 1982,
           runtime: "98 min",
@@ -828,7 +836,30 @@ window.LORE_SHOWS.halloween = {
       title: "H20 TIMELINE (1978–2002)",
       films: [
         {
+          number: 14,
+          position: 1,
+          title: "Halloween",
+          year: 1978,
+          runtime: "91 min",
+          image: "images/halloween/films/halloween-1978.jpg",
+          linkedItemId: "halloween-1978",
+          summary: "Laurie Strode encounters Michael Myers on Halloween night.",
+          dossiers: ["halloween-1978", "laurie-strode", "michael-myers"],
+        },
+        {
+          number: 15,
+          position: 2,
+          title: "Halloween II",
+          year: 1981,
+          runtime: "92 min",
+          image: "images/halloween/films/halloween-2-1981.jpg",
+          summary: "The events of Halloween night continue at Haddonfield Memorial Hospital.",
+          dossiers: ["halloween-1978", "laurie-strode", "michael-myers"],
+        },
+        {
           number: 7,
+          position: 3,
+          minSeason: 2,
           title: "Halloween H20: 20 Years Later",
           year: 1998,
           runtime: "86 min",
@@ -839,6 +870,8 @@ window.LORE_SHOWS.halloween = {
         },
         {
           number: 8,
+          position: 4,
+          minSeason: 2,
           title: "Halloween: Resurrection",
           year: 2002,
           runtime: "94 min",
@@ -855,6 +888,8 @@ window.LORE_SHOWS.halloween = {
       films: [
         {
           number: 9,
+          position: 1,
+          minSeason: 2,
           title: "Halloween",
           year: 2007,
           runtime: "109 min",
@@ -865,6 +900,8 @@ window.LORE_SHOWS.halloween = {
         },
         {
           number: 10,
+          position: 2,
+          minSeason: 2,
           title: "Halloween II",
           year: 2009,
           runtime: "105 min",
@@ -880,7 +917,20 @@ window.LORE_SHOWS.halloween = {
       title: "BLUMHOUSE TIMELINE (1978–2022)",
       films: [
         {
+          number: 16,
+          position: 1,
+          title: "Halloween",
+          year: 1978,
+          runtime: "91 min",
+          image: "images/halloween/films/halloween-1978.jpg",
+          linkedItemId: "halloween-1978",
+          summary: "Laurie Strode encounters Michael Myers on Halloween night.",
+          dossiers: ["halloween-1978", "laurie-strode", "michael-myers"],
+        },
+        {
           number: 11,
+          position: 2,
+          minSeason: 2,
           title: "Halloween",
           year: 2018,
           linkedItemId: "halloween-2018",
@@ -892,6 +942,8 @@ window.LORE_SHOWS.halloween = {
         },
         {
           number: 12,
+          position: 3,
+          minSeason: 2,
           title: "Halloween Kills",
           year: 2021,
           runtime: "105 min",
@@ -902,6 +954,8 @@ window.LORE_SHOWS.halloween = {
         },
         {
           number: 13,
+          position: 4,
+          minSeason: 2,
           title: "Halloween Ends",
           year: 2022,
           runtime: "111 min",

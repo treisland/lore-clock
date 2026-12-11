@@ -769,3 +769,43 @@ html[data-theme="fifth-element"] {
   --accent-gold: #f3cc86;
   --accent-gold-glow: rgba(243, 204, 134, 0.35);
 }
+
+html[data-theme="warehouse-13"] {
+  --bg-void: #111723;
+  --accent-red: #ec5349;
+  --accent-red-glow: rgba(236, 83, 73, 0.36);
+  --accent-primary: #80bddc;
+  --accent-primary-glow: rgba(128, 189, 220, 0.38);
+  --accent-gold: #edbc69;
+  --accent-gold-glow: rgba(237, 188, 105, .35);
+}
+
+html[data-theme="galactica-colonial"] {
+  --bg-void: #14111c;
+  --accent-red: #cb5b48;
+  --accent-red-glow: rgba(203, 91, 72, 0.36);
+  --accent-primary: #e7af63;
+  --accent-primary-glow: rgba(231, 175, 99, 0.38);
+  --accent-gold: #edbc69;
+  --accent-gold-glow: rgba(237, 188, 105, .35);
+}
+
+html[data-theme="galactica-fleet"] {
+  --bg-void: #0c1518;
+  --accent-red: #cd574b;
+  --accent-red-glow: rgba(205, 87, 75, 0.36);
+  --accent-primary: #79bec6;
+  --accent-primary-glow: rgba(121, 190, 198, 0.38);
+  --accent-gold: #edbc69;
+  --accent-gold-glow: rgba(237, 188, 105, .35);
+}
+
+html[data-theme="marvel-legacy"] {
+  --bg-void: #070b12;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.55);
+  --accent-primary: #10b981;
+  --accent-primary-glow: rgba(16, 185, 129, 0.45);
+  --accent-gold: #f59e0b;
+  --accent-gold-glow: rgba(245, 158, 11, 0.42);
+}

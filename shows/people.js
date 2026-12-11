@@ -3870,4 +3870,1374 @@ window.LORE_PEOPLE = [
     ],
     "image": "images/people/robert-mark-kamen.jpg"
   },
+  {
+    "id": "brian-andrews",
+    "name": "Brian Andrews",
+    "image": "images/people/brian-andrews.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Brian Andrews plays Tommy Doyle in Halloween (1978)."
+  },
+  {
+    "id": "sandy-johnson",
+    "name": "Sandy Johnson",
+    "image": "images/people/sandy-johnson.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Sandy Johnson plays Judith Myers in Halloween (1978)."
+  },
+  {
+    "id": "nancy-loomis",
+    "name": "Nancy Loomis",
+    "image": "images/people/nancy-loomis.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Nancy Loomis plays Annie Brackett in Halloween (1978)."
+  },
+  {
+    "id": "p-j-soles",
+    "name": "P. J. Soles",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "P. J. Soles plays Lynda Van Der Klok in Halloween (1978).",
+    "image": "images/people/p-j-soles.jpg"
+  },
+  {
+    "id": "charles-cyphers",
+    "name": "Charles Cyphers",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/charles-cyphers.jpg",
+    "bio": "Charles Cyphers plays Sheriff Leigh Brackett in Halloween (1978)."
+  },
+  {
+    "id": "tom-atkins",
+    "name": "Tom Atkins",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tom-atkins.jpg",
+    "bio": "Tom Atkins plays Dan Challis in Halloween III: Season of the Witch."
+  },
+  {
+    "id": "stacey-nelkin",
+    "name": "Stacey Nelkin",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/stacey-nelkin.jpg",
+    "bio": "Stacey Nelkin plays Ellie Grimbridge in Halloween III: Season of the Witch."
+  },
+  {
+    "id": "dan-o-herlihy",
+    "name": "Dan O’Herlihy",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/dan-o-herlihy.jpg",
+    "bio": "Dan O’Herlihy plays Conal Cochran in Halloween III: Season of the Witch."
+  },
+  {
+    "id": "synnove-karlsen",
+    "name": "Synnøve Karlsen",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/synnove-karlsen.jpg",
+    "bio": "Synnøve Karlsen plays Bayta Mallow in Foundation."
+  },
+  {
+    "id": "cody-fern",
+    "name": "Cody Fern",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/cody-fern.jpg",
+    "bio": "Cody Fern plays Toran Mallow in Foundation."
+  },
+  {
+    "id": "alexander-siddig",
+    "name": "Alexander Siddig",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/alexander-siddig.jpg",
+    "bio": "Alexander Siddig plays Ebling Mis in Foundation."
+  },
+  {
+    "id": "tomas-lemarquis",
+    "name": "Tómas Lemarquis",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tomas-lemarquis.jpg",
+    "bio": "Tómas Lemarquis plays Magnifico Giganticus in Foundation."
+  },
+  {
+    "id": "jim-beaver",
+    "name": "Jim Beaver",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jim-beaver.jpg",
+    "bio": "Jim Beaver plays Bobby Singer in Supernatural."
+  },
+  {
+    "id": "paul-rudd",
+    "name": "Paul Rudd",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/paul-rudd.jpg",
+    "bio": "Paul Rudd is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "wyatt-russell",
+    "name": "Wyatt Russell",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/wyatt-russell.jpg",
+    "bio": "Wyatt Russell is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "channing-tatum",
+    "name": "Channing Tatum",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/channing-tatum.jpg",
+    "bio": "Channing Tatum is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "simu-liu",
+    "name": "Simu Liu",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/simu-liu.jpg",
+    "bio": "Simu Liu is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "ian-mckellen",
+    "name": "Ian McKellen",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ian-mckellen.jpg",
+    "bio": "Ian McKellen is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "hayley-atwell",
+    "name": "Hayley Atwell",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/hayley-atwell.jpg",
+    "bio": "Hayley Atwell is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "james-marsden",
+    "name": "James Marsden",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/james-marsden.jpg",
+    "bio": "James Marsden is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "patrick-stewart",
+    "name": "Patrick Stewart",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/patrick-stewart.jpg",
+    "bio": "Patrick Stewart is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "david-harbour",
+    "name": "David Harbour",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/david-harbour.jpg",
+    "bio": "David Harbour is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "lewis-pullman",
+    "name": "Lewis Pullman",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/lewis-pullman.jpg",
+    "bio": "Lewis Pullman is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "kelsey-grammer",
+    "name": "Kelsey Grammer",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kelsey-grammer.jpg",
+    "bio": "Kelsey Grammer is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "kathryn-newton",
+    "name": "Kathryn Newton",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kathryn-newton.jpg",
+    "bio": "Kathryn Newton is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "danny-ramirez",
+    "name": "Danny Ramirez",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/danny-ramirez.jpg",
+    "bio": "Danny Ramirez is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "winston-duke",
+    "name": "Winston Duke",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/winston-duke.jpg",
+    "bio": "Winston Duke is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "alan-cumming",
+    "name": "Alan Cumming",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/alan-cumming.jpg",
+    "bio": "Alan Cumming is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "hannah-john-kamen",
+    "name": "Hannah John-Kamen",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/hannah-john-kamen.jpg",
+    "bio": "Hannah John-Kamen is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "rebecca-romijn",
+    "name": "Rebecca Romijn",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/rebecca-romijn.jpg",
+    "bio": "Rebecca Romijn is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "mabel-cadena",
+    "name": "Mabel Cadena",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/mabel-cadena.jpg",
+    "bio": "Mabel Cadena is part of the studio-announced Avengers: Doomsday cast."
+  },
+  {
+    "id": "tenoch-huerta-mejia",
+    "name": "Tenoch Huerta Mejía",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Tenoch Huerta Mejía is part of the studio-announced Avengers: Doomsday cast.",
+    "image": "images/people/tenoch-huerta-mejia.jpg"
+  },
+  {
+    "id": "eddie-mcclintock",
+    "name": "Eddie McClintock",
+    "bio": "Eddie McClintock plays Pete Lattimer in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/eddie-mcclintock.jpg"
+  },
+  {
+    "id": "joanne-kelly",
+    "name": "Joanne Kelly",
+    "bio": "Joanne Kelly plays Myka Bering in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/joanne-kelly.jpg"
+  },
+  {
+    "id": "saul-rubinek",
+    "name": "Saul Rubinek",
+    "bio": "Saul Rubinek plays Artie Nielsen in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/saul-rubinek.jpg"
+  },
+  {
+    "id": "allison-scagliotti",
+    "name": "Allison Scagliotti",
+    "bio": "Allison Scagliotti plays Claudia Donovan in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/allison-scagliotti.jpg"
+  },
+  {
+    "id": "genelle-williams",
+    "name": "Genelle Williams",
+    "bio": "Genelle Williams plays Leena in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/genelle-williams.jpg"
+  },
+  {
+    "id": "cch-pounder",
+    "name": "CCH Pounder",
+    "bio": "CCH Pounder plays Irene Frederic in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/cch-pounder.jpg"
+  },
+  {
+    "id": "aaron-ashmore",
+    "name": "Aaron Ashmore",
+    "bio": "Aaron Ashmore plays Steve Jinks in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/aaron-ashmore.jpg"
+  },
+  {
+    "id": "simon-reynolds",
+    "name": "Simon Reynolds",
+    "bio": "Simon Reynolds plays Daniel Dickinson in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/simon-reynolds.jpg"
+  },
+  {
+    "id": "roger-rees",
+    "name": "Roger Rees",
+    "bio": "Roger Rees plays James MacPherson in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/roger-rees.jpg"
+  },
+  {
+    "id": "jaime-murray",
+    "name": "Jaime Murray",
+    "bio": "Jaime Murray plays Helena G. Wells in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jaime-murray.jpg"
+  },
+  {
+    "id": "anthony-michael-hall",
+    "name": "Anthony Michael Hall",
+    "bio": "Anthony Michael Hall plays Walter Sykes in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/anthony-michael-hall.jpg"
+  },
+  {
+    "id": "brent-spiner",
+    "name": "Brent Spiner",
+    "bio": "Brent Spiner plays Brother Adrian in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/brent-spiner.jpg"
+  },
+  {
+    "id": "anthony-head",
+    "name": "Anthony Head",
+    "bio": "Anthony Head plays Paracelsus in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/anthony-head.jpg"
+  },
+  {
+    "id": "kelly-hu",
+    "name": "Kelly Hu",
+    "bio": "Kelly Hu plays Abigail Chow in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kelly-hu.jpg"
+  },
+  {
+    "id": "d-brent-mote",
+    "name": "D. Brent Mote",
+    "bio": "D. Brent Mote is credited on Warehouse 13.",
+    "roles": [
+      "Creator"
+    ]
+  },
+  {
+    "id": "lorne-greene",
+    "name": "Lorne Greene",
+    "bio": "Lorne Greene plays Commander Adama in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/lorne-greene.jpg"
+  },
+  {
+    "id": "richard-hatch",
+    "name": "Richard Hatch",
+    "bio": "Richard Hatch plays Captain Apollo in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/richard-hatch.jpg"
+  },
+  {
+    "id": "dirk-benedict",
+    "name": "Dirk Benedict",
+    "bio": "Dirk Benedict plays Lieutenant Starbuck in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/dirk-benedict.jpg"
+  },
+  {
+    "id": "herbert-jefferson-jr",
+    "name": "Herbert Jefferson, Jr.",
+    "bio": "Herbert Jefferson, Jr. plays Lieutenant Boomer in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/herbert-jefferson-jr.jpg"
+  },
+  {
+    "id": "terry-carter",
+    "name": "Terry Carter",
+    "bio": "Terry Carter plays Colonel Tigh in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/terry-carter.jpg"
+  },
+  {
+    "id": "maren-jensen",
+    "name": "Maren Jensen",
+    "bio": "Maren Jensen plays Athena in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/maren-jensen.jpg"
+  },
+  {
+    "id": "tony-swartz",
+    "name": "Tony Swartz",
+    "bio": "Tony Swartz plays Flight Sergeant Jolly in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tony-swartz.jpg"
+  },
+  {
+    "id": "laurette-spang",
+    "name": "Laurette Spang",
+    "bio": "Laurette Spang plays Cassiopeia in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/laurette-spang.jpg"
+  },
+  {
+    "id": "jane-seymour",
+    "name": "Jane Seymour",
+    "bio": "Jane Seymour plays Serina in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jane-seymour.jpg"
+  },
+  {
+    "id": "noah-hathaway",
+    "name": "Noah Hathaway",
+    "bio": "Noah Hathaway plays Boxey in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/noah-hathaway.jpg"
+  },
+  {
+    "id": "john-colicos",
+    "name": "John Colicos",
+    "bio": "John Colicos plays Count Baltar in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/john-colicos.jpg"
+  },
+  {
+    "id": "patrick-macnee",
+    "name": "Patrick Macnee",
+    "bio": "Patrick Macnee plays Imperious Leader in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/patrick-macnee.jpg"
+  },
+  {
+    "id": "jonathan-harris",
+    "name": "Jonathan Harris",
+    "bio": "Jonathan Harris plays Lucifer in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jonathan-harris.jpg"
+  },
+  {
+    "id": "lloyd-bridges",
+    "name": "Lloyd Bridges",
+    "bio": "Lloyd Bridges plays Commander Cain in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/lloyd-bridges.jpg"
+  },
+  {
+    "id": "anne-lockhart",
+    "name": "Anne Lockhart",
+    "bio": "Anne Lockhart plays Lieutenant Sheba in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/anne-lockhart.jpg"
+  },
+  {
+    "id": "glen-a-larson",
+    "name": "Glen A. Larson",
+    "bio": "Glen A. Larson is credited on Battlestar Galactica (1978).",
+    "roles": [
+      "Creator"
+    ]
+  },
+  {
+    "id": "edward-james-olmos",
+    "name": "Edward James Olmos",
+    "bio": "Edward James Olmos plays William Adama in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/edward-james-olmos.jpg"
+  },
+  {
+    "id": "mary-mcdonnell",
+    "name": "Mary McDonnell",
+    "bio": "Mary McDonnell plays Laura Roslin in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/mary-mcdonnell.jpg"
+  },
+  {
+    "id": "michael-hogan",
+    "name": "Michael Hogan",
+    "bio": "Michael Hogan plays Saul Tigh in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michael-hogan.jpg"
+  },
+  {
+    "id": "jamie-bamber",
+    "name": "Jamie Bamber",
+    "bio": "Jamie Bamber plays Lee “Apollo” Adama in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jamie-bamber.jpg"
+  },
+  {
+    "id": "katee-sackhoff",
+    "name": "Katee Sackhoff",
+    "bio": "Katee Sackhoff plays Kara “Starbuck” Thrace in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/katee-sackhoff.jpg"
+  },
+  {
+    "id": "grace-park",
+    "name": "Grace Park",
+    "bio": "Grace Park plays Sharon “Boomer” Valerii in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/grace-park.jpg"
+  },
+  {
+    "id": "tahmoh-penikett",
+    "name": "Tahmoh Penikett",
+    "bio": "Tahmoh Penikett plays Karl “Helo” Agathon in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tahmoh-penikett.jpg"
+  },
+  {
+    "id": "tricia-helfer",
+    "name": "Tricia Helfer",
+    "bio": "Tricia Helfer plays Number Six in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tricia-helfer.jpg"
+  },
+  {
+    "id": "aaron-douglas",
+    "name": "Aaron Douglas",
+    "bio": "Aaron Douglas plays Galen Tyrol in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/aaron-douglas.jpg"
+  },
+  {
+    "id": "alessandro-juliani",
+    "name": "Alessandro Juliani",
+    "bio": "Alessandro Juliani plays Felix Gaeta in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/alessandro-juliani.jpg"
+  },
+  {
+    "id": "kandyse-mcclure",
+    "name": "Kandyse McClure",
+    "bio": "Kandyse McClure plays Anastasia “Dee” Dualla in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kandyse-mcclure.jpg"
+  },
+  {
+    "id": "paul-campbell",
+    "name": "Paul Campbell",
+    "bio": "Paul Campbell plays Billy Keikeya in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/paul-campbell.jpg"
+  },
+  {
+    "id": "kate-vernon",
+    "name": "Kate Vernon",
+    "bio": "Kate Vernon plays Ellen Tigh in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kate-vernon.jpg"
+  },
+  {
+    "id": "michael-trucco",
+    "name": "Michael Trucco",
+    "bio": "Michael Trucco plays Samuel Anders in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michael-trucco.jpg"
+  },
+  {
+    "id": "michelle-forbes",
+    "name": "Michelle Forbes",
+    "bio": "Michelle Forbes plays Helena Cain in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michelle-forbes.jpg"
+  },
+  {
+    "id": "dean-stockwell",
+    "name": "Dean Stockwell",
+    "bio": "Dean Stockwell plays Brother Cavil in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/dean-stockwell.jpg"
+  },
+  {
+    "id": "lucy-lawless",
+    "name": "Lucy Lawless",
+    "bio": "Lucy Lawless plays D’Anna Biers in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/lucy-lawless.jpg"
+  },
+  {
+    "id": "rekha-sharma",
+    "name": "Rekha Sharma",
+    "bio": "Rekha Sharma plays Tory Foster in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/rekha-sharma.jpg"
+  },
+  {
+    "id": "mark-sheppard",
+    "name": "Mark Sheppard",
+    "bio": "Mark Sheppard plays Romo Lampkin in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/mark-sheppard.jpg"
+  },
+  {
+    "id": "gwyneth-paltrow",
+    "name": "Gwyneth Paltrow",
+    "bio": "Gwyneth Paltrow portrays Pepper Potts in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/gwyneth-paltrow.jpg"
+  },
+  {
+    "id": "natalie-portman",
+    "name": "Natalie Portman",
+    "bio": "Natalie Portman portrays Jane Foster in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/natalie-portman.jpg"
+  },
+  {
+    "id": "mark-ruffalo",
+    "name": "Mark Ruffalo",
+    "bio": "Mark Ruffalo portrays Bruce Banner / Hulk in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/mark-ruffalo.jpg"
+  },
+  {
+    "id": "scarlett-johansson",
+    "name": "Scarlett Johansson",
+    "bio": "Scarlett Johansson portrays Natasha Romanoff / Black Widow in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/scarlett-johansson.jpg"
+  },
+  {
+    "id": "jeremy-renner",
+    "name": "Jeremy Renner",
+    "bio": "Jeremy Renner portrays Clint Barton / Hawkeye in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jeremy-renner.jpg"
+  },
+  {
+    "id": "samuel-l-jackson",
+    "name": "Samuel L. Jackson",
+    "bio": "Samuel L. Jackson portrays Nick Fury in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/samuel-l-jackson.jpg"
+  },
+  {
+    "id": "william-hurt",
+    "name": "William Hurt",
+    "bio": "William Hurt portrays Thaddeus Ross in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/william-hurt.jpg"
+  },
+  {
+    "id": "chris-pratt",
+    "name": "Chris Pratt",
+    "bio": "Chris Pratt portrays Peter Quill / Star-Lord in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/chris-pratt.jpg"
+  },
+  {
+    "id": "zoe-saldana",
+    "name": "Zoe Saldaña",
+    "bio": "Zoe Saldaña portrays Gamora in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/zoe-saldana.jpg"
+  },
+  {
+    "id": "karen-gillan",
+    "name": "Karen Gillan",
+    "bio": "Karen Gillan portrays Nebula in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/karen-gillan.jpg"
+  },
+  {
+    "id": "bradley-cooper",
+    "name": "Bradley Cooper",
+    "bio": "Bradley Cooper portrays Rocket in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/bradley-cooper.jpg"
+  },
+  {
+    "id": "josh-brolin",
+    "name": "Josh Brolin",
+    "bio": "Josh Brolin portrays Thanos in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/josh-brolin.jpg"
+  },
+  {
+    "id": "elizabeth-olsen",
+    "name": "Elizabeth Olsen",
+    "bio": "Elizabeth Olsen portrays Wanda Maximoff in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/elizabeth-olsen.jpg"
+  },
+  {
+    "id": "paul-bettany",
+    "name": "Paul Bettany",
+    "bio": "Paul Bettany portrays Vision in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/paul-bettany.jpg"
+  },
+  {
+    "id": "evangeline-lilly",
+    "name": "Evangeline Lilly",
+    "bio": "Evangeline Lilly portrays Hope van Dyne / Wasp in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/evangeline-lilly.jpg"
+  },
+  {
+    "id": "benedict-wong",
+    "name": "Benedict Wong",
+    "bio": "Benedict Wong portrays Wong in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/benedict-wong.jpg"
+  },
+  {
+    "id": "chadwick-boseman",
+    "name": "Chadwick Boseman",
+    "bio": "Chadwick Boseman portrays T’Challa / Black Panther in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/chadwick-boseman.jpg"
+  },
+  {
+    "id": "danai-gurira",
+    "name": "Danai Gurira",
+    "bio": "Danai Gurira portrays Okoye in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/danai-gurira.jpg"
+  },
+  {
+    "id": "hailee-steinfeld",
+    "name": "Hailee Steinfeld",
+    "bio": "Hailee Steinfeld portrays Kate Bishop in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/hailee-steinfeld.jpg"
+  },
+  {
+    "id": "teyonah-parris",
+    "name": "Teyonah Parris",
+    "bio": "Teyonah Parris portrays Monica Rambeau in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/teyonah-parris.jpg"
+  },
+  {
+    "id": "iman-vellani",
+    "name": "Iman Vellani",
+    "bio": "Iman Vellani portrays Kamala Khan / Ms. Marvel in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/iman-vellani.jpg"
+  },
+  {
+    "id": "alaqua-cox",
+    "name": "Alaqua Cox",
+    "bio": "Alaqua Cox portrays Maya Lopez / Echo in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/alaqua-cox.jpg"
+  },
+  {
+    "id": "kathryn-hahn",
+    "name": "Kathryn Hahn",
+    "bio": "Kathryn Hahn portrays Agatha Harkness in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kathryn-hahn.jpg"
+  },
+  {
+    "id": "oscar-isaac",
+    "name": "Oscar Isaac",
+    "bio": "Oscar Isaac portrays Marc Spector / Steven Grant in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/oscar-isaac.jpg"
+  },
+  {
+    "id": "tatiana-maslany",
+    "name": "Tatiana Maslany",
+    "bio": "Tatiana Maslany portrays Jennifer Walters / She-Hulk in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tatiana-maslany.jpg"
+  },
+  {
+    "id": "xochitl-gomez",
+    "name": "Xochitl Gomez",
+    "bio": "Xochitl Gomez portrays America Chavez in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/xochitl-gomez.jpg"
+  },
+  {
+    "id": "dominique-thorne",
+    "name": "Dominique Thorne",
+    "bio": "Dominique Thorne portrays Riri Williams / Ironheart in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/dominique-thorne.jpg"
+  },
+  {
+    "id": "yahya-abdul-mateen-ii",
+    "name": "Yahya Abdul-Mateen II",
+    "bio": "Yahya Abdul-Mateen II portrays Simon Williams / Wonder Man in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/yahya-abdul-mateen-ii.jpg"
+  },
+  {
+    "id": "charlie-cox",
+    "name": "Charlie Cox",
+    "bio": "Charlie Cox portrays Matt Murdock / Daredevil in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/charlie-cox.jpg"
+  },
+  {
+    "id": "vincent-d-onofrio",
+    "name": "Vincent D’Onofrio",
+    "bio": "Vincent D’Onofrio portrays Wilson Fisk / Kingpin in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/vincent-d-onofrio.jpg"
+  },
+  {
+    "id": "krysten-ritter",
+    "name": "Krysten Ritter",
+    "bio": "Krysten Ritter portrays Jessica Jones in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/krysten-ritter.jpg"
+  },
+  {
+    "id": "finn-jones",
+    "name": "Finn Jones",
+    "bio": "Finn Jones portrays Danny Rand / Iron Fist in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/finn-jones.jpg"
+  },
+  {
+    "id": "jon-bernthal",
+    "name": "Jon Bernthal",
+    "bio": "Jon Bernthal portrays Frank Castle / The Punisher in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jon-bernthal.jpg"
+  },
+  {
+    "id": "jeffrey-wright",
+    "name": "Jeffrey Wright",
+    "bio": "Jeffrey Wright portrays The Watcher in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jeffrey-wright.jpg"
+  },
+  {
+    "id": "ryan-reynolds",
+    "name": "Ryan Reynolds",
+    "bio": "Ryan Reynolds portrays Wade Wilson / Deadpool in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ryan-reynolds.jpg"
+  },
+  {
+    "id": "hugh-jackman",
+    "name": "Hugh Jackman",
+    "bio": "Hugh Jackman portrays Logan / Wolverine in Marvel screen stories.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/hugh-jackman.jpg"
+  },
+  {
+    "id": "terrence-howard",
+    "name": "Terrence Howard",
+    "bio": "Terrence Howard portrays James Rhodes in Iron Man.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/terrence-howard.jpg"
+  },
+  {
+    "id": "jeff-bridges",
+    "name": "Jeff Bridges",
+    "bio": "Jeff Bridges portrays Obadiah Stane in Iron Man.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jeff-bridges.jpg"
+  },
+  {
+    "id": "shaun-toub",
+    "name": "Shaun Toub",
+    "bio": "Shaun Toub portrays Ho Yinsen in Iron Man.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/shaun-toub.jpg"
+  },
+  {
+    "id": "clark-gregg",
+    "name": "Clark Gregg",
+    "bio": "Clark Gregg portrays Phil Coulson in Iron Man.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/clark-gregg.jpg"
+  },
+  {
+    "id": "jon-favreau",
+    "name": "Jon Favreau",
+    "bio": "Jon Favreau portrays Happy Hogan in Iron Man.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jon-favreau.jpg"
+  },
+  {
+    "id": "faran-tahir",
+    "name": "Faran Tahir",
+    "bio": "Faran Tahir portrays Raza in Iron Man.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/faran-tahir.jpg"
+  },
+  {
+    "id": "leslie-bibb",
+    "name": "Leslie Bibb",
+    "bio": "Leslie Bibb portrays Christine Everhart in Iron Man.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/leslie-bibb.jpg"
+  },
+  {
+    "id": "cobie-smulders",
+    "name": "Cobie Smulders",
+    "bio": "Cobie Smulders portrays Maria Hill in The Avengers (2012).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/cobie-smulders.jpg"
+  },
+  {
+    "id": "stellan-skarsgard",
+    "name": "Stellan Skarsgård",
+    "bio": "Stellan Skarsgård portrays Erik Selvig in The Avengers (2012).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/stellan-skarsgard.jpg"
+  },
+  {
+    "id": "dave-bautista",
+    "name": "Dave Bautista",
+    "bio": "Dave Bautista portrays Drax in Avengers: Infinity War.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/dave-bautista.jpg"
+  },
+  {
+    "id": "pom-klementieff",
+    "name": "Pom Klementieff",
+    "bio": "Pom Klementieff portrays Mantis in Avengers: Infinity War.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/pom-klementieff.jpg"
+  },
+  {
+    "id": "vin-diesel",
+    "name": "Vin Diesel",
+    "bio": "Vin Diesel portrays Groot in Avengers: Infinity War.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/vin-diesel.jpg"
+  },
+  {
+    "id": "peter-dinklage",
+    "name": "Peter Dinklage",
+    "bio": "Peter Dinklage portrays Eitri in Avengers: Infinity War.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/peter-dinklage.jpg"
+  },
+  {
+    "id": "tom-vaughan-lawlor",
+    "name": "Tom Vaughan-Lawlor",
+    "bio": "Tom Vaughan-Lawlor portrays Ebony Maw in Avengers: Infinity War.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tom-vaughan-lawlor.jpg"
+  },
+  {
+    "id": "carrie-coon",
+    "name": "Carrie Coon",
+    "bio": "Carrie Coon portrays Proxima Midnight in Avengers: Infinity War.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/carrie-coon.jpg"
+  },
+  {
+    "id": "michael-james-shaw",
+    "name": "Michael James Shaw",
+    "bio": "Michael James Shaw portrays Corvus Glaive in Avengers: Infinity War.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michael-james-shaw.jpg"
+  },
+  {
+    "id": "terry-notary",
+    "name": "Terry Notary",
+    "bio": "Terry Notary portrays Cull Obsidian in Avengers: Infinity War.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/terry-notary.jpg"
+  },
+  {
+    "id": "tobey-maguire",
+    "name": "Tobey Maguire",
+    "bio": "Tobey Maguire is credited as Peter Parker / Spider-Man in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tobey-maguire.jpg"
+  },
+  {
+    "id": "willem-dafoe",
+    "name": "Willem Dafoe",
+    "bio": "Willem Dafoe is credited as Norman Osborn in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/willem-dafoe.jpg"
+  },
+  {
+    "id": "alfred-molina",
+    "name": "Alfred Molina",
+    "bio": "Alfred Molina is credited as Otto Octavius in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/alfred-molina.jpg"
+  },
+  {
+    "id": "andrew-garfield",
+    "name": "Andrew Garfield",
+    "bio": "Andrew Garfield is credited as Peter Parker / Spider-Man in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/andrew-garfield.jpg"
+  },
+  {
+    "id": "tom-hardy",
+    "name": "Tom Hardy",
+    "bio": "Tom Hardy is credited as Eddie Brock / Venom in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tom-hardy.jpg"
+  },
+  {
+    "id": "nicolas-cage",
+    "name": "Nicolas Cage",
+    "bio": "Nicolas Cage is credited as Johnny Blaze and Ben Reilly in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/nicolas-cage.jpg"
+  },
+  {
+    "id": "shameik-moore",
+    "name": "Shameik Moore",
+    "bio": "Shameik Moore is credited as Miles Morales in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/shameik-moore.jpg"
+  },
+  {
+    "id": "wesley-snipes",
+    "name": "Wesley Snipes",
+    "bio": "Wesley Snipes is credited as Blade in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/wesley-snipes.jpg"
+  },
+  {
+    "id": "bill-bixby",
+    "name": "Bill Bixby",
+    "bio": "Bill Bixby is credited as David Banner in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/bill-bixby.jpg"
+  },
+  {
+    "id": "edward-norton",
+    "name": "Edward Norton",
+    "bio": "Edward Norton is credited as Bruce Banner in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/edward-norton.jpg"
+  },
+  {
+    "id": "harrison-ford",
+    "name": "Harrison Ford",
+    "bio": "Harrison Ford is credited as Thaddeus Ross in the Marvel screen archive.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/harrison-ford.jpg"
+  },
+  {
+    "id": "mark-fergus",
+    "name": "Mark Fergus",
+    "bio": "Mark Fergus is credited on Iron Man.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "hawk-ostby",
+    "name": "Hawk Ostby",
+    "bio": "Hawk Ostby is credited on Iron Man.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "art-marcum",
+    "name": "Art Marcum",
+    "bio": "Art Marcum is credited on Iron Man.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "matt-holloway",
+    "name": "Matt Holloway",
+    "bio": "Matt Holloway is credited on Iron Man.",
+    "roles": [
+      "Writer"
+    ]
+  },
+  {
+    "id": "joss-whedon",
+    "name": "Joss Whedon",
+    "bio": "Joss Whedon is credited on The Avengers (2012).",
+    "roles": [
+      "Director"
+    ],
+    "image": "images/people/joss-whedon.jpg"
+  },
+  {
+    "id": "zak-penn",
+    "name": "Zak Penn",
+    "bio": "Zak Penn is credited on The Avengers (2012).",
+    "roles": [
+      "Writer"
+    ],
+    "image": "images/people/zak-penn.jpg"
+  },
+  {
+    "id": "christopher-markus",
+    "name": "Christopher Markus",
+    "bio": "Christopher Markus is credited on Avengers: Infinity War.",
+    "roles": [
+      "Writer"
+    ]
+  },
 ];
