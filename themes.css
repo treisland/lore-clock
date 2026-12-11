@@ -889,3 +889,26 @@ html[data-theme="marvel-legacy"] {
 
 .lore-intro-icon-btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; }
 .lore-intro-icon-btn svg { width: 1.15rem; height: 1.15rem; flex: none; pointer-events: none; }
+
+#lore-account[hidden] {
+  display: none;
+}
+
+#lore-account-dialog {
+  width: min(24rem, calc(100% - 2rem));
+  padding: 1.25rem;
+  border: 1px solid var(--accent-primary);
+  border-radius: .75rem;
+  color: #f8fafc;
+  background: var(--bg-void);
+}
+
+#lore-account-dialog::backdrop {
+  background: rgb(0 0 0 / 75%);
+}
+
+#lore-account-dialog [data-account-actions] {
+  display: grid;
+  gap: .5rem;
+  margin-block: 1rem;
+}

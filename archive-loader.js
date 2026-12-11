@@ -2,17 +2,55 @@
   "use strict";
 
   const library = window.LORE_SHOWS = Object.create(null);
-  const index = window.LORE_ARCHIVE_INDEX;
+  const config = window.LORE_CONFIG;
+  const staticDirectory = {
+    catalog: window.LORE_CATALOG,
+    folders: window.LORE_FOLDERS,
+    people: window.LORE_PEOPLE,
+    itemIndex: window.LORE_ARCHIVE_INDEX,
+  };
   const pending = new Map();
+  let directory = staticDirectory;
 
-  function fetchShow(id) {
-    if (!Object.hasOwn(index, id)) return Promise.reject(new Error("Unknown archive"));
-    if (library[id]) return Promise.resolve(library[id]);
-    if (pending.has(id)) return pending.get(id);
+  async function publicJson(path) {
+    const response = await fetch(config.apiBase + path, {
+      credentials: "omit",
+      signal: AbortSignal.timeout(4500),
+    });
+    if (!response.ok) throw new Error("Archive API unavailable");
+    return response.json();
+  }
 
-    const request = new Promise((resolve, reject) => {
+  async function loadDirectory() {
+    if (config.archiveSource === "api") {
+      try {
+        const next = await publicJson("/api/v1/catalog");
+        if (!Array.isArray(next.catalog) || !next.catalog.length || !Array.isArray(next.folders) ||
+            !Array.isArray(next.people) || !next.itemIndex || !/^[a-f0-9]{64}$/.test(next.release || "")) {
+          throw new Error("Invalid archive directory");
+        }
+        const itemIndex = Object.create(null);
+        for (const entry of next.catalog) {
+          if (entry.isExternal) continue;
+          const item = next.itemIndex[entry.id];
+          if (item?.id !== entry.id || !/^[a-f0-9]{16}$/.test(item.version || "")) {
+            throw new Error("Invalid archive directory");
+          }
+          itemIndex[entry.id] = item;
+        }
+        next.itemIndex = itemIndex;
+        directory = next;
+      } catch {
+        // An unavailable API must leave the guest catalog usable.
+      }
+    }
+    return directory;
+  }
+
+  function loadStaticShow(id) {
+    return new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = "shows/" + encodeURIComponent(id) + ".js?v=" + index[id].version;
+      script.src = "shows/" + encodeURIComponent(id) + ".js?v=" + staticDirectory.itemIndex[id].version;
       script.onload = () => {
         script.remove();
         if (library[id]?.id === id) resolve(library[id]);
@@ -23,11 +61,33 @@
         reject(new Error("Archive could not be loaded"));
       };
       document.head.append(script);
-    }).finally(() => pending.delete(id));
+    });
+  }
 
+  async function loadShow(id) {
+    if (directory === staticDirectory) return loadStaticShow(id);
+    try {
+      const show = await publicJson("/api/v1/archive/" + encodeURIComponent(id) +
+        "?release=" + encodeURIComponent(directory.release));
+      if (show.id !== id || !Array.isArray(show.categories)) throw new Error("Invalid archive");
+      library[id] = show;
+      return show;
+    } catch (error) {
+      const fallback = staticDirectory.itemIndex[id];
+      if (fallback && fallback.version === directory.itemIndex[id].version) return loadStaticShow(id);
+      throw error;
+    }
+  }
+
+  function fetchShow(id) {
+    if (!Object.hasOwn(directory.itemIndex, id)) return Promise.reject(new Error("Unknown archive"));
+    if (library[id]) return Promise.resolve(library[id]);
+    if (pending.has(id)) return pending.get(id);
+
+    const request = loadShow(id).finally(() => pending.delete(id));
     pending.set(id, request);
     return request;
   }
 
-  window.LORE_ARCHIVE_SOURCE = { fetchShow };
+  window.LORE_ARCHIVE_SOURCE = { fetchShow, loadDirectory };
 })();

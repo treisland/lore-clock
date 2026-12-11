@@ -56,85 +56,97 @@
     </div>
   </dialog>
 
+  <button class="util-btn" type="button" id="lore-account" aria-haspopup="dialog" aria-controls="lore-account-dialog" hidden>Sign in</button>
+  <dialog id="lore-account-dialog" aria-labelledby="lore-account-title">
+    <h2 id="lore-account-title">Lore-Clock account</h2>
+    <p role="status"></p>
+    <div data-account-actions></div>
+    <form method="dialog"><button class="util-btn">Close</button></form>
+  </dialog>
+  <script src="lore-config.js"></script>
   <script src="shows/people.js"></script>
   <script src="shows/registry.js"></script>
   <script src="archive-index.js"></script>
   <script src="archive-loader.js"></script>
   <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@d43f2429cadd24562c867d12a708775962b5a9c5/engine.js"></script>
   <script>
-    window.LORE_HUB = ClockHub.init({
-      storagePrefix: "loreclock",
-      queryParam: "show",
-      titleTemplate: "{title} // LORE-CLOCK",
-      showHubBar: true,
-      hubLogo: "LORE-CLOCK",
-      hubTag: "MULTI-SHOW & FILM ARCHIVE",
-      repoUrl: "https://github.com/treisland/lore-clock",
-      repoLabel: "GITHUB",
-      footerNote: "LORE-CLOCK // SPOILER-SAFE ARCHIVE",
-      browseButtonLabel: "BROWSE / SEARCH SHOWS &#9662;",
-      directoryPill: "LORE-CLOCK DIRECTORY",
-      directoryTitle: "SWITCH TV SHOW OR FILM",
-      mediumFilters: [
-        { id: "all", label: "ALL" },
-        { id: "tv", label: "TV SERIES" },
-        { id: "film", label: "FILMS" },
-        { id: "universe", label: "UNIVERSES & SERIES" },
-      ],
-      catalog: window.LORE_CATALOG,
-      folders: window.LORE_FOLDERS,
-      people: window.LORE_PEOPLE,
-      items: window.LORE_SHOWS,
-      itemIndex: window.LORE_ARCHIVE_INDEX,
-      dataSource: window.LORE_ARCHIVE_SOURCE,
-      defaultItem: "yellowjackets",
-      gateMode: "spoiler",
-      gateDefault: 4,
-      gateOptions: [
-        { value: 4, label: "SPOILERS: ALL SEASONS" },
-        { value: 3, label: "SPOILER GUARD: THRU S3" },
-        { value: 2, label: "SPOILER GUARD: THRU S2" },
-        { value: 1, label: "SPOILER GUARD: THRU S1" },
-      ],
-      sectorLabel: "ALL ZONES / ERAS",
-      modalAppearancesLabel: "KEY APPEARANCES",
-      modalConnectionsLabel: "CONNECTED DOSSIERS (CLICK TO JUMP)",
-      cardOpenHint: "OPEN DOSSIER ↵",
-      customLabel: "CUSTOM WATCH PARTY",
-      about: {
-        navLabel: "ABOUT",
-        pill: "ABOUT LORE-CLOCK",
-        title: "WHAT IS LORE-CLOCK?",
-        modalTitle: "LORE-CLOCK // ARCHIVE BRIEFING",
-        moreLabel: "READ FULL BRIEFING &#8594;",
-        description:
-          "Lore-Clock is an interactive, spoiler-safe countdown and dossier hub for mystery, sci-fi, and lore-heavy TV series and films. Track upcoming premieres, explore interconnected timelines and conspiracy boards, watch trailers in-app, and share direct links to any show or dossier.",
-        highlights: [
-          { title: "SPOILER GUARD", text: "Filter and redact late-season reveals (Thru S1–S3 or All Seasons) before browsing." },
-          { title: "3 EXPLORATION MODES", text: "Switch between the 3D Focus Carousel, Chronological Timeline, and Conspiracy Board." },
-          { title: "COUNTDOWNS & TRAILERS", text: "Live premiere clocks, custom watch-party timers, and an in-app YouTube trailer theater." },
-          { title: "SHAREABLE & OFFLINE", text: "Deep-link any show or dossier via URL, pin favorites locally, and install as an offline PWA." },
+    window.LORE_READY = (async () => {
+      const directory = await window.LORE_ARCHIVE_SOURCE.loadDirectory();
+      window.LORE_DIRECTORY = directory;
+      window.LORE_HUB = ClockHub.init({
+        storagePrefix: "loreclock",
+        queryParam: "show",
+        titleTemplate: "{title} // LORE-CLOCK",
+        showHubBar: true,
+        hubLogo: "LORE-CLOCK",
+        hubTag: "MULTI-SHOW & FILM ARCHIVE",
+        repoUrl: "https://github.com/treisland/lore-clock",
+        repoLabel: "GITHUB",
+        footerNote: "LORE-CLOCK // SPOILER-SAFE ARCHIVE",
+        browseButtonLabel: "BROWSE / SEARCH SHOWS &#9662;",
+        directoryPill: "LORE-CLOCK DIRECTORY",
+        directoryTitle: "SWITCH TV SHOW OR FILM",
+        mediumFilters: [
+          { id: "all", label: "ALL" },
+          { id: "tv", label: "TV SERIES" },
+          { id: "film", label: "FILMS" },
+          { id: "universe", label: "UNIVERSES & SERIES" },
         ],
-        sections: [
-          {
-            title: "STREAMING HUB & DISCOVERY",
-            body: "Browse active countdowns and completed series archives from the home storefront. Filter by TV series or film, search by genre or tag, and launch official trailers right inside the in-app theater modal.",
-          },
-          {
-            title: "IN-UNIVERSE DOSSIERS",
-            body: "Every archive is written strictly in-universe—covering characters, factions, locations, artifacts, and key timeline events with connected dossiers you can jump between.",
-          },
-          {
-            title: "SPOILER GUARD & PINNING",
-            body: "New to a series? Set the Spoiler Guard to your current season to redact later-season entries. Star your favorite dossiers to build a focused watch-party shortlist.",
-          },
-          {
-            title: "DIRECT SHARE LINKS",
-            body: "Every show, film, and individual dossier has a clean, shareable URL (?show=... and ?card=...) that opens recipients directly to the exact briefing—respecting their Spoiler Guard settings.",
-          },
+        catalog: directory.catalog,
+        folders: directory.folders,
+        people: directory.people,
+        items: window.LORE_SHOWS,
+        itemIndex: directory.itemIndex,
+        dataSource: window.LORE_ARCHIVE_SOURCE,
+        defaultItem: "yellowjackets",
+        gateMode: "spoiler",
+        gateDefault: 4,
+        gateOptions: [
+          { value: 4, label: "SPOILERS: ALL SEASONS" },
+          { value: 3, label: "SPOILER GUARD: THRU S3" },
+          { value: 2, label: "SPOILER GUARD: THRU S2" },
+          { value: 1, label: "SPOILER GUARD: THRU S1" },
         ],
-      },
-    });
+        sectorLabel: "ALL ZONES / ERAS",
+        modalAppearancesLabel: "KEY APPEARANCES",
+        modalConnectionsLabel: "CONNECTED DOSSIERS (CLICK TO JUMP)",
+        cardOpenHint: "OPEN DOSSIER ↵",
+        customLabel: "CUSTOM WATCH PARTY",
+        about: {
+          navLabel: "ABOUT",
+          pill: "ABOUT LORE-CLOCK",
+          title: "WHAT IS LORE-CLOCK?",
+          modalTitle: "LORE-CLOCK // ARCHIVE BRIEFING",
+          moreLabel: "READ FULL BRIEFING &#8594;",
+          description:
+            "Lore-Clock is an interactive, spoiler-safe countdown and dossier hub for mystery, sci-fi, and lore-heavy TV series and films. Track upcoming premieres, explore interconnected timelines and conspiracy boards, watch trailers in-app, and share direct links to any show or dossier.",
+          highlights: [
+            { title: "SPOILER GUARD", text: "Filter and redact late-season reveals (Thru S1–S3 or All Seasons) before browsing." },
+            { title: "3 EXPLORATION MODES", text: "Switch between the 3D Focus Carousel, Chronological Timeline, and Conspiracy Board." },
+            { title: "COUNTDOWNS & TRAILERS", text: "Live premiere clocks, custom watch-party timers, and an in-app YouTube trailer theater." },
+            { title: "SHAREABLE & OFFLINE", text: "Deep-link any show or dossier via URL, pin favorites locally, and install as an offline PWA." },
+          ],
+          sections: [
+            {
+              title: "STREAMING HUB & DISCOVERY",
+              body: "Browse active countdowns and completed series archives from the home storefront. Filter by TV series or film, search by genre or tag, and launch official trailers right inside the in-app theater modal.",
+            },
+            {
+              title: "IN-UNIVERSE DOSSIERS",
+              body: "Every archive is written strictly in-universe—covering characters, factions, locations, artifacts, and key timeline events with connected dossiers you can jump between.",
+            },
+            {
+              title: "SPOILER GUARD & PINNING",
+              body: "New to a series? Set the Spoiler Guard to your current season to redact later-season entries. Star your favorite dossiers to build a focused watch-party shortlist.",
+            },
+            {
+              title: "DIRECT SHARE LINKS",
+              body: "Every show, film, and individual dossier has a clean, shareable URL (?show=... and ?card=...) that opens recipients directly to the exact briefing—respecting their Spoiler Guard settings.",
+            },
+          ],
+        },
+      });
+    })();
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
         navigator.serviceWorker.register("./sw.js").catch(() => {});
@@ -142,5 +154,6 @@
     }
   </script>
   <script src="show-intro.js"></script>
+  <script src="auth-sync.js"></script>
 </body>
 </html>

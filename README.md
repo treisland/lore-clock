@@ -70,7 +70,19 @@ node scripts/validate-shows.mjs
 3. Open the MCU Watch Guide, follow its Iron Man archive link, then use browser Back. Verify both archive navigation and the original URL.
 4. With the service worker active, load an archive online before trying to reopen it offline. Try a different archive that has never been loaded to exercise the unavailable-archive state.
 
-The storefront currently reads public archives from the static show files. Before switching to API reads, verify that the API returns the same archive data and preserves season and installment order, continuity links, credits, themes, and spoiler rules. Stage a repeatable database import and keep a versioned static snapshot available during rollout.
+### Test sign-in and PostgreSQL-backed archives
+
+Set `apiBase` in `lore-config.js` to the trusted backend origin, or leave it empty for a same-origin API proxy. When the app runs on `localhost`, it defaults to `http://localhost:3001`. Configure the frontend origin on the server and register the server's OAuth callback with your provider. A same-origin proxy is recommended for production session cookies.
+
+1. Leave `archiveSource` set to `static` to test sign-in separately from the catalog. Open **Sign in**, choose a configured provider, and confirm **Account** appears after the callback. Sign out, reload, and confirm the guest catalog is still usable.
+2. Import a validated catalog into a staging database and set `archiveSource` to `api`. Verify the browser requests `/api/v1/catalog` at startup and `/api/v1/archive/<slug>?release=<release>` when opening a title. Repeat the Fringe and MCU checks above and compare the same routes in static mode.
+3. Stop the API and reload. Verify the versioned static catalog remains available. If an individual API archive fails after the catalog has loaded, the app can use its static counterpart when the archive versions match.
+
+Account requests use session cookies. Public archive reads omit them. Sign-in is independent of watchlist, pin, and progress sync.
+
+### Check TV premiere dates
+
+Run `node scripts/sync-tvmaze.mjs --premieres` to compare configured TV countdowns with TVMaze. The daily GitHub Actions report flags differences and missing source dates for review. Verify changes against official release information before editing the countdown in Git.
 
 ---
 

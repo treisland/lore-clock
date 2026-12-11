@@ -1,4 +1,4 @@
-(() => {
+window.LORE_READY.then(() => {
   "use strict";
 
   // Lore Clock owns this catalog layer; Clock Hub still handles archives,
@@ -9,8 +9,8 @@
 
   const byTitle = new Map();
   const byId = new Map();
-  for (const entry of window.LORE_CATALOG || []) {
-    const show = window.LORE_ARCHIVE_INDEX?.[entry.id];
+  for (const entry of window.LORE_DIRECTORY.catalog) {
+    const show = window.LORE_DIRECTORY.itemIndex[entry.id];
     if (entry.isExternal || !show || !(entry.overviewSynopsis || show.synopsis)) continue;
     const data = {
       ...entry,
@@ -617,4 +617,4 @@
   for (const id of ['ch-hub-home-btn', 'ch-hub-back-btn']) {
     document.getElementById(id)?.addEventListener('click', () => restore(archiveReturn));
   }
-})();
+});
