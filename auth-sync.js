@@ -4,6 +4,8 @@
   const labels = { pocketid: "PocketID", discord: "Discord", google: "Google", github: "GitHub" };
   const roles = { member: "Member", curator: "Curator", admin: "Admin" };
   const button = document.getElementById("lore-account");
+  const shortcut = document.getElementById("lore-studio-shortcut");
+  const jobCount = shortcut.querySelector("[data-studio-count]");
   const nameLabel = button.querySelector("[data-account-name]");
   const roleLabel = button.querySelector("[data-account-role]");
   const dialog = document.getElementById("lore-account-dialog");
@@ -15,6 +17,30 @@
   const base = window.LORE_CONFIG.apiBase;
   let pending = false;
   let studioAssets;
+  let studioRole;
+  let studioTimer;
+
+  function updateStudioRole(role) {
+    clearInterval(studioTimer);
+    studioRole = role;
+    shortcut.hidden = !role;
+    jobCount.hidden = true;
+    if (!role) return;
+    const check = async () => {
+      if (document.hidden) return;
+      try {
+        const response = await request("/api/admin/jobs?count=1");
+        if (!response.ok || studioRole !== role) return;
+        const { active } = await response.json();
+        jobCount.textContent = String(active);
+        jobCount.hidden = !Number.isInteger(active) || active < 1;
+      } catch {
+        jobCount.hidden = true;
+      }
+    };
+    check();
+    studioTimer = setInterval(check, 20000);
+  }
 
   function loadStudio() {
     if (studioAssets) return studioAssets;
@@ -41,14 +67,15 @@
     return studioAssets;
   }
 
-  async function openStudio(role) {
+  async function openStudio(role, fromAccount = true) {
     busy(true);
     try {
       await loadStudio();
-      if (!dialog.open) return;
-      dialog.close();
+      if (fromAccount && !dialog.open) return;
+      if (dialog.open) dialog.close();
       window.LoreStudio.open(role);
     } catch {
+      if (!dialog.open) dialog.showModal();
       status.textContent = "Could not open AI Studio. Try again.";
     } finally {
       busy(false);
@@ -131,6 +158,7 @@
       const { user, role, providers: connected = [] } = await res.json() || {};
       const name = user?.displayName || user?.name || "Account";
       const roleName = user && Object.hasOwn(roles, role) ? roles[role] : "";
+      updateStudioRole(user && (role === "curator" || role === "admin") ? role : null);
       nameLabel.textContent = user ? name : "Sign in";
       roleLabel.textContent = roleName;
       roleLabel.hidden = !roleName;
@@ -154,6 +182,7 @@
         }
       }
     } catch {
+      updateStudioRole(null);
       status.textContent = "Sign-in is unavailable. You can continue browsing as a guest.";
       action("Try again", refresh);
     } finally {
@@ -171,4 +200,5 @@
     if (pending) status.textContent = "Checking your account…";
     else refresh();
   };
+  shortcut.onclick = () => { if (studioRole && !pending) openStudio(studioRole, false); };
 })();
