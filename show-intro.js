@@ -35,6 +35,18 @@
   let cardAnimation;
   let activeTab = -1;
   let panelTrigger;
+  const activeAnimations = new Set();
+
+  function lockScrollDuring(effect) {
+    activeAnimations.add(effect);
+    dialog.classList.add('is-title-panel-animating');
+    const finish = () => {
+      activeAnimations.delete(effect);
+      if (!activeAnimations.size) dialog.classList.remove('is-title-panel-animating');
+    };
+    effect.finished.then(finish, finish);
+    return effect;
+  }
 
   function changeLayout(update) {
     const first = overview.getBoundingClientRect();
@@ -43,10 +55,10 @@
     if (motion.matches || !desktop.matches || !first.width) return;
     const last = overview.getBoundingClientRect();
     if (!last.width) return;
-    cardAnimation = overview.animate([
+    cardAnimation = lockScrollDuring(overview.animate([
       { transformOrigin: 'top left', transform: `translate(${first.left - last.left}px, ${first.top - last.top}px) scale(${first.width / last.width}, ${first.height / last.height})` },
       { transformOrigin: 'top left', transform: 'none' }
-    ], animation);
+    ], animation));
   }
 
   function setTab(index) {
@@ -71,10 +83,10 @@
         panel.hidden = false;
         panel.inert = false;
       });
-      if (!motion.matches) panelAnimation = panel.animate([
+      if (!motion.matches) panelAnimation = lockScrollDuring(panel.animate([
         { opacity: 0, transform: 'translateX(18px) scale(.97)' },
         { opacity: 1, transform: 'none' }
-      ], animation);
+      ], animation));
     }
     tabs[index].focus({ preventScroll: desktop.matches });
   }
@@ -101,10 +113,10 @@
       hide();
       return;
     }
-    const closing = panel.animate([
+    const closing = lockScrollDuring(panel.animate([
       { opacity: 1, transform: 'none' },
       { opacity: 0, transform: 'translateX(18px) scale(.97)' }
-    ], { ...animation, fill: 'forwards' });
+    ], { ...animation, fill: 'forwards' }));
     panelAnimation = closing;
     closing.finished.then(() => {
       if (panelAnimation !== closing) return;
