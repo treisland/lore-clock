@@ -699,3 +699,53 @@ html[data-theme="momtok-violet"] {
   --accent-gold: #f7cd95;
   --accent-gold-glow: rgba(247, 205, 149, 0.4);
 }
+
+html[data-theme="titan-walls"] {
+  --bg-void: #111610;
+  --accent-red: #b1423b;
+  --accent-red-glow: rgba(177, 66, 59, 0.34);
+  --accent-primary: #b7be75;
+  --accent-primary-glow: rgba(183, 190, 117, 0.34);
+  --accent-gold: #e9bd69;
+  --accent-gold-glow: rgba(233, 189, 105, .34);
+}
+
+html[data-theme="scrooged-carol"] {
+  --bg-void: #10131d;
+  --accent-red: #a1434c;
+  --accent-red-glow: rgba(161, 67, 76, 0.34);
+  --accent-primary: #74c9e8;
+  --accent-primary-glow: rgba(116, 201, 232, 0.34);
+  --accent-gold: #e9bd69;
+  --accent-gold-glow: rgba(233, 189, 105, .34);
+}
+
+html[data-theme="memento-polaroid"] {
+  --bg-void: #151310;
+  --accent-red: #ae5650;
+  --accent-red-glow: rgba(174, 86, 80, 0.34);
+  --accent-primary: #e3c486;
+  --accent-primary-glow: rgba(227, 196, 134, 0.34);
+  --accent-gold: #e9bd69;
+  --accent-gold-glow: rgba(233, 189, 105, .34);
+}
+
+html[data-theme="clue-manor"] {
+  --bg-void: #180f16;
+  --accent-red: #b43e65;
+  --accent-red-glow: rgba(180, 62, 101, 0.34);
+  --accent-primary: #dca7bc;
+  --accent-primary-glow: rgba(220, 167, 188, 0.34);
+  --accent-gold: #e9bd69;
+  --accent-gold-glow: rgba(233, 189, 105, .34);
+}
+
+html[data-theme="block-night"] {
+  --bg-void: #100c1a;
+  --accent-red: #dd4a78;
+  --accent-red-glow: rgba(221, 74, 120, 0.34);
+  --accent-primary: #a892ff;
+  --accent-primary-glow: rgba(168, 146, 255, 0.34);
+  --accent-gold: #e9bd69;
+  --accent-gold-glow: rgba(233, 189, 105, .34);
+}

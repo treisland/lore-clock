@@ -2977,4 +2977,682 @@ window.LORE_PEOPLE = [
       "Cast"
     ]
   },
+  {
+    "id": "alex-esmail",
+    "name": "Alex Esmail",
+    "image": "images/people/alex-esmail.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Alex Esmail is credited as Pest in Attack the Block."
+  },
+  {
+    "id": "alfre-woodard",
+    "name": "Alfre Woodard",
+    "image": "images/people/alfre-woodard.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Alfre Woodard is credited as Grace Cooley in Scrooged."
+  },
+  {
+    "id": "ayane-sakura",
+    "name": "Ayane Sakura",
+    "image": "images/people/ayane-sakura.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Ayane Sakura is credited as Gabi Braun in Attack on Titan."
+  },
+  {
+    "id": "bill-murray",
+    "name": "Bill Murray",
+    "image": "images/people/bill-murray.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Bill Murray is credited as Frank Cross in Scrooged."
+  },
+  {
+    "id": "bobcat-goldthwait",
+    "name": "Bobcat Goldthwait",
+    "image": "images/people/bobcat-goldthwait.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Bobcat Goldthwait is credited as Eliot Loudermilk in Scrooged."
+  },
+  {
+    "id": "callum-keith-rennie",
+    "name": "Callum Keith Rennie",
+    "image": "images/people/callum-keith-rennie.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Callum Keith Rennie is credited as Dodd in Memento."
+  },
+  {
+    "id": "carol-kane",
+    "name": "Carol Kane",
+    "image": "images/people/carol-kane.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Carol Kane is credited as Ghost of Christmas Present in Scrooged."
+  },
+  {
+    "id": "carrie-anne-moss",
+    "name": "Carrie-Anne Moss",
+    "image": "images/people/carrie-anne-moss.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Carrie-Anne Moss is credited as Natalie in Memento."
+  },
+  {
+    "id": "christopher-lloyd",
+    "name": "Christopher Lloyd",
+    "image": "images/people/christopher-lloyd.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Christopher Lloyd is credited as Professor Plum in Clue."
+  },
+  {
+    "id": "christopher-nolan",
+    "name": "Christopher Nolan",
+    "image": "images/people/christopher-nolan.jpg",
+    "roles": [
+      "Director",
+      "Writer"
+    ],
+    "bio": "Christopher Nolan is credited on Memento."
+  },
+  {
+    "id": "colleen-camp",
+    "name": "Colleen Camp",
+    "image": "images/people/colleen-camp.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Colleen Camp is credited as Yvette in Clue."
+  },
+  {
+    "id": "daisuke-ono",
+    "name": "Daisuke Ono",
+    "image": "images/people/daisuke-ono.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Daisuke Ono is credited as Erwin Smith in Attack on Titan."
+  },
+  {
+    "id": "david-johansen",
+    "name": "David Johansen",
+    "image": "images/people/david-johansen.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "David Johansen is credited as Ghost of Christmas Past in Scrooged."
+  },
+  {
+    "id": "eileen-brennan",
+    "name": "Eileen Brennan",
+    "image": "images/people/eileen-brennan.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Eileen Brennan is credited as Mrs. Peacock in Clue."
+  },
+  {
+    "id": "franz-drameh",
+    "name": "Franz Drameh",
+    "image": "images/people/franz-drameh.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Franz Drameh is credited as Dennis in Attack the Block."
+  },
+  {
+    "id": "guy-pearce",
+    "name": "Guy Pearce",
+    "image": "images/people/guy-pearce.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Guy Pearce is credited as Leonard Shelby in Memento."
+  },
+  {
+    "id": "hajime-isayama",
+    "name": "Hajime Isayama",
+    "image": "images/people/hajime-isayama.jpg",
+    "roles": [
+      "Creator"
+    ],
+    "bio": "Hajime Isayama is credited on Attack on Titan."
+  },
+  {
+    "id": "harriet-sansom-harris",
+    "name": "Harriet Sansom Harris",
+    "image": "images/people/harriet-sansom-harris.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Harriet Sansom Harris is credited as Mrs. Jankis in Memento."
+  },
+  {
+    "id": "hiro-shimono",
+    "name": "Hiro Shimono",
+    "image": "images/people/hiro-shimono.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Hiro Shimono is credited as Connie Springer in Attack on Titan."
+  },
+  {
+    "id": "hiroshi-kamiya",
+    "name": "Hiroshi Kamiya",
+    "image": "images/people/hiroshi-kamiya.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Hiroshi Kamiya is credited as Levi Ackerman in Attack on Titan."
+  },
+  {
+    "id": "hiroshi-tsuchida",
+    "name": "Hiroshi Tsuchida",
+    "image": "images/people/hiroshi-tsuchida.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Hiroshi Tsuchida is credited as Grisha Yeager in Attack on Titan."
+  },
+  {
+    "id": "jeffrey-kramer",
+    "name": "Jeffrey Kramer",
+    "image": "images/people/jeffrey-kramer.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Jeffrey Kramer is credited as The Motorist in Clue."
+  },
+  {
+    "id": "jodie-whittaker",
+    "name": "Jodie Whittaker",
+    "image": "images/people/jodie-whittaker.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Jodie Whittaker is credited as Sam in Attack the Block."
+  },
+  {
+    "id": "joe-cornish",
+    "name": "Joe Cornish",
+    "image": "images/people/joe-cornish.jpg",
+    "roles": [
+      "Director",
+      "Writer"
+    ],
+    "bio": "Joe Cornish is credited on Attack the Block."
+  },
+  {
+    "id": "joe-pantoliano",
+    "name": "Joe Pantoliano",
+    "image": "images/people/joe-pantoliano.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Joe Pantoliano is credited as Teddy in Memento."
+  },
+  {
+    "id": "john-boyega",
+    "name": "John Boyega",
+    "image": "images/people/john-boyega.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "John Boyega is credited as Moses in Attack the Block."
+  },
+  {
+    "id": "john-forsythe",
+    "name": "John Forsythe",
+    "image": "images/people/john-forsythe.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "John Forsythe is credited as Lew Hayward in Scrooged."
+  },
+  {
+    "id": "john-glover",
+    "name": "John Glover",
+    "image": "images/people/john-glover.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "John Glover is credited as Brice Cummings in Scrooged."
+  },
+  {
+    "id": "john-landis",
+    "name": "John Landis",
+    "image": "images/people/john-landis.jpg",
+    "roles": [
+      "Writer"
+    ],
+    "bio": "John Landis is credited on Clue."
+  },
+  {
+    "id": "john-murray",
+    "name": "John Murray",
+    "image": "images/people/john-murray.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "John Murray is credited as James Cross in Scrooged."
+  },
+  {
+    "id": "jonathan-lynn",
+    "name": "Jonathan Lynn",
+    "image": "images/people/jonathan-lynn.jpg",
+    "roles": [
+      "Director",
+      "Writer"
+    ],
+    "bio": "Jonathan Lynn is credited on Clue."
+  },
+  {
+    "id": "jonathan-nolan",
+    "name": "Jonathan Nolan",
+    "image": "images/people/jonathan-nolan.jpg",
+    "roles": [
+      "Writer"
+    ],
+    "bio": "Jonathan Nolan is credited on Memento."
+  },
+  {
+    "id": "jorja-fox",
+    "name": "Jorja Fox",
+    "image": "images/people/jorja-fox.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Jorja Fox is credited as Leonard's wife in Memento."
+  },
+  {
+    "id": "jumayn-hunter",
+    "name": "Jumayn Hunter",
+    "image": "images/people/jumayn-hunter.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Jumayn Hunter is credited as Hi-Hatz in Attack the Block."
+  },
+  {
+    "id": "karen-allen",
+    "name": "Karen Allen",
+    "image": "images/people/karen-allen.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Karen Allen is credited as Claire Phillips in Scrooged."
+  },
+  {
+    "id": "keiji-fujiwara",
+    "name": "Keiji Fujiwara",
+    "image": "images/people/keiji-fujiwara.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Keiji Fujiwara is credited as Hannes in Attack on Titan."
+  },
+  {
+    "id": "kellye-nakahara",
+    "name": "Kellye Nakahara",
+    "image": "images/people/kellye-nakahara.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Kellye Nakahara is credited as The Cook in Clue."
+  },
+  {
+    "id": "kisho-taniyama",
+    "name": "Kisho Taniyama",
+    "image": "images/people/kisho-taniyama.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Kisho Taniyama is credited as Jean Kirstein in Attack on Titan."
+  },
+  {
+    "id": "larry-holden",
+    "name": "Larry Holden",
+    "image": "images/people/larry-holden.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Larry Holden is credited as Jimmy Grantz in Memento."
+  },
+  {
+    "id": "lee-ving",
+    "name": "Lee Ving",
+    "image": "images/people/lee-ving.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Lee Ving is credited as Mr. Boddy in Clue."
+  },
+  {
+    "id": "leeon-jones",
+    "name": "Leeon Jones",
+    "image": "images/people/leeon-jones.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Leeon Jones is credited as Jerome in Attack the Block."
+  },
+  {
+    "id": "lesley-ann-warren",
+    "name": "Lesley Ann Warren",
+    "image": "images/people/lesley-ann-warren.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Lesley Ann Warren is credited as Miss Scarlet in Clue."
+  },
+  {
+    "id": "luke-treadaway",
+    "name": "Luke Treadaway",
+    "image": "images/people/luke-treadaway.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Luke Treadaway is credited as Brewis in Attack the Block."
+  },
+  {
+    "id": "madeline-kahn",
+    "name": "Madeline Kahn",
+    "image": "images/people/madeline-kahn.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Madeline Kahn is credited as Mrs. White in Clue."
+  },
+  {
+    "id": "manami-numakura",
+    "name": "Manami Numakura",
+    "image": "images/people/manami-numakura.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Manami Numakura is credited as Pieck Finger in Attack on Titan."
+  },
+  {
+    "id": "marina-inoue",
+    "name": "Marina Inoue",
+    "image": "images/people/marina-inoue.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Marina Inoue is credited as Armin Arlert in Attack on Titan."
+  },
+  {
+    "id": "mark-boone-junior",
+    "name": "Mark Boone Junior",
+    "image": "images/people/mark-boone-junior.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Mark Boone Junior is credited as Burt in Memento."
+  },
+  {
+    "id": "martin-mull",
+    "name": "Martin Mull",
+    "image": "images/people/martin-mull.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Martin Mull is credited as Colonel Mustard in Clue."
+  },
+  {
+    "id": "michael-ajao",
+    "name": "Michael Ajao",
+    "image": "images/people/michael-ajao.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Michael Ajao is credited as Mayhem in Attack the Block."
+  },
+  {
+    "id": "michael-j-pollard",
+    "name": "Michael J. Pollard",
+    "image": "images/people/michael-j-pollard.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Michael J. Pollard is credited as Herman in Scrooged."
+  },
+  {
+    "id": "michael-o-donoghue",
+    "name": "Michael O'Donoghue",
+    "image": "images/people/michael-o-donoghue.jpg",
+    "roles": [
+      "Writer"
+    ],
+    "bio": "Michael O'Donoghue is credited on Scrooged."
+  },
+  {
+    "id": "mitch-glazer",
+    "name": "Mitch Glazer",
+    "roles": [
+      "Writer"
+    ],
+    "bio": "Mitch Glazer is credited on Scrooged."
+  },
+  {
+    "id": "natsuki-hanae",
+    "name": "Natsuki Hanae",
+    "image": "images/people/natsuki-hanae.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Natsuki Hanae is credited as Falco Grice in Attack on Titan."
+  },
+  {
+    "id": "nicholas-phillips",
+    "name": "Nicholas Phillips",
+    "image": "images/people/nicholas-phillips.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Nicholas Phillips is credited as Calvin Cooley in Scrooged."
+  },
+  {
+    "id": "nick-frost",
+    "name": "Nick Frost",
+    "image": "images/people/nick-frost.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Nick Frost is credited as Ron in Attack the Block."
+  },
+  {
+    "id": "richard-donner",
+    "name": "Richard Donner",
+    "image": "images/people/richard-donner.jpg",
+    "roles": [
+      "Director"
+    ],
+    "bio": "Richard Donner is credited on Scrooged."
+  },
+  {
+    "id": "romi-park",
+    "name": "Romi Park",
+    "image": "images/people/romi-park.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Romi Park is credited as Hange Zoë in Attack on Titan."
+  },
+  {
+    "id": "ryota-osaka",
+    "name": "Ryota Osaka",
+    "image": "images/people/ryota-osaka.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Ryota Osaka is credited as Marco Bodt in Attack on Titan."
+  },
+  {
+    "id": "saki-fujita",
+    "name": "Saki Fujita",
+    "image": "images/people/saki-fujita.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Saki Fujita is credited as Ymir in Attack on Titan."
+  },
+  {
+    "id": "sammy-williams",
+    "name": "Sammy Williams",
+    "image": "images/people/sammy-williams.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Sammy Williams is credited as Probs in Attack the Block."
+  },
+  {
+    "id": "shiori-mikami",
+    "name": "Shiori Mikami",
+    "image": "images/people/shiori-mikami.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Shiori Mikami is credited as Krista Lenz in Attack on Titan."
+  },
+  {
+    "id": "simon-howard",
+    "name": "Simon Howard",
+    "image": "images/people/simon-howard.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Simon Howard is credited as Biggz in Attack the Block."
+  },
+  {
+    "id": "stephen-tobolowsky",
+    "name": "Stephen Tobolowsky",
+    "image": "images/people/stephen-tobolowsky.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Stephen Tobolowsky is credited as Sammy Jankis in Memento."
+  },
+  {
+    "id": "takehito-koyasu",
+    "name": "Takehito Koyasu",
+    "image": "images/people/takehito-koyasu.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Takehito Koyasu is credited as Zeke Yeager in Attack on Titan."
+  },
+  {
+    "id": "tetsuro-araki",
+    "name": "Tetsuro Araki",
+    "image": "images/people/tetsuro-araki.jpg",
+    "roles": [
+      "Director"
+    ],
+    "bio": "Tetsuro Araki is credited on Attack on Titan."
+  },
+  {
+    "id": "tim-curry",
+    "name": "Tim Curry",
+    "image": "images/people/tim-curry.jpg",
+    "roles": [
+      "Cast"
+    ],
+    "bio": "Tim Curry is credited as Wadsworth in Clue."
+  },
+  {
+    "id": "tomohisa-hashizume",
+    "name": "Tomohisa Hashizume",
+    "image": "images/people/tomohisa-hashizume.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Tomohisa Hashizume is credited as Bertholdt Hoover in Attack on Titan."
+  },
+  {
+    "id": "toshiki-masuda",
+    "name": "Toshiki Masuda",
+    "image": "images/people/toshiki-masuda.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Toshiki Masuda is credited as Porco Galliard in Attack on Titan."
+  },
+  {
+    "id": "yoshimasa-hosoya",
+    "name": "Yoshimasa Hosoya",
+    "image": "images/people/yoshimasa-hosoya.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Yoshimasa Hosoya is credited as Reiner Braun in Attack on Titan."
+  },
+  {
+    "id": "yoshino-takamori",
+    "name": "Yoshino Takamori",
+    "image": "images/people/yoshino-takamori.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Yoshino Takamori is credited as Carla Yeager in Attack on Titan."
+  },
+  {
+    "id": "yu-kobayashi",
+    "name": "Yu Kobayashi",
+    "image": "images/people/yu-kobayashi.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Yu Kobayashi is credited as Sasha Braus in Attack on Titan."
+  },
+  {
+    "id": "yu-shimamura",
+    "name": "Yu Shimamura",
+    "image": "images/people/yu-shimamura.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Yu Shimamura is credited as Annie Leonhart in Attack on Titan."
+  },
+  {
+    "id": "yui-ishikawa",
+    "name": "Yui Ishikawa",
+    "image": "images/people/yui-ishikawa.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Yui Ishikawa is credited as Mikasa Ackerman in Attack on Titan."
+  },
+  {
+    "id": "yuichiro-hayashi",
+    "name": "Yuichiro Hayashi",
+    "image": "images/people/yuichiro-hayashi.jpg",
+    "roles": [
+      "Director"
+    ],
+    "bio": "Yuichiro Hayashi is credited on Attack on Titan."
+  },
+  {
+    "id": "yuki-kaji",
+    "name": "Yuki Kaji",
+    "image": "images/people/yuki-kaji.jpg",
+    "roles": [
+      "Voice cast"
+    ],
+    "bio": "Yuki Kaji is credited as Eren Yeager in Attack on Titan."
+  },
+
 ];
