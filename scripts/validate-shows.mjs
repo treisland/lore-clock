@@ -501,6 +501,12 @@ function validate() {
           if (entry.dossierId !== undefined && !dossierIds.has(entry.dossierId)) {
             errors.push(`${cCtx} Unknown dossierId "${entry.dossierId}"`);
           }
+          if (group === "cast" && entry.variantId !== undefined) {
+            const dossier = dossiers.find((d) => d.id === entry.dossierId);
+            if (!dossier?.variants?.some((variant) => variant.id === entry.variantId)) {
+              errors.push(`${cCtx} Unknown variantId "${entry.variantId}" for dossier "${entry.dossierId}"`);
+            }
+          }
         });
       }
     }
