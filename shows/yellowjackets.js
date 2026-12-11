@@ -1019,6 +1019,7 @@ window.LORE_SHOWS.yellowjackets = {
   seasons: [
     {
       "season": 1,
+      overview: {"synopsis":"A plane crash strands a soccer team in the wilderness. Decades later, the survivors face renewed scrutiny.","trailer":"https://www.paramountplus.com/shows/video/EjIxrNnh7LO5n_LKIDZvU9hzP521IJ8O/"},
       "title": "Season 1",
       "episodes": [
         {
@@ -1141,6 +1142,7 @@ window.LORE_SHOWS.yellowjackets = {
     },
     {
       "season": 2,
+      overview: {"synopsis":"Winter closes in as the team struggles to survive. In the present, old secrets strain the lives the survivors have built.","trailer":"https://www.paramountplus.com/shows/video/67i9pdjP5Xo0skRjcZ_9PPqAwrmst8Lf/"},
       "title": "Season 2",
       "episodes": [
         {
@@ -1253,6 +1255,7 @@ window.LORE_SHOWS.yellowjackets = {
     },
     {
       "season": 3,
+      overview: {"synopsis":"The team faces new choices in the wilderness while the survivors contend with the past in the present.","trailer":"https://www.youtube.com/watch?v=x8FUUxj6yOA"},
       "title": "Season 3",
       "episodes": [
         {
@@ -1374,6 +1377,7 @@ window.LORE_SHOWS.yellowjackets = {
     },
     {
       "season": 4,
+      overview: {"synopsis":"Two timelines converge as the team and the adult survivors face the consequences of their choices.","trailer":"https://www.youtube.com/watch?v=zDFHivyECDU"},
       "title": "Season 4",
       "episodes": [
         {

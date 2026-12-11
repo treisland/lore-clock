@@ -38,7 +38,7 @@ An interactive, spoiler-safe countdown clock, conspiracy board, and dossier arch
 - **Catalog overviews:** Preview a title’s cover and spoiler-free synopsis before choosing **Explore dossier**. Browse the current results in order with Previous/Next or the Left/Right arrow keys. If available, **Watch trailer** opens the existing Trailer Theater over the overview. Closing the theater stops playback and returns to the same overview. Direct archive and dossier links bypass the preview.
 - **4 Exploration Modes**: **3D Carousel**, **Chronological Timeline**, **Conspiracy Board** (with `NETWORK`, `TIMELINE`, `COLUMNS`, and `RING` layouts + drag-to-rearrange persistence + continuity branch highlighting), and **Episodes / Watch Guide**.
 - **In-Universe Lens & 3D Card Flip**: Dive deeper with `Enter` into **In-Universe Lens** (`COMPACT | LIST | GRID`, `600ms` smooth card glide + Lens reveal), or press `R` / click the portrait corner badge to flip character dossiers 180° (`600ms`) to reveal their real-world actor, bio, and follow toggle.
-- **People, Credits & Search**: 193 indexed actors, directors, writers, and creators (`shows/people.js`), `CAST & CREW` modal, `⌘K` / `Ctrl+K` Command Palette (2-column grid), and in-app YouTube Trailer Theater.
+- **People, Credits & Search**: Indexed actors, directors, writers, and creators (`shows/people.js`), `CAST & CREW` modal, `⌘K` / `Ctrl+K` Command Palette (2-column grid), and in-app YouTube Trailer Theater.
 - **Spoiler Guard & Offline PWA**: Season/era-based redaction (`Thru S1`–`S3` or `All`), shareable `?show=...&card=...` links, and service worker offline caching (`sw.js`).
 
 ---
@@ -72,7 +72,17 @@ See [AGENTS.md](AGENTS.md) for the full authoring & multi-agent architecture gui
   node scripts/new-show.mjs --slug <slug> --title "<TITLE>" --medium tv|film|universe --folders sci-fi,mystery --theme <theme-id>
   ```
   This creates `shows/<slug>.js` and `images/<slug>/` and idempotently wires `index.html`, `sw.js`, `shows/registry.js`, and `themes.css` (supports `--wire-only` for integrator merges).
+- **Season overviews and credits:** Keep synopsis and artwork metadata in the season’s `overview` and sourced career bios and `creditsLens` in `shows/people.js`.
 - **In-Universe Only:** Keep `dossiers`, `lens`, `seasons`, and `installments` strictly in-universe; real-world cast/crew belong exclusively in `credits` and `shows/people.js` (which powers the `R` / corner 3D card flip).
 - **Official Images First:** Store official promotional/publicity images locally under `images/<slug>/` or `images/people/` (only generate art if official images don't exist).
 - **Directory synopsis:** Use a short, spoiler-free premise for the catalog entry’s `subtitle`. The homepage displays up to two lines; keep the longer `synopsis` in the show file.
 - **Themes & Validation:** Define matching `html[data-theme="<id>"]` blocks in `themes.css`, and run `node scripts/validate-shows.mjs` before finishing.
+
+## Catalog and board controls
+
+- Open **Catalog Lens** from the title overview for viewing notes and links. The pilot covers Battlestar Galactica, Halloween (2018), and the MCU.
+- In the Yellowjackets overview, use the season carousel to open a synopsis, a season trailer where available, or the corresponding Episodes view. Episodes supports marking the eligible remainder of a season watched, marking selected episodes watched or unwatched, and Undo.
+- Use **Open Watch Order Board** in the Watch Guide or **Watch Order** on the dossier board. Drag the background to pan, scroll to zoom at the pointer, and drag cards directly to rearrange them. **Reset Layout** appears after a move. Use Left/Right or Home/End to navigate, **F** to focus or fit again, and Enter or double-click to open the details drawer. With the drawer open, click a card to switch details.
+- Hover, focus, or select a card to highlight its viewing path. The continuity legend highlights paths by color. The checkbox records one title, including out-of-order viewing. The double check records or clears progress through that title in its continuity. The board and guide share progress and support Undo.
+- **Connections only** narrows the dossier board to the selected dossier and its neighbors. Expand visible neighbors or restore the full board.
+- Flip a character dossier with **R** or open a profile in **Cast & Crew**. On profiles with authored content, open **Credits Lens** for sourced role and episode links. The Yellowjackets pilot updates the performer and bio when you switch Shauna's era.
