@@ -364,8 +364,8 @@ html[data-theme="supernatural-roadhouse"] {
   --accent-gold-glow: rgba(239, 187, 118, 0.42);
 }
 
-/* Winchester character stills reuse the left-image desktop layout without
-   cropping the original frames. Board drawers keep the engine's own styling. */
+/* Winchester character stills fill the left column on desktop. Keep the
+   whole frame on mobile and leave board drawers to the engine. */
 #ch-modal:not(.is-side-drawer) #ch-modal-flip-inner:has(
   #ch-m-img[style*="display: block"]:is(
     [src="images/supernatural/s1e05.jpg"],
@@ -390,6 +390,23 @@ html[data-theme="supernatural-roadhouse"] {
     & .modal-card-front .modal-hero {
       height: auto;
       min-height: min(440px, 82vh);
+    }
+
+    & #ch-m-img {
+      object-fit: cover;
+      object-position: var(--winchester-focus-x, 50%) center !important;
+    }
+
+    & #ch-m-img[src="images/supernatural/s1e05.jpg"] {
+      --winchester-focus-x: 53%;
+    }
+
+    & #ch-m-img[src="images/supernatural/s1e06.jpg"] {
+      --winchester-focus-x: 68%;
+    }
+
+    & #ch-m-img[src="images/supernatural/s1e21.jpg"] {
+      --winchester-focus-x: 60%;
     }
 
     & .modal-card-front .modal-content {
