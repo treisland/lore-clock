@@ -444,6 +444,18 @@ html[data-theme="supernatural-roadhouse"] {
   background: linear-gradient(180deg, rgba(6, 8, 13, 0.12), transparent 28%, transparent 76%, rgba(6, 8, 13, 0.38));
 }
 
+/* Keep the complete sentence in the DOM; clamp only its visual rendering. */
+#ch-hub-home .show-tile-desc {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  flex: 0 0 auto;
+  min-height: 2.9em;
+  max-height: 2.9em;
+}
+
 @media (max-width: 600px) {
   #ch-hub-home .show-tile-cover {
     aspect-ratio: 5 / 4;

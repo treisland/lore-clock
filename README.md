@@ -73,4 +73,5 @@ See [AGENTS.md](AGENTS.md) for the full authoring & multi-agent architecture gui
   This creates `shows/<slug>.js` and `images/<slug>/` and idempotently wires `index.html`, `sw.js`, `shows/registry.js`, and `themes.css` (supports `--wire-only` for integrator merges).
 - **In-Universe Only:** Keep `dossiers`, `lens`, `seasons`, and `installments` strictly in-universe; real-world cast/crew belong exclusively in `credits` and `shows/people.js` (which powers the `R` / corner 3D card flip).
 - **Official Images First:** Store official promotional/publicity images locally under `images/<slug>/` or `images/people/` (only generate art if official images don't exist).
+- **Directory synopsis:** Use a short, spoiler-free premise for the catalog entry’s `subtitle`. The homepage displays up to two lines; keep the longer `synopsis` in the show file.
 - **Themes & Validation:** Define matching `html[data-theme="<id>"]` blocks in `themes.css`, and run `node scripts/validate-shows.mjs` before finishing.
