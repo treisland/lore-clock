@@ -659,3 +659,13 @@ html[data-theme="fringe-amber"] {
   --accent-gold: #fce398;
   --accent-gold-glow: rgba(252, 227, 152, 0.38);
 }
+
+html[data-theme="invincible-blue"] {
+  --bg-void: #071019;
+  --accent-red: #f06458;
+  --accent-red-glow: rgba(240, 100, 88, 0.48);
+  --accent-primary: #4bc7f5;
+  --accent-primary-glow: rgba(75, 199, 245, 0.44);
+  --accent-gold: #ffd44e;
+  --accent-gold-glow: rgba(255, 212, 78, 0.42);
+}

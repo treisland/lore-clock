@@ -224,4 +224,16 @@ window.LORE_CATALOG = [
     tags: ["fringe science", "FBI", "investigation", "archive"],
     isExternal: false,
   },
+  {
+    id: "invincible",
+    medium: "tv",
+    title: "INVINCIBLE",
+    subtitle: "A teenager inherits his father’s powers and learns what it takes to defend Earth.",
+    overviewSynopsis: "Seventeen-year-old Mark Grayson develops powers and starts training with his father, Earth’s most famous superhero. As Mark finds his place among other young heroes, keeping up with school, family, and rescues proves harder than he expected.",
+    coverImage: "images/invincible/cover.jpg",
+    coverPos: "center center",
+    folders: ["sci-fi","multiverse"],
+    tags: ["animation", "superheroes", "sci-fi", "multiverse", "countdown"],
+    isExternal: false,
+  },
 ];

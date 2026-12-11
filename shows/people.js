@@ -2230,4 +2230,220 @@ window.LORE_PEOPLE = [
     ],
     "image": "images/people/ever-carradine.jpg"
   },
+  {
+    "id": "andrew-rannells",
+    "name": "Andrew Rannells",
+    "bio": "Andrew Rannells voices William Clockwell in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/andrew-rannells.jpg"
+  },
+  {
+    "id": "ben-schwartz",
+    "name": "Ben Schwartz",
+    "bio": "Ben Schwartz voices Shapesmith in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ben-schwartz.jpg"
+  },
+  {
+    "id": "chris-diamantopoulos",
+    "name": "Chris Diamantopoulos",
+    "bio": "Chris Diamantopoulos voices Donald Ferguson in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/chris-diamantopoulos.jpg"
+  },
+  {
+    "id": "christian-convery",
+    "name": "Christian Convery",
+    "bio": "Christian Convery voices Oliver Grayson in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/christian-convery.jpg"
+  },
+  {
+    "id": "clancy-brown",
+    "name": "Clancy Brown",
+    "bio": "Clancy Brown voices Damien Darkblood in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/clancy-brown.jpg"
+  },
+  {
+    "id": "gillian-jacobs",
+    "name": "Gillian Jacobs",
+    "bio": "Gillian Jacobs voices Samantha Eve Wilkins / Atom Eve in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/gillian-jacobs.jpg"
+  },
+  {
+    "id": "grey-delisle",
+    "name": "Grey DeLisle",
+    "bio": "Grey DeLisle voices Amanda / Monster Girl in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/grey-delisle.jpg"
+  },
+  {
+    "id": "jay-pharoah",
+    "name": "Jay Pharoah",
+    "bio": "Jay Pharoah voices Zandale Randolph / Bulletproof in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jay-pharoah.jpg"
+  },
+  {
+    "id": "jk-simmons",
+    "name": "J.K. Simmons",
+    "bio": "J.K. Simmons voices Nolan Grayson / Omni-Man in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jk-simmons.jpg"
+  },
+  {
+    "id": "kevin-michael-richardson",
+    "name": "Kevin Michael Richardson",
+    "bio": "Kevin Michael Richardson voices The Mauler Twins in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kevin-michael-richardson.jpg"
+  },
+  {
+    "id": "malese-jow",
+    "name": "Malese Jow",
+    "image": "images/people/malese-jow.jpg",
+    "bio": "Malese Jow, also known professionally as Melise, voices Kate Cha in Invincible.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "mark-hamill",
+    "name": "Mark Hamill",
+    "bio": "Mark Hamill voices Art Rosenbaum in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/mark-hamill.jpg"
+  },
+  {
+    "id": "robert-kirkman",
+    "name": "Robert Kirkman",
+    "bio": "Robert Kirkman co-created the Invincible comic and created the animated adaptation.",
+    "roles": [
+      "Creator"
+    ],
+    "image": "images/people/robert-kirkman.jpg"
+  },
+  {
+    "id": "ross-marquand",
+    "name": "Ross Marquand",
+    "bio": "Ross Marquand voices The Immortal in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ross-marquand.jpg"
+  },
+  {
+    "id": "sandra-oh",
+    "name": "Sandra Oh",
+    "bio": "Sandra Oh voices Debbie Grayson in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/sandra-oh.jpg"
+  },
+  {
+    "id": "seth-rogen",
+    "name": "Seth Rogen",
+    "bio": "Seth Rogen voices Allen the Alien in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/seth-rogen.jpg"
+  },
+  {
+    "id": "sterling-k-brown",
+    "name": "Sterling K. Brown",
+    "bio": "Sterling K. Brown voices Angstrom Levy in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/sterling-k-brown.jpg"
+  },
+  {
+    "id": "steven-yeun",
+    "name": "Steven Yeun",
+    "bio": "Steven Yeun voices Mark Grayson / Invincible in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/steven-yeun.jpg"
+  },
+  {
+    "id": "walton-goggins",
+    "name": "Walton Goggins",
+    "bio": "Walton Goggins voices Cecil Stedman in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/walton-goggins.jpg"
+  },
+  {
+    "id": "zachary-quinto",
+    "name": "Zachary Quinto",
+    "bio": "Zachary Quinto voices Robot in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/zachary-quinto.jpg"
+  },
+  {
+    "id": "zazie-beetz",
+    "name": "Zazie Beetz",
+    "bio": "Zazie Beetz voices Amber Bennett in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/zazie-beetz.jpg"
+  },
+  {
+    "id": "khary-payton",
+    "name": "Khary Payton",
+    "bio": "Khary Payton voices Black Samson in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/khary-payton.jpg"
+  },
+  {
+    "id": "michael-dorn",
+    "name": "Michael Dorn",
+    "bio": "Michael Dorn voices Battle Beast in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michael-dorn.jpg"
+  },
+  {
+    "id": "peter-cullen",
+    "name": "Peter Cullen",
+    "bio": "Peter Cullen voices Thaedus in Invincible.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/peter-cullen.jpg"
+  },
 ];
