@@ -13,7 +13,7 @@ Baseline is Lore-Clock v2.7.0 and Clock Engine v1.19.0. The catalog audit covers
 | Sourced Credits Lens content | 6 cards across 4 people |
 | Watch Order Board data | 4 archives with structured guides |
 
-Use the original six dimensions plus the Card Intel. A **7** is the threshold for sufficient coverage and evidence. Scores below 7 identify the next work. A **9–10** requires broad coverage, verified factual claims, and user-flow checks. A **5–6** represents a usable but incomplete surface or an identified gap. A **1–4** represents missing or misleading information. **N/A** is reserved for entries without a meaningful viewing sequence beyond their normal episodes or single-film presentation.
+Use the original six dimensions plus Card Intel. A **7** is the threshold for sufficient coverage and evidence. Scores below 7 identify the next work. A **9–10** requires broad coverage, verified factual claims, and user-flow checks. A **5–6** represents a usable but incomplete surface or an identified gap. A **1–4** represents missing or misleading information. **N/A** is reserved for entries without a meaningful viewing sequence beyond their normal episodes or single-film presentation.
 
 The baseline ratings are triage estimates from shipped data and targeted inspection. Check authoritative sources and confirm in the running app before raising a rating. An ordered field or populated spoiler threshold establishes that a field exists. Accuracy requires checking what the viewer sees.
 
@@ -24,7 +24,7 @@ The baseline ratings are triage estimates from shipped data and targeted inspect
 | Spoiler Guard | Check setup and reveal thresholds at each supported level. Cover card images, variants, titles, relationship labels, season summaries, credits, linked destinations, and board strings. |
 | Timeline accuracy | Verify a sample of milestone anchors and reveal chronology, then inspect the remaining ordering for gaps. Use relative dates where canon is ambiguous and label separate timelines explicitly. |
 | Watch Order accuracy | Check sequence, editions, branch entry points, optional titles, prerequisites, and links. Mark-through, single-title progress, and Undo must respect the selected continuity. |
-| Card field note | Provide a meaningful in-universe label and value for each dossier and applicable variant. Omit absent or incomplete pairs safely in the UI. |
+| Card Intel | Provide a meaningful in-universe label and value for each dossier and applicable variant. Omit absent or incomplete pairs safely in the UI. |
 | Cast info | Verify major roles, actors by era or voice where applicable, and links to the correct dossiers. Add short sourced bios and sourced Credits Lens cards for high-value cross-catalog, shared-role, or crew credits. |
 
 ## Rollout order
@@ -44,9 +44,9 @@ The baseline ratings are triage estimates from shipped data and targeted inspect
 
 ## Catalog scorecard
 
-Scores below are provisional and out of 10. Card field note scores measure coverage, as complete pairs ÷ card presentations × 10, rounded to a whole score. Parent values inherited by variants count. Source accuracy and quality still need review.
+Scores below are provisional and out of 10. Card Intel scores measure coverage, as complete pairs ÷ card presentations × 10, rounded to a whole score. Parent values inherited by variants count. Source accuracy and quality still need review.
 
-| Entry | Filters | Lens | Guard | Timeline | Watch Order | Cast | Card field note |
+| Entry | Filters | Lens | Guard | Timeline | Watch Order | Cast | Card Intel |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | YELLOWJACKETS | 8 | 9 | 8 | 8 | — | 9 | 10 (23/23) |
 | FROM | 7 | 9 | 8 | 8 | — | 8 | 10 (31/31) |
@@ -103,7 +103,7 @@ Scores below are provisional and out of 10. Card field note scores measure cover
 - **Film crew**. Add verified department leads for directing, writing, cinematography, editing, music, and production design. Start with self-contained films and their linked franchise archives.
 - **Profiles**. Add concise career bios and sourced Credits Lens cards for roles shared across eras, cross-catalog credits, and notable crew work. Apply Spoiler Guard to role names, cards, and destinations that reveal protected details.
 
-### Card field notes and missing values
+### Card Intel and missing values
 
 The card footer in the Warehouse 13 example uses `intelLabel` and `intelValue`. Clock Engine currently interpolates both directly in the carousel. All 19 Warehouse 13 cards omit both, including Myka, Artie, and Claudia. The separate **Field Notes** text area in an open dossier stores notes entered by the viewer.
 
