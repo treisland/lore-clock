@@ -430,3 +430,23 @@ html[data-theme="supernatural-roadhouse"] {
     }
   }
 }
+
+/* Cover-first media cards on Lore Clock's home directory only. The browse
+   picker and dossier modals keep their existing dimensions. */
+#ch-hub-home .show-tile-cover {
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 365px;
+  flex-shrink: 0;
+}
+
+#ch-hub-home .show-tile-scrim {
+  background: linear-gradient(180deg, rgba(6, 8, 13, 0.12), transparent 28%, transparent 76%, rgba(6, 8, 13, 0.38));
+}
+
+@media (max-width: 600px) {
+  #ch-hub-home .show-tile-cover {
+    aspect-ratio: 5 / 4;
+    max-height: 300px;
+  }
+}
