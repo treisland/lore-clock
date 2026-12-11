@@ -21,7 +21,8 @@ window.LORE_SHOWS.evil = {
   eyebrow: "SCIENCE, FAITH & THE SUPERNATURAL",
   subtitle: "Complete Series Archive & Papal Assessor Casebook",
   synopsis: "Skeptical forensic psychologist Kristen Bouchard teams up with Catholic seminarian David Acosta and tech contractor Ben Shakir to investigate alleged miracles, demonic possessions, and unexplainable phenomena for the Church. As their casebook grows, they collide with Leland Townsend and a covert network of sixty demonic sigil houses.",
-  coverImage: "images/evil/kristen-bouchard.jpg",
+  coverImage: "images/evil/cover.jpg",
+  coverPos: "center 26%",
   tags: ["supernatural", "mystery", "horror", "psychological", "church", "completed"],
   themes: [
     { id: "evil-church", label: "ASSESSOR" },

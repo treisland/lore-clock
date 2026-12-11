@@ -883,6 +883,7 @@ window.LORE_SHOWS.halloween = {
           number: 11,
           title: "Halloween",
           year: 2018,
+          linkedItemId: "halloween-2018",
           runtime: "106 min",
           image: "images/halloween/films/halloween-2018.jpg",
           summary:

@@ -1,3 +1,4 @@
+// Additional character portraits are MGM+ series imagery cataloged by TVmaze (show 54723).
 window.LORE_SHOWS = window.LORE_SHOWS || {};
 
 window.LORE_SHOWS.from = {
@@ -786,6 +787,792 @@ window.LORE_SHOWS.from = {
         },
       ],
     },
+    {
+      "id": "jim-matthews",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "JIM MATTHEWS",
+      "subtitle": "Engineer and Matthews family father",
+      "era": "TOWNSHIP",
+      "status": "RESIDENT RECORD",
+      "accent": "gold",
+      "minSeason": 1,
+      "timelineDate": "SEASON 1 // TOWNSHIP",
+      "chronologyOrder": 1,
+      "summary": "Jim is driving his family’s RV when a fallen tree forces them onto the road that leads into town.",
+      "briefing": "After the crash, he stays with Ethan while Boyd and Kristi work to keep the boy alive until daylight. Jim looks for patterns in the roads and asks questions that more experienced residents have stopped asking.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Engineer and Matthews family father",
+      "appearances": [
+        "Long Day's Journey Into Night",
+        "Oh, the Places We'll Go"
+      ],
+      "connections": [
+        "tabitha-matthews",
+        "julie-matthews",
+        "ethan-matthews",
+        "choosing-day"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "After the crash, he stays with Ethan while Boyd and Kristi work to keep the boy alive until daylight.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "Jim looks for patterns in the roads and asks questions that more experienced residents have stopped asking.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "CASE DETAIL",
+          "value": "When neighbors build a radio tower, Jim helps sustain the effort to reach someone beyond the town.",
+          "accent": "emerald",
+          "minSeason": 1
+        }
+      ],
+      "image": "images/from/jim-matthews.jpg"
+    },
+    {
+      "id": "julie-matthews",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "JULIE MATTHEWS",
+      "subtitle": "Matthews family daughter",
+      "era": "COLONY HOUSE",
+      "status": "RESIDENT RECORD",
+      "accent": "emerald",
+      "minSeason": 1,
+      "timelineDate": "SEASON 1 // COLONY HOUSE",
+      "chronologyOrder": 1,
+      "summary": "Julie arrives with her parents and Ethan and has to decide where she belongs in a town that offers few choices.",
+      "briefing": "At Choosing Day she picks Colony House, a decision her parents did not expect. She finds a source of reassurance in Fatima and Ellis outside the tensions in her own family.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Matthews family daughter",
+      "appearances": [
+        "Choosing Day",
+        "Book 74"
+      ],
+      "connections": [
+        "jim-matthews",
+        "tabitha-matthews",
+        "ethan-matthews",
+        "fatima-hassan",
+        "choosing-day"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "At Choosing Day she picks Colony House, a decision her parents did not expect.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "She finds a source of reassurance in Fatima and Ellis outside the tensions in her own family.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "LATER DEVELOPMENTS",
+          "value": "She tests what her visits to other moments can and cannot change, putting herself at risk in the process.",
+          "accent": "emerald",
+          "minSeason": 4
+        }
+      ],
+      "image": "images/from/julie-matthews.jpg"
+    },
+    {
+      "id": "ethan-matthews",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "ETHAN MATTHEWS",
+      "subtitle": "Youngest surviving Matthews child",
+      "era": "TOWNSHIP",
+      "status": "RESIDENT RECORD",
+      "accent": "emerald",
+      "minSeason": 1,
+      "timelineDate": "SEASON 1 // TOWNSHIP",
+      "chronologyOrder": 1,
+      "summary": "Ethan is badly hurt in the RV crash and must spend his first night in town waiting for help.",
+      "briefing": "He makes sense of unsettling events through the stories he knows, especially the Cromenockle’s quest. Unlike most adults, he listens to Victor without assuming that what he remembers is impossible.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Youngest surviving Matthews child",
+      "appearances": [
+        "The Way Things Are Now",
+        "A Rock and a Farway"
+      ],
+      "connections": [
+        "jim-matthews",
+        "tabitha-matthews",
+        "julie-matthews",
+        "victor-kavanaugh",
+        "the-boy-in-white"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "He makes sense of unsettling events through the stories he knows, especially the Cromenockle’s quest.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "Unlike most adults, he listens to Victor without assuming that what he remembers is impossible.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "LATER DEVELOPMENTS",
+          "value": "He joins Victor in looking for answers as the adults in his family weigh their own risks.",
+          "accent": "emerald",
+          "minSeason": 4
+        }
+      ],
+      "image": "images/from/ethan-matthews.jpg"
+    },
+    {
+      "id": "kenny-liu",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "KENNY LIU",
+      "subtitle": "Deputy and Liu family son",
+      "era": "SHERIFF’S STATION",
+      "status": "RESIDENT RECORD",
+      "accent": "emerald",
+      "minSeason": 1,
+      "timelineDate": "SEASON 1 // SHERIFF’S STATION",
+      "chronologyOrder": 2,
+      "summary": "Kenny works under Boyd, balancing the town’s need for rules with his responsibility to his parents.",
+      "briefing": "He knows how quickly a single open door or window can put a household in danger. Boyd relies on him to help keep people calm when the sheriff has to go out into the woods.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Deputy and Liu family son",
+      "appearances": [
+        "The Way Things Are Now"
+      ],
+      "connections": [
+        "boyd-stevens",
+        "tian-chen-liu",
+        "kristi-miller",
+        "sara-myers"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "He knows how quickly a single open door or window can put a household in danger.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "Boyd relies on him to help keep people calm when the sheriff has to go out into the woods.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "LATER DEVELOPMENTS",
+          "value": "His mother’s death leaves him struggling with how much more the town can ask of him.",
+          "accent": "emerald",
+          "minSeason": 3
+        }
+      ],
+      "image": "images/from/kenny-liu.jpg"
+    },
+    {
+      "id": "kristi-miller",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "KRISTI MILLER",
+      "subtitle": "Medic and clinic lead",
+      "era": "CLINIC",
+      "status": "RESIDENT RECORD",
+      "accent": "emerald",
+      "minSeason": 1,
+      "timelineDate": "SEASON 1 // CLINIC",
+      "chronologyOrder": 1,
+      "summary": "Kristi provides the closest thing the township has to emergency medical care.",
+      "briefing": "She treats Ethan in the wrecked RV with limited equipment and no way to call an ambulance. The clinic has to make do with supplies that cannot be reliably replaced.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Medic and clinic lead",
+      "appearances": [
+        "The Way Things Are Now"
+      ],
+      "connections": [
+        "ethan-matthews",
+        "kenny-liu",
+        "boyd-stevens",
+        "marielle-sinclair"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "She treats Ethan in the wrecked RV with limited equipment and no way to call an ambulance.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "The clinic has to make do with supplies that cannot be reliably replaced.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "LATER DEVELOPMENTS",
+          "value": "The arrival of Marielle, her fiancée from outside the town, brings part of Kristi’s former life into the clinic.",
+          "accent": "emerald",
+          "minSeason": 2
+        }
+      ],
+      "image": "images/from/kristi-miller.jpg"
+    },
+    {
+      "id": "ellis-stevens",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "ELLIS STEVENS",
+      "subtitle": "Colony House resident and Boyd’s son",
+      "era": "COLONY HOUSE",
+      "status": "RESIDENT RECORD",
+      "accent": "emerald",
+      "minSeason": 1,
+      "timelineDate": "SEASON 1 // COLONY HOUSE",
+      "chronologyOrder": 2,
+      "summary": "Ellis lives at Colony House, where he paints and builds a life with Fatima apart from his father.",
+      "briefing": "The distance between them is personal as well as practical. Boyd has obligations that often take him elsewhere. Together Ellis and Fatima help newer residents find their bearings in the shared house.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Colony House resident and Boyd’s son",
+      "appearances": [
+        "Choosing Day"
+      ],
+      "connections": [
+        "boyd-stevens",
+        "fatima-hassan",
+        "donna-raines",
+        "julie-matthews"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "The distance between them is personal as well as practical. Boyd has obligations that often take him elsewhere.",
+          "accent": "emerald",
+          "minSeason": 1
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "Together Ellis and Fatima help newer residents find their bearings in the shared house.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "LATER DEVELOPMENTS",
+          "value": "When Ellis needs a transfusion, Boyd has to confront what he is carrying before he can give blood.",
+          "accent": "emerald",
+          "minSeason": 2
+        }
+      ],
+      "image": "images/from/ellis-stevens.jpg"
+    },
+    {
+      "id": "father-khatri",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "FATHER KHATRI",
+      "subtitle": "Priest and confidant",
+      "era": "CHURCH",
+      "status": "RESIDENT RECORD",
+      "accent": "gold",
+      "minSeason": 1,
+      "timelineDate": "SEASON 1 // CHURCH",
+      "chronologyOrder": 2,
+      "summary": "Khatri gives residents somewhere to talk about choices they are afraid to admit elsewhere.",
+      "briefing": "He takes the settlement’s customs seriously without assuming its history is fully understood. He listens to Boyd when the sheriff has to decide how much responsibility one person can bear.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Priest and confidant",
+      "appearances": [
+        "Choosing Day",
+        "All Good Things..."
+      ],
+      "connections": [
+        "boyd-stevens",
+        "sara-myers",
+        "choosing-day"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "He takes the settlement’s customs seriously without assuming its history is fully understood.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "He listens to Boyd when the sheriff has to decide how much responsibility one person can bear.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "CASE DETAIL",
+          "value": "He hides Sara and questions her about the voices before letting the town decide what should happen to her.",
+          "accent": "emerald",
+          "minSeason": 1
+        }
+      ],
+      "image": "images/from/father-khatri.jpg"
+    },
+    {
+      "id": "tian-chen-liu",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "TIAN-CHEN LIU",
+      "subtitle": "Diner caretaker and Kenny’s mother",
+      "era": "DINER",
+      "status": "RESIDENT RECORD",
+      "accent": "gold",
+      "minSeason": 1,
+      "timelineDate": "SEASON 1 // DINER",
+      "chronologyOrder": 2,
+      "summary": "Tian-Chen keeps the diner running so residents have a regular place to eat and see one another.",
+      "briefing": "With Kenny working as deputy, she also tries to keep her family together under constant pressure. The meals she makes help the town hold on to routines that would otherwise be easy to abandon.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Diner caretaker and Kenny’s mother",
+      "appearances": [
+        "The Way Things Are Now"
+      ],
+      "connections": [
+        "kenny-liu",
+        "boyd-stevens",
+        "sara-myers"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "With Kenny working as deputy, she also tries to keep her family together under constant pressure.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "The meals she makes help the town hold on to routines that would otherwise be easy to abandon.",
+          "accent": "gold",
+          "minSeason": 1
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "LATER DEVELOPMENTS",
+          "value": "She helps Boyd secure the livestock when the creatures release the animals after dark.",
+          "accent": "emerald",
+          "minSeason": 3
+        }
+      ],
+      "image": "images/from/tian-chen-liu.jpg"
+    },
+    {
+      "id": "elgin-williams",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "ELGIN WILLIAMS",
+      "subtitle": "Bus passenger troubled by visions",
+      "era": "COLONY HOUSE",
+      "status": "RESIDENT RECORD",
+      "accent": "gold",
+      "minSeason": 2,
+      "timelineDate": "SEASON 2 // COLONY HOUSE",
+      "chronologyOrder": 5,
+      "summary": "Elgin wakes on the bus with a sense that he has seen the town before and tries to warn the other passengers.",
+      "briefing": "He knows what he remembers from dreams cannot be counted on like an ordinary memory. People who might dismiss him still have to contend with the fact that his warnings are sometimes specific.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Bus passenger troubled by visions",
+      "appearances": [
+        "Strangers in a Strange Land"
+      ],
+      "connections": [
+        "fatima-hassan",
+        "sara-myers",
+        "bakta",
+        "music-box-curse"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "He knows what he remembers from dreams cannot be counted on like an ordinary memory.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "People who might dismiss him still have to contend with the fact that his warnings are sometimes specific.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "LATER DEVELOPMENTS",
+          "value": "He follows a figure in a kimono who gives him instructions involving Fatima, without knowing whose interests he is serving.",
+          "accent": "emerald",
+          "minSeason": 3
+        }
+      ],
+      "image": "images/from/elgin-williams.jpg"
+    },
+    {
+      "id": "marielle-sinclair",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "MARIELLE SINCLAIR",
+      "subtitle": "Nurse and Kristi’s fiancée",
+      "era": "CLINIC",
+      "status": "RESIDENT RECORD",
+      "accent": "emerald",
+      "minSeason": 2,
+      "timelineDate": "SEASON 2 // CLINIC",
+      "chronologyOrder": 5,
+      "summary": "Marielle arrives on the bus and discovers that Kristi, whom she believed missing, is alive in town.",
+      "briefing": "She has medical training and understands both the possibilities and the shortages Kristi faces at the clinic. Finding each other does not automatically repair the months of uncertainty that separated them.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Nurse and Kristi’s fiancée",
+      "appearances": [
+        "The Kindness of Strangers",
+        "Ball of Magic Fire"
+      ],
+      "connections": [
+        "kristi-miller",
+        "kenny-liu",
+        "music-box-curse"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "She has medical training and understands both the possibilities and the shortages Kristi faces at the clinic.",
+          "accent": "emerald",
+          "minSeason": 2
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "Finding each other does not automatically repair the months of uncertainty that separated them.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "CASE DETAIL",
+          "value": "She is one of the residents drawn into the music-box threat, leaving Kristi with a patient she cannot treat by ordinary means.",
+          "accent": "emerald",
+          "minSeason": 2
+        }
+      ],
+      "image": "images/from/marielle-sinclair.jpg"
+    },
+    {
+      "id": "randall-kirkland",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "RANDALL KIRKLAND",
+      "subtitle": "Bus passenger and reluctant ally",
+      "era": "BUS",
+      "status": "RESIDENT RECORD",
+      "accent": "crimson",
+      "minSeason": 2,
+      "timelineDate": "SEASON 2 // BUS",
+      "chronologyOrder": 5,
+      "summary": "Randall resists rules handed to him without explanation and quickly clashes with people already in charge.",
+      "briefing": "A stay at Colony House gives way to living in the bus, which lets him keep his distance from the others. He wants proof of what people tell him, a habit that can make him miss the danger in testing it.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Bus passenger and reluctant ally",
+      "appearances": [
+        "Strangers in a Strange Land",
+        "Forest for the Trees"
+      ],
+      "connections": [
+        "donna-raines",
+        "boyd-stevens",
+        "julie-matthews",
+        "music-box-curse",
+        "dani-acosta"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "A stay at Colony House gives way to living in the bus, which lets him keep his distance from the others.",
+          "accent": "crimson",
+          "minSeason": 2
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "He wants proof of what people tell him, a habit that can make him miss the danger in testing it.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "LATER DEVELOPMENTS",
+          "value": "An ambulance rescue forces him to rely on people he has previously doubted, with consequences he has to live with afterward.",
+          "accent": "emerald",
+          "minSeason": 3
+        }
+      ],
+      "image": "images/from/randall-kirkland.jpg"
+    },
+    {
+      "id": "henry-kavanaugh",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "HENRY KAVANAUGH",
+      "subtitle": "Victor’s father",
+      "era": "CAMDEN, MAINE",
+      "status": "RESIDENT RECORD",
+      "accent": "gold",
+      "minSeason": 3,
+      "timelineDate": "SEASON 3 // CAMDEN, MAINE",
+      "chronologyOrder": 7,
+      "summary": "Henry has spent years in Camden with no convincing account of what happened to his family.",
+      "briefing": "When Tabitha finds him, she can describe things about Victor that a stranger should have no way of knowing. Miranda’s paintings show that the township occupied her thoughts long before Henry had a name for it.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Victor’s father",
+      "appearances": [
+        "When We Go",
+        "There and Back Again"
+      ],
+      "connections": [
+        "victor-kavanaugh",
+        "tabitha-matthews",
+        "the-bottle-tree"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "When Tabitha finds him, she can describe things about Victor that a stranger should have no way of knowing.",
+          "accent": "gold",
+          "minSeason": 3
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "Miranda’s paintings show that the township occupied her thoughts long before Henry had a name for it.",
+          "accent": "gold",
+          "minSeason": 3
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "CASE DETAIL",
+          "value": "Reaching the town gives him a chance to speak with Victor, who has lived most of his life without him.",
+          "accent": "emerald",
+          "minSeason": 3
+        }
+      ],
+      "image": "images/from/henry-kavanaugh.jpg"
+    },
+    {
+      "id": "dani-acosta",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "DANI ACOSTA",
+      "subtitle": "Police officer stranded in the township",
+      "era": "TOWNSHIP",
+      "status": "RESIDENT RECORD",
+      "accent": "crimson",
+      "minSeason": 3,
+      "timelineDate": "SEASON 3 // TOWNSHIP",
+      "chronologyOrder": 7,
+      "summary": "Acosta reaches town with an ambulance crew and has to react before anyone can explain the rules.",
+      "briefing": "Her training prepares her to act decisively, but it gives her no useful explanation for the creatures. The residents judge her by the harm done that night, while she tries to understand what she could have done differently.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Police officer stranded in the township",
+      "appearances": [
+        "There and Back Again"
+      ],
+      "connections": [
+        "boyd-stevens",
+        "tabitha-matthews",
+        "randall-kirkland",
+        "henry-kavanaugh"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "Her training prepares her to act decisively, but it gives her no useful explanation for the creatures.",
+          "accent": "crimson",
+          "minSeason": 3
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "The residents judge her by the harm done that night, while she tries to understand what she could have done differently.",
+          "accent": "gold",
+          "minSeason": 3
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "LATER DEVELOPMENTS",
+          "value": "Boyd tries to help her through a crisis that shows how little control either of them has over the place.",
+          "accent": "emerald",
+          "minSeason": 4
+        }
+      ],
+      "image": "images/from/dani-acosta.jpg"
+    },
+    {
+      "id": "bakta",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "BAKTA",
+      "subtitle": "Bus driver and township resident",
+      "era": "DINER",
+      "status": "RESIDENT RECORD",
+      "accent": "emerald",
+      "minSeason": 2,
+      "timelineDate": "SEASON 2 // DINER",
+      "chronologyOrder": 5,
+      "summary": "Bakta is driving the bus when its route brings a group of strangers into the settlement.",
+      "briefing": "She starts out responsible for her passengers even after it becomes clear she cannot drive them to safety. Work at the diner gives her a practical role once the bus is no longer a way out.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "Bus driver and township resident",
+      "appearances": [
+        "Strangers in a Strange Land",
+        "Ball of Magic Fire"
+      ],
+      "connections": [
+        "elgin-williams",
+        "tian-chen-liu",
+        "randall-kirkland",
+        "music-box-curse"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "She starts out responsible for her passengers even after it becomes clear she cannot drive them to safety.",
+          "accent": "emerald",
+          "minSeason": 2
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "Work at the diner gives her a practical role once the bus is no longer a way out.",
+          "accent": "gold",
+          "minSeason": 2
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "CASE DETAIL",
+          "value": "A rhyme she knows helps the residents recognize the pattern of the music-box threat.",
+          "accent": "emerald",
+          "minSeason": 2
+        }
+      ],
+      "image": "images/from/bakta.jpg"
+    },
+    {
+      "id": "sophia",
+      "imagePos": "center 12%",
+      "iconKey": "symbol",
+      "type": "townsperson",
+      "categoryLabel": "RESIDENT DOSSIER",
+      "title": "SOPHIA",
+      "subtitle": "New arrival",
+      "era": "TOWNSHIP",
+      "status": "RESIDENT RECORD",
+      "accent": "gold",
+      "minSeason": 4,
+      "timelineDate": "SEASON 4 // TOWNSHIP",
+      "chronologyOrder": 9,
+      "summary": "Sophia arrives in a town whose residents already disagree about what a newcomer can be trusted to know.",
+      "briefing": "Her arrival forces people to explain the rules again at a time when their own confidence in those rules is shaken. Small conversations and private behavior become as important to the residents as what anyone can see in the open.",
+      "intelLabel": "KNOWN ROLE",
+      "intelValue": "New arrival",
+      "appearances": [
+        "The Arrival"
+      ],
+      "connections": [
+        "boyd-stevens",
+        "donna-raines",
+        "dani-acosta"
+      ],
+      "lens": [
+        {
+          "label": "FIELD NOTE",
+          "title": "FIRST REPORT",
+          "value": "Her arrival forces people to explain the rules again at a time when their own confidence in those rules is shaken.",
+          "accent": "gold",
+          "minSeason": 4
+        },
+        {
+          "label": "PROFILE",
+          "title": "LIFE IN THE TOWNSHIP",
+          "value": "Small conversations and private behavior become as important to the residents as what anyone can see in the open.",
+          "accent": "gold",
+          "minSeason": 4
+        },
+        {
+          "label": "CASE UPDATE",
+          "title": "CASE DETAIL",
+          "value": "What she tells the people who take her in gives them new reasons to question how much they understand about her arrival.",
+          "accent": "emerald",
+          "minSeason": 4
+        }
+      ],
+      "image": "images/from/sophia.jpg"
+    },
   ],
   seasons: [
     {
@@ -800,7 +1587,8 @@ window.LORE_SHOWS.from = {
           "dossiers": [
             "boyd-stevens",
             "nocturnal-creatures",
-            "the-talismans"
+            "the-talismans",
+            "jim-matthews"
           ]
         },
         {
@@ -812,7 +1600,11 @@ window.LORE_SHOWS.from = {
             "donna-raines",
             "the-talismans",
             "nocturnal-creatures",
-            "tabitha-matthews"
+            "tabitha-matthews",
+            "ethan-matthews",
+            "kenny-liu",
+            "kristi-miller",
+            "tian-chen-liu"
           ]
         },
         {
@@ -824,7 +1616,10 @@ window.LORE_SHOWS.from = {
             "choosing-day",
             "boyd-stevens",
             "jade-herrera",
-            "donna-raines"
+            "donna-raines",
+            "julie-matthews",
+            "ellis-stevens",
+            "father-khatri"
           ]
         },
         {
@@ -836,7 +1631,8 @@ window.LORE_SHOWS.from = {
             "victor-kavanaugh",
             "farway-trees",
             "boyd-stevens",
-            "jade-herrera"
+            "jade-herrera",
+            "ethan-matthews"
           ]
         },
         {
@@ -858,7 +1654,8 @@ window.LORE_SHOWS.from = {
           "dossiers": [
             "boyd-stevens",
             "jade-herrera",
-            "tabitha-matthews"
+            "tabitha-matthews",
+            "julie-matthews"
           ]
         },
         {
@@ -870,7 +1667,8 @@ window.LORE_SHOWS.from = {
             "donna-raines",
             "fatima-hassan",
             "nocturnal-creatures",
-            "the-talismans"
+            "the-talismans",
+            "father-khatri"
           ]
         },
         {
@@ -906,7 +1704,8 @@ window.LORE_SHOWS.from = {
             "tabitha-matthews",
             "victor-kavanaugh",
             "nocturnal-creatures",
-            "boyd-stevens"
+            "boyd-stevens",
+            "jim-matthews"
           ]
         }
       ]
@@ -924,7 +1723,11 @@ window.LORE_SHOWS.from = {
             "donna-raines",
             "victor-kavanaugh",
             "tabitha-matthews",
-            "nocturnal-creatures"
+            "nocturnal-creatures",
+            "kenny-liu",
+            "elgin-williams",
+            "randall-kirkland",
+            "bakta"
           ]
         },
         {
@@ -936,7 +1739,9 @@ window.LORE_SHOWS.from = {
             "boyd-stevens",
             "music-box-curse",
             "donna-raines",
-            "nocturnal-creatures"
+            "nocturnal-creatures",
+            "kristi-miller",
+            "marielle-sinclair"
           ]
         },
         {
@@ -980,7 +1785,8 @@ window.LORE_SHOWS.from = {
           "dossiers": [
             "boyd-stevens",
             "nocturnal-creatures",
-            "donna-raines"
+            "donna-raines",
+            "ellis-stevens"
           ]
         },
         {
@@ -1002,7 +1808,8 @@ window.LORE_SHOWS.from = {
           "dossiers": [
             "music-box-curse",
             "boyd-stevens",
-            "jade-herrera"
+            "jade-herrera",
+            "randall-kirkland"
           ]
         },
         {
@@ -1013,7 +1820,9 @@ window.LORE_SHOWS.from = {
           "dossiers": [
             "music-box-curse",
             "boyd-stevens",
-            "donna-raines"
+            "donna-raines",
+            "marielle-sinclair",
+            "bakta"
           ]
         },
         {
@@ -1042,7 +1851,8 @@ window.LORE_SHOWS.from = {
           "dossiers": [
             "boyd-stevens",
             "donna-raines",
-            "nocturnal-creatures"
+            "nocturnal-creatures",
+            "tian-chen-liu"
           ]
         },
         {
@@ -1054,7 +1864,9 @@ window.LORE_SHOWS.from = {
             "boyd-stevens",
             "tabitha-matthews",
             "victor-kavanaugh",
-            "the-bottle-tree"
+            "the-bottle-tree",
+            "kenny-liu",
+            "henry-kavanaugh"
           ]
         },
         {
@@ -1077,7 +1889,10 @@ window.LORE_SHOWS.from = {
             "tabitha-matthews",
             "boyd-stevens",
             "victor-kavanaugh",
-            "nocturnal-creatures"
+            "nocturnal-creatures",
+            "randall-kirkland",
+            "henry-kavanaugh",
+            "dani-acosta"
           ]
         },
         {
@@ -1133,7 +1948,8 @@ window.LORE_SHOWS.from = {
             "boyd-stevens",
             "fatima-hassan",
             "victor-kavanaugh",
-            "angkhooey-children"
+            "angkhooey-children",
+            "elgin-williams"
           ]
         },
         {
@@ -1163,7 +1979,8 @@ window.LORE_SHOWS.from = {
             "boyd-stevens",
             "jade-herrera",
             "tabitha-matthews",
-            "nocturnal-creatures"
+            "nocturnal-creatures",
+            "sophia"
           ]
         },
         {
@@ -1185,7 +2002,10 @@ window.LORE_SHOWS.from = {
           "dossiers": [
             "boyd-stevens",
             "tabitha-matthews",
-            "victor-kavanaugh"
+            "victor-kavanaugh",
+            "julie-matthews",
+            "ethan-matthews",
+            "dani-acosta"
           ]
         },
         {
@@ -1309,7 +2129,8 @@ window.LORE_SHOWS.from = {
       },
       {
         "personId": "eion-bailey",
-        "character": "Jim Matthews"
+        "character": "Jim Matthews",
+        "dossierId": "jim-matthews"
       },
       {
         "personId": "david-alpay",
@@ -1338,19 +2159,73 @@ window.LORE_SHOWS.from = {
       },
       {
         "personId": "ricky-he",
-        "character": "Kenny Liu"
+        "character": "Kenny Liu",
+        "dossierId": "kenny-liu"
       },
       {
         "personId": "chloe-van-landschoot",
-        "character": "Kristi Miller"
+        "character": "Kristi Miller",
+        "dossierId": "kristi-miller"
       },
       {
         "personId": "corteon-moore",
-        "character": "Ellis Stevens"
+        "character": "Ellis Stevens",
+        "dossierId": "ellis-stevens"
       },
       {
         "personId": "shaun-majumder",
-        "character": "Father Khatri"
+        "character": "Father Khatri",
+        "dossierId": "father-khatri"
+      },
+      {
+        "personId": "hannah-cheramy",
+        "character": "Julie Matthews",
+        "dossierId": "julie-matthews"
+      },
+      {
+        "personId": "simon-webster",
+        "character": "Ethan Matthews",
+        "dossierId": "ethan-matthews"
+      },
+      {
+        "personId": "elizabeth-moy",
+        "character": "Tian-Chen Liu",
+        "dossierId": "tian-chen-liu"
+      },
+      {
+        "personId": "nathan-d-simmons",
+        "character": "Elgin Williams",
+        "dossierId": "elgin-williams"
+      },
+      {
+        "personId": "kaelen-ohm",
+        "character": "Marielle Sinclair",
+        "dossierId": "marielle-sinclair"
+      },
+      {
+        "personId": "aj-simmons",
+        "character": "Randall Kirkland",
+        "dossierId": "randall-kirkland"
+      },
+      {
+        "personId": "robert-joy",
+        "character": "Henry Kavanaugh",
+        "dossierId": "henry-kavanaugh"
+      },
+      {
+        "personId": "samantha-brown",
+        "character": "Dani Acosta",
+        "dossierId": "dani-acosta"
+      },
+      {
+        "personId": "angela-moore",
+        "character": "Bakta",
+        "dossierId": "bakta"
+      },
+      {
+        "personId": "julia-doyle",
+        "character": "Sophia",
+        "dossierId": "sophia"
       }
     ]
   },

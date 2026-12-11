@@ -21,7 +21,8 @@ window.LORE_SHOWS["the-good-place"] = {
   eyebrow: "ETHICS, REBOOTS & THE AFTERLIFE POINT SYSTEM",
   subtitle: "Complete Series Archive & Neighborhood 12358W Afterlife Dossier",
   synopsis: "After waking up in a utopian afterlife known as the Good Place, selfish Arizonan Eleanor Shellstrop realizes she was sent there by mistake. Determined to stay, she enlists moral philosophy professor Chidi Anagonye to teach her ethics—unaware that Neighborhood 12358W and its architect Michael harbor far deeper secrets.",
-  coverImage: "images/the-good-place/eleanor-shellstrop.jpg",
+  coverImage: "images/the-good-place/cover.jpg",
+  coverPos: "center 55%",
   tags: ["comedy", "fantasy", "philosophy", "afterlife", "completed", "archive"],
   themes: [
     { id: "tgp-good", label: "GOOD PLACE" },

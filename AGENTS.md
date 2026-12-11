@@ -34,7 +34,7 @@ Every new show, film, or universe requires:
    - Real-world cast and crew belong **exclusively** in the top-level `credits` object and `shows/people.js` (which powers the `CAST & CREW` modal and the `R` / corner 3D card flip).
    - `validate-shows.mjs` enforces real-world leak checks across all dossier copy.
 2. **Spoiler Guard Accuracy (`minSeason`)**:
-   - Set `minSeason` (`1`–`4`) accurately on every dossier and every `lens` card so the Spoiler Guard redacts later-season/late-act reveals cleanly.
+   - Set `minSeason` accurately (`1`–`4`, or through the highest listed season for longer TV series) on every dossier and every `lens` card so the Spoiler Guard redacts later-season/late-act reveals cleanly.
 3. **Official Images First**:
    - Always search for and download **official promotional/publicity images, network stills, or official posters** first, storing them locally under `images/<slug>/` (never use fragile external hotlinks).
    - Only generate custom artwork if official promotional images do not exist.
