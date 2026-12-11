@@ -13,7 +13,7 @@
     href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/treisland/clock-engine@7ba91c0a1c20115e4e81e92537c01af5211aa3e3/engine.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/treisland/clock-engine@abd5d65640f79aacff18d6015484cec270577129/engine.css" />
   <link rel="stylesheet" href="themes.css" />
 </head>
 <body>
@@ -80,7 +80,8 @@
   <script src="shows/registry.js"></script>
   <script src="archive-index.js"></script>
   <script src="archive-loader.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@7ba91c0a1c20115e4e81e92537c01af5211aa3e3/engine.js"></script>
+  <script src="library-sync.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@abd5d65640f79aacff18d6015484cec270577129/engine.js"></script>
   <script>
     window.LORE_READY = (async () => {
       const directory = await window.LORE_ARCHIVE_SOURCE.loadDirectory();
@@ -110,6 +111,7 @@
         items: window.LORE_SHOWS,
         itemIndex: directory.itemIndex,
         dataSource: window.LORE_ARCHIVE_SOURCE,
+        libraryStorage: window.LORE_LIBRARY.storage,
         defaultItem: "yellowjackets",
         gateMode: "spoiler",
         gateDefault: 4,

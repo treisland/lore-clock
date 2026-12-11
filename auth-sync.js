@@ -228,6 +228,7 @@
     if (pending) return;
     busy(true);
     try {
+      await window.LORE_LIBRARY?.flush();
       const res = await request("/api/auth/sign-out", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -251,6 +252,7 @@
       if (res.status === 404) res = await request("/api/auth/get-session");
       if (!res.ok) throw new Error("Account unavailable");
       const { user, role, providers: connected = [] } = await res.json() || {};
+      window.LORE_LIBRARY?.useAccount(user?.id || null);
       const name = user?.displayName || user?.name || "Account";
       const roleName = user && Object.hasOwn(roles, role) ? roles[role] : "";
       updateStudioRole(user && (role === "curator" || role === "admin") ? role : null);
@@ -264,7 +266,7 @@
         const providers = connected.filter(provider => Object.hasOwn(labels, provider)).map(provider => labels[provider]);
         providerValue.textContent = providers.join(", ");
         providerList.hidden = providers.length === 0;
-        status.textContent = "";
+        status.textContent = window.LORE_LIBRARY?.getStatus() || "";
         if (role === "curator" || role === "admin") action("Open AI Studio", () => openStudio(role));
         action("Sign out", signOut);
       } else if (dialog.open) {
@@ -285,6 +287,9 @@
     }
   }
 
+  document.addEventListener("lore:library-status", event => {
+    if (dialog.open && !pending) status.textContent = event.detail;
+  });
   window.LORE_READY.then(() => {
     installStudioAction("ch-m-share", "Research & edit", true);
     document.getElementById("ch-open-about")?.before(shortcut);
