@@ -886,3 +886,6 @@ html[data-theme="marvel-legacy"] {
 .lore-show-intro.is-title-panel-animating .lore-intro-panel {
   overflow: hidden;
 }
+
+.lore-intro-icon-btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; }
+.lore-intro-icon-btn svg { width: 1.15rem; height: 1.15rem; flex: none; pointer-events: none; }
