@@ -2896,4 +2896,85 @@ window.LORE_PEOPLE = [
     ],
     "image": "images/people/yassir-lester.jpg"
   },
+  {
+    "id": "taylor-frankie-paul",
+    "name": "Taylor Frankie Paul",
+    "image": "images/people/taylor-frankie-paul.jpg",
+    "bio": "Taylor Frankie Paul appears as herself on The Secret Lives of Mormon Wives.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "whitney-leavitt",
+    "name": "Whitney Leavitt",
+    "image": "images/people/whitney-leavitt.jpg",
+    "bio": "Whitney Leavitt appears as herself on The Secret Lives of Mormon Wives.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "demi-engemann",
+    "name": "Demi Engemann",
+    "image": "images/people/demi-engemann.jpg",
+    "bio": "Demi Engemann appears as herself on The Secret Lives of Mormon Wives.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jen-affleck",
+    "name": "Jen Affleck",
+    "image": "images/people/jen-affleck.jpg",
+    "bio": "Jen Affleck appears as herself on The Secret Lives of Mormon Wives.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jessi-ngatikaura",
+    "name": "Jessi Ngatikaura",
+    "image": "images/people/jessi-ngatikaura.jpg",
+    "bio": "Jessi Ngatikaura appears as herself on The Secret Lives of Mormon Wives.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "layla-taylor",
+    "name": "Layla Taylor",
+    "image": "images/people/layla-taylor.jpg",
+    "bio": "Layla Taylor appears as herself on The Secret Lives of Mormon Wives.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "mayci-neeley",
+    "name": "Mayci Neeley",
+    "image": "images/people/mayci-neeley.jpg",
+    "bio": "Mayci Neeley appears as herself on The Secret Lives of Mormon Wives.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "mikayla-matthews",
+    "name": "Mikayla Matthews",
+    "image": "images/people/mikayla-matthews.jpg",
+    "bio": "Mikayla Matthews appears as herself on The Secret Lives of Mormon Wives.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "miranda-hope",
+    "name": "Miranda Hope",
+    "image": "images/people/miranda-hope.jpg",
+    "bio": "Miranda Hope appears as herself on The Secret Lives of Mormon Wives.",
+    "roles": [
+      "Cast"
+    ]
+  },
 ];

@@ -689,3 +689,13 @@ html[data-theme="black-monday-ticker"] {
   --accent-gold: #f6c479;
   --accent-gold-glow: rgba(246, 196, 121, 0.4);
 }
+
+html[data-theme="momtok-violet"] {
+  --bg-void: #100b17;
+  --accent-red: #f480a1;
+  --accent-red-glow: rgba(244, 128, 161, 0.47);
+  --accent-primary: #d3a9ff;
+  --accent-primary-glow: rgba(211, 169, 255, 0.42);
+  --accent-gold: #f7cd95;
+  --accent-gold-glow: rgba(247, 205, 149, 0.4);
+}

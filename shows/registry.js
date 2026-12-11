@@ -5,6 +5,7 @@ window.LORE_FOLDERS = [
   { id: "horror", label: "HORROR & SLASHERS" },
   { id: "comedy", label: "COMEDY & SATIRE" },
   { id: "multiverse", label: "MULTIVERSE & HEROES" },
+  { id: "reality", label: "REALITY TV" },
 ];
 
 // Catalog subtitles are short, spoiler-free premises; the full synopsis lives in each show file.
@@ -258,6 +259,18 @@ window.LORE_CATALOG = [
     coverPos: "center 22%",
     folders: ["comedy"],
     tags: ["wall street", "satire", "1987", "trading", "archive"],
+    isExternal: false,
+  },
+  {
+    id: "the-secret-lives-of-mormon-wives",
+    medium: "tv",
+    title: "THE SECRET LIVES OF MORMON WIVES",
+    subtitle: "Utah’s MomTok creators navigate friendships, family, faith, and public life.",
+    overviewSynopsis: "The women behind MomTok share an audience and build careers together, even as they disagree about their friendships, family obligations, and what they want to make public.",
+    coverImage: "images/the-secret-lives-of-mormon-wives/cover.jpg",
+    coverPos: "center 25%",
+    folders: ["reality"],
+    tags: ["reality", "momtok", "utah", "ensemble", "archive"],
     isExternal: false,
   },
 ];
