@@ -810,7 +810,18 @@ window.LORE_PEOPLE = [
     "id": "karyn-kusama",
     "name": "Karyn Kusama",
     "image": "images/people/karyn-kusama.jpg",
-    "bio": "Karyn Kusama is a television creative featured in the Lore-Clock archive who directed for Yellowjackets.",
+    "bio": "Karyn Kusama directed Girlfight and Destroyer. She directed the Yellowjackets pilot and served as an executive producer.",
+    "bioSource": "https://www.paramountpressexpress.com/paramount-plus/shows/yellowjackets/",
+    "creditsLens": [
+      {
+        "title": "Directed the Yellowjackets pilot",
+        "summary": "Kusama directed the first episode, which introduces the team before the crash and the survivors decades later.",
+        "source": "https://www.paramountpressexpress.com/paramount-plus/shows/yellowjackets/",
+        "showId": "yellowjackets",
+        "season": 1,
+        "episode": 1
+      }
+    ],
     "roles": [
       "Director"
     ]
@@ -1009,7 +1020,26 @@ window.LORE_PEOPLE = [
     "id": "melanie-lynskey",
     "name": "Melanie Lynskey",
     "image": "images/people/melanie-lynskey.jpg",
-    "bio": "New Zealand actress acclaimed for dramatic and darkly comedic roles across film and television. In Yellowjackets, she portrays adult Shauna Shipman.",
+    "bio": "Melanie Lynskey broke out in Heavenly Creatures and went on to appear in Togetherness. She earned Emmy nominations for Yellowjackets and The Last of Us.",
+    "bioSource": "https://www.televisionacademy.com/bios/melanie-lynskey",
+    "creditsLens": [
+      {
+        "title": "Shauna in 1996",
+        "summary": "Sophie Nélisse plays Shauna in the wilderness timeline. Melanie Lynskey plays her as an adult.",
+        "source": "https://www.paramountplus.com/sneak-peak/yellowjackets-cast/",
+        "showId": "yellowjackets",
+        "dossierId": "shauna-shipman",
+        "variantId": "1996"
+      },
+      {
+        "title": "Guest role in The Last of Us",
+        "summary": "Lynskey received an Emmy nomination for her performance as Kathleen in Endure and Survive.",
+        "source": "https://www.televisionacademy.com/bios/melanie-lynskey",
+        "showId": "the-last-of-us",
+        "season": 1,
+        "episode": 5
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -1413,7 +1443,18 @@ window.LORE_PEOPLE = [
     "id": "sophie-nelisse",
     "name": "Sophie Nélisse",
     "image": "images/people/sophie-nelisse.jpg",
-    "bio": "Sophie Nélisse is a screen performer featured in the Lore-Clock archive who portrays Teen Shauna Shipman in Yellowjackets.",
+    "bio": "Sophie Nélisse starred in The Book Thief and appeared in The Rest of Us before joining Yellowjackets as teen Shauna.",
+    "bioSource": "https://www.paramountpressexpress.com/showtime/releases/?view=54013",
+    "creditsLens": [
+      {
+        "title": "Shauna in the present",
+        "summary": "Melanie Lynskey plays Shauna in the present timeline. Sophie Nélisse plays her as a teenager.",
+        "source": "https://www.paramountplus.com/sneak-peak/yellowjackets-cast/",
+        "showId": "yellowjackets",
+        "dossierId": "shauna-shipman",
+        "variantId": "present"
+      }
+    ],
     "roles": [
       "Cast"
     ]
@@ -1990,7 +2031,25 @@ window.LORE_PEOPLE = [
   {
     "id": "john-noble",
     "name": "John Noble",
-    "bio": "John Noble portrays Walter Bishop in Fringe.",
+    "bio": "John Noble plays scientist Walter Bishop in Fringe.",
+    "bioSource": "https://www.tvguide.com/tvshows/fringe/cast/1030223618/",
+    "creditsLens": [
+      {
+        "title": "Walter Bishop",
+        "summary": "Noble plays the scientist who works with the Fringe Division.",
+        "source": "https://www.tvguide.com/tvshows/fringe/cast/1030223618/",
+        "showId": "fringe",
+        "dossierId": "walter-bishop"
+      },
+      {
+        "title": "Walternate",
+        "summary": "Noble also plays Walter Bishop’s counterpart from the alternate universe.",
+        "source": "https://www.tvguide.com/tvshows/fringe/cast/1030223618/",
+        "showId": "fringe",
+        "dossierId": "walternate",
+        "minSeason": 2
+      }
+    ],
     "roles": [
       "Cast"
     ],
