@@ -90,6 +90,7 @@
   function restore(saved) {
     if (!saved || !homeVisible()) return;
     requestAnimationFrame(() => {
+      if (!homeVisible()) return;
       (triggerAt(saved) || document.getElementById('ch-home-search'))?.focus({ preventScroll: true });
       window.scrollTo({ top: saved.scroll, behavior: 'instant' });
     });
@@ -225,6 +226,10 @@
       const target = document.getElementById('ch-archive-label');
       target?.setAttribute('tabindex', '-1');
       target?.focus({ preventScroll: true });
+      // The dialog and browser history can restore the previous catalog scroll.
+      requestAnimationFrame(() => {
+        if (!homeVisible()) window.scrollTo({ top: 0, behavior: 'instant' });
+      });
     }
   }
   function leavePreview() {
