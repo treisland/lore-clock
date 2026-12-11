@@ -87,6 +87,11 @@ with `npm run worker` in the server checkout to process jobs. Studio drafts can
 be reviewed in the drawer. Public archive releases still use the snapshot
 publisher.
 
+On a published archive, use **Manage archive** to find dossiers and manage
+visibility. Open a dossier and select **Research & edit** for a before/after
+proposal. Admins publish selected fields after review. Catalog edits appear in
+API mode; the static files remain the source for the standalone catalog.
+
 ### Check TV premiere dates
 
 Run `node scripts/sync-tvmaze.mjs --premieres` to compare configured TV countdowns with TVMaze. The daily GitHub Actions report flags differences and missing source dates for review. Verify changes against official release information before editing the countdown in Git.

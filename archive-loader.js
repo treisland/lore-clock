@@ -10,6 +10,7 @@
     itemIndex: window.LORE_ARCHIVE_INDEX,
   };
   const pending = new Map();
+  const suppressionKey = "loreclock:unpublished:" + config.apiBase;
   let directory = staticDirectory;
 
   async function publicJson(path) {
@@ -25,7 +26,7 @@
     if (config.archiveSource === "api") {
       try {
         const next = await publicJson("/api/v1/catalog");
-        if (!Array.isArray(next.catalog) || !next.catalog.length || !Array.isArray(next.folders) ||
+        if (!Array.isArray(next.catalog) || !Array.isArray(next.folders) ||
             !Array.isArray(next.people) || !next.itemIndex || !/^[a-f0-9]{64}$/.test(next.release || "")) {
           throw new Error("Invalid archive directory");
         }
@@ -40,8 +41,18 @@
         }
         next.itemIndex = itemIndex;
         directory = next;
+        try { localStorage.setItem(suppressionKey, JSON.stringify(next.unpublishedSlugs || [])); } catch {}
       } catch {
-        // An unavailable API must leave the guest catalog usable.
+        try {
+          const hidden = new Set(JSON.parse(localStorage.getItem(suppressionKey) || "[]"));
+          if (hidden.size) directory = {
+            ...staticDirectory,
+            catalog: staticDirectory.catalog.filter(entry => !hidden.has(entry.id)),
+            itemIndex: Object.fromEntries(Object.entries(staticDirectory.itemIndex).filter(([id]) => !hidden.has(id))),
+          };
+        } catch {
+          // An unavailable API or storage must leave the remaining static catalog usable.
+        }
       }
     }
     return directory;
@@ -65,7 +76,7 @@
   }
 
   async function loadShow(id) {
-    if (directory === staticDirectory) return loadStaticShow(id);
+    if (!directory.release) return loadStaticShow(id);
     try {
       const show = await publicJson("/api/v1/archive/" + encodeURIComponent(id) +
         "?release=" + encodeURIComponent(directory.release));

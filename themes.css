@@ -891,6 +891,7 @@ html[data-theme="marvel-legacy"] {
 .lore-intro-icon-btn svg { width: 1.15rem; height: 1.15rem; flex: none; pointer-events: none; }
 
 #lore-account[hidden],
+.lore-studio-context[hidden],
 #lore-account [hidden],
 #lore-account-dialog [hidden] {
   display: none;

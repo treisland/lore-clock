@@ -19,11 +19,13 @@
   let studioAssets;
   let studioRole;
   let studioTimer;
+  const contextButtons = [];
 
   function updateStudioRole(role) {
     clearInterval(studioTimer);
     studioRole = role;
     shortcut.hidden = !role;
+    contextButtons.forEach(refresh => refresh());
     jobCount.hidden = true;
     if (!role) return;
     const check = async () => {
@@ -65,6 +67,41 @@
       throw error;
     });
     return studioAssets;
+  }
+
+  function installStudioAction(anchorId, label, needsCard) {
+    const anchor = document.getElementById(anchorId);
+    if (!anchor) return;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "util-btn lore-studio-context";
+    button.textContent = label;
+    const syncVisibility = () => {
+      button.hidden = !studioRole || anchor.classList.contains("hidden") || anchor.hidden;
+    };
+    anchor.after(button);
+    contextButtons.push(syncVisibility);
+    syncVisibility();
+    new MutationObserver(syncVisibility).observe(anchor, { attributes: true, attributeFilter: ["class", "hidden"] });
+    button.onclick = async () => {
+      const params = new URLSearchParams(location.search);
+      const slug = params.get("show");
+      const card = params.get("card");
+      if (!studioRole || !slug || (needsCard && !card)) return;
+      button.disabled = true;
+      try {
+        await loadStudio();
+        if (studioRole) {
+          if (needsCard) await window.LoreStudio.editPublished(studioRole, slug, card);
+          else await window.LoreStudio.manageArchive(studioRole, slug);
+        }
+      } catch {
+        dialog.showModal();
+        status.textContent = "Could not open AI Studio. Try again.";
+      } finally {
+        button.disabled = false;
+      }
+    };
   }
 
   async function openStudio(role, fromAccount = true) {
@@ -191,6 +228,8 @@
   }
 
   window.LORE_READY.then(() => {
+    installStudioAction("ch-m-share", "Research & edit", true);
+    installStudioAction("ch-share-show", "Manage archive", false);
     document.getElementById("ch-open-about")?.before(button);
     button.hidden = false;
     refresh();
