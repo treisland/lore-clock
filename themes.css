@@ -669,3 +669,13 @@ html[data-theme="invincible-blue"] {
   --accent-gold: #ffd44e;
   --accent-gold-glow: rgba(255, 212, 78, 0.42);
 }
+
+html[data-theme="dragon-ember"] {
+  --bg-void: #10090b;
+  --accent-red: #ef6263;
+  --accent-red-glow: rgba(239, 98, 99, 0.5);
+  --accent-primary: #f59862;
+  --accent-primary-glow: rgba(245, 152, 98, 0.43);
+  --accent-gold: #f7cc80;
+  --accent-gold-glow: rgba(247, 204, 128, 0.40);
+}

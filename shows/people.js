@@ -2536,4 +2536,247 @@ window.LORE_PEOPLE = [
       "Cast"
     ]
   },
+  {
+    "id": "abubakar-salim",
+    "name": "Abubakar Salim",
+    "bio": "Abubakar Salim portrays Alyn of Hull in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/abubakar-salim.jpg"
+  },
+  {
+    "id": "benjamin-evan-ainsworth",
+    "name": "Benjamin Evan Ainsworth",
+    "bio": "Benjamin Evan Ainsworth portrays Daeron Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/benjamin-evan-ainsworth.jpg"
+  },
+  {
+    "id": "bethany-antonia",
+    "name": "Bethany Antonia",
+    "bio": "Bethany Antonia portrays Baela Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/bethany-antonia.jpg"
+  },
+  {
+    "id": "clinton-liberty",
+    "name": "Clinton Liberty",
+    "bio": "Clinton Liberty portrays Addam of Hull in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/clinton-liberty.jpg"
+  },
+  {
+    "id": "emily-carey",
+    "name": "Emily Carey",
+    "bio": "Emily Carey portrays young Alicent Hightower in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/emily-carey.jpg"
+  },
+  {
+    "id": "emma-d-arcy",
+    "name": "Emma D'Arcy",
+    "bio": "Emma D'Arcy portrays Rhaenyra Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/emma-d-arcy.jpg"
+  },
+  {
+    "id": "eve-best",
+    "name": "Eve Best",
+    "bio": "Eve Best portrays Rhaenys Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/eve-best.jpg"
+  },
+  {
+    "id": "ewan-mitchell",
+    "name": "Ewan Mitchell",
+    "bio": "Ewan Mitchell portrays Aemond Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/ewan-mitchell.jpg"
+  },
+  {
+    "id": "fabien-frankel",
+    "name": "Fabien Frankel",
+    "bio": "Fabien Frankel portrays Criston Cole in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/fabien-frankel.jpg"
+  },
+  {
+    "id": "gayle-rankin",
+    "name": "Gayle Rankin",
+    "bio": "Gayle Rankin portrays Alys Rivers in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/gayle-rankin.jpg"
+  },
+  {
+    "id": "george-r-r-martin",
+    "name": "George R.R. Martin",
+    "bio": "George R.R. Martin co-created HBO’s House of the Dragon.",
+    "roles": [
+      "Creator"
+    ],
+    "image": "images/people/george-r-r-martin.jpg"
+  },
+  {
+    "id": "harry-collett",
+    "name": "Harry Collett",
+    "bio": "Harry Collett portrays Jacaerys Velaryon in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/harry-collett.jpg"
+  },
+  {
+    "id": "james-norton",
+    "name": "James Norton",
+    "bio": "James Norton portrays Ormund Hightower in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/james-norton.jpg"
+  },
+  {
+    "id": "kieran-bew",
+    "name": "Kieran Bew",
+    "bio": "Kieran Bew portrays Hugh Hammer in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kieran-bew.jpg"
+  },
+  {
+    "id": "matt-smith",
+    "name": "Matt Smith",
+    "bio": "Matt Smith portrays Daemon Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/matt-smith.jpg"
+  },
+  {
+    "id": "matthew-needham",
+    "name": "Matthew Needham",
+    "bio": "Matthew Needham portrays Larys Strong in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/matthew-needham.jpg"
+  },
+  {
+    "id": "milly-alcock",
+    "name": "Milly Alcock",
+    "bio": "Milly Alcock portrays young Rhaenyra Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/milly-alcock.jpg"
+  },
+  {
+    "id": "olivia-cooke",
+    "name": "Olivia Cooke",
+    "bio": "Olivia Cooke portrays Alicent Hightower in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/olivia-cooke.jpg"
+  },
+  {
+    "id": "paddy-considine",
+    "name": "Paddy Considine",
+    "bio": "Paddy Considine portrays Viserys I Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/paddy-considine.jpg"
+  },
+  {
+    "id": "phia-saban",
+    "name": "Phia Saban",
+    "bio": "Phia Saban portrays Helaena Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/phia-saban.jpg"
+  },
+  {
+    "id": "phoebe-campbell",
+    "name": "Phoebe Campbell",
+    "bio": "Phoebe Campbell portrays Rhaena Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/phoebe-campbell.jpg"
+  },
+  {
+    "id": "rhys-ifans",
+    "name": "Rhys Ifans",
+    "bio": "Rhys Ifans portrays Otto Hightower in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/rhys-ifans.jpg"
+  },
+  {
+    "id": "ryan-condal",
+    "name": "Ryan Condal",
+    "image": "images/people/ryan-condal.jpg",
+    "bio": "Ryan Condal co-created HBO’s House of the Dragon.",
+    "roles": [
+      "Creator"
+    ]
+  },
+  {
+    "id": "sonoya-mizuno",
+    "name": "Sonoya Mizuno",
+    "bio": "Sonoya Mizuno portrays Mysaria in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/sonoya-mizuno.jpg"
+  },
+  {
+    "id": "steve-toussaint",
+    "name": "Steve Toussaint",
+    "bio": "Steve Toussaint portrays Corlys Velaryon in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/steve-toussaint.jpg"
+  },
+  {
+    "id": "tom-bennett",
+    "name": "Tom Bennett",
+    "bio": "Tom Bennett portrays Ulf White in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tom-bennett.jpg"
+  },
+  {
+    "id": "tom-glynn-carney",
+    "name": "Tom Glynn-Carney",
+    "bio": "Tom Glynn-Carney portrays Aegon II Targaryen in House of the Dragon.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tom-glynn-carney.jpg"
+  },
 ];

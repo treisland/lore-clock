@@ -236,4 +236,16 @@ window.LORE_CATALOG = [
     tags: ["animation", "superheroes", "sci-fi", "multiverse", "countdown"],
     isExternal: false,
   },
+  {
+    id: "house-of-the-dragon",
+    medium: "tv",
+    title: "HOUSE OF THE DRAGON",
+    subtitle: "The Targaryen royal family splits over who should inherit the Iron Throne.",
+    overviewSynopsis: "King Viserys names his daughter Rhaenyra heir, forcing the great houses to weigh their oaths against their ambitions. As the Targaryens divide into rival households, the dragons that once kept the realm united become a threat to it.",
+    coverImage: "images/house-of-the-dragon/cover.jpg",
+    coverPos: "center 22%",
+    folders: ["mystery"],
+    tags: ["fantasy", "dragons", "royal succession", "westeros", "archive"],
+    isExternal: false,
+  },
 ];
