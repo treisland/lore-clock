@@ -184,4 +184,15 @@ window.LORE_CATALOG = [
     tags: ["horror", "sci-fi", "anthology", "film", "1982", "silver-shamrock", "santa-mira"],
     isExternal: false,
   },
+  {
+    id: "supernatural",
+    medium: "tv",
+    title: "SUPERNATURAL",
+    subtitle: "Seasons 1–2 Archive & Winchester Case Files",
+    coverImage: "images/supernatural/cover.jpg",
+    coverPos: "center 27%",
+    folders: ["mystery","horror"],
+    tags: ["horror", "mystery", "hunters", "road trip", "archive"],
+    isExternal: false,
+  },
 ];

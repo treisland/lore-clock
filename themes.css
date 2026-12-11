@@ -354,3 +354,12 @@ html[data-theme="hall-ends"] {
   --accent-gold-glow: rgba(249, 115, 22, 0.42);
 }
 
+html[data-theme="supernatural-roadhouse"] {
+  --bg-void: #13100d;
+  --accent-red: #ce6856;
+  --accent-red-glow: rgba(206, 104, 86, 0.55);
+  --accent-primary: #a9b78a;
+  --accent-primary-glow: rgba(169, 183, 138, 0.44);
+  --accent-gold: #efbb76;
+  --accent-gold-glow: rgba(239, 187, 118, 0.42);
+}

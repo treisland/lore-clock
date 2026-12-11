@@ -1768,5 +1768,23 @@ window.LORE_PEOPLE = [
       "Director",
       "Writer"
     ]
-  }
+  },
+  {
+    "id": "jared-padalecki",
+    "name": "Jared Padalecki",
+    "image": "images/people/jared-padalecki.jpg",
+    "bio": "Jared Padalecki portrays Sam Winchester in Supernatural.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "jensen-ackles",
+    "name": "Jensen Ackles",
+    "image": "images/people/jensen-ackles.jpg",
+    "bio": "Jensen Ackles portrays Dean Winchester in Supernatural.",
+    "roles": [
+      "Cast"
+    ]
+  },
 ];
