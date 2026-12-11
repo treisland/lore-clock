@@ -146,6 +146,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "mcu",
+    overviewLens: [
+      {
+        "title": "Where to start",
+        "summary": "Start with Iron Man for the main release path.",
+        "item": "iron-man",
+        "action": "Open Iron Man"
+      },
+      {
+        "title": "Viewing paths",
+        "summary": "The Watch Guide groups releases into phases and viewing paths.",
+        "item": "mcu",
+        "view": "episodes",
+        "action": "Open the Watch Guide"
+      }
+    ],
     medium: "universe",
     title: "MARVEL CINEMATIC UNIVERSE",
     subtitle: "Explore selected MCU chapters across Earth, space, and branching realities.",
@@ -182,6 +197,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "halloween-2018",
+    overviewLens: [
+      {
+        "title": "Before you watch",
+        "summary": "This film follows the 1978 original directly.",
+        "item": "halloween-1978",
+        "action": "Open the 1978 archive"
+      },
+      {
+        "title": "Continue the trilogy",
+        "summary": "Follow the 2018 continuity through Halloween Kills and Halloween Ends.",
+        "item": "halloween",
+        "view": "episodes",
+        "action": "Open the franchise watch guide"
+      }
+    ],
     medium: "film",
     title: "Halloween (2018)",
     subtitle: "Forty Years After the Haddonfield Murders",
@@ -382,6 +412,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "battlestar-galactica-1978",
+    overviewLens: [
+      {
+        "title": "Where to start",
+        "summary": "Begin with Saga of a Star World.",
+        "item": "battlestar-galactica-1978",
+        "view": "episodes",
+        "action": "Open the episode guide"
+      },
+      {
+        "title": "Separate continuity",
+        "summary": "The later revival retells the premise in a separate continuity.",
+        "item": "battlestar-galactica-2004",
+        "action": "Explore the revival"
+      }
+    ],
     medium: "tv",
     title: "Battlestar Galactica (1978)",
     subtitle: "The Original Colonial Fleet",
@@ -395,6 +440,21 @@ window.LORE_CATALOG = [
   },
   {
     id: "battlestar-galactica-2004",
+    overviewLens: [
+      {
+        "title": "Where to start",
+        "summary": "Watch the 2003 miniseries before Season 1.",
+        "item": "battlestar-galactica-2004",
+        "view": "episodes",
+        "action": "Open viewing notes"
+      },
+      {
+        "title": "Separate continuity",
+        "summary": "The 1978 series tells a separate version of the story.",
+        "item": "battlestar-galactica-1978",
+        "action": "Explore the original series"
+      }
+    ],
     medium: "tv",
     title: "Battlestar Galactica (2004)",
     subtitle: "The Fleet After the Fall",

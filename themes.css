@@ -809,3 +809,15 @@ html[data-theme="marvel-legacy"] {
   --accent-gold: #f59e0b;
   --accent-gold-glow: rgba(245, 158, 11, 0.42);
 }
+
+.lore-intro-extras { display: grid; gap: 1rem; margin-top: 1rem; }
+.lore-intro-extras details, .lore-season-panel { padding: .8rem; border: 1px solid var(--accent-gold); border-radius: .55rem; }
+.lore-intro-extras summary { cursor: pointer; }
+.lore-intro-extras article { margin-top: .8rem; }
+.lore-intro-extras h3 { margin: 0 0 .3rem; }
+.lore-intro-extras a { color: #ffe19a; }
+.lore-season-rail { display: flex; gap: .65rem; overflow-x: auto; padding: .3rem; }
+.lore-season-rail button { flex: 0 0 7rem; padding: .4rem; }
+.lore-season-rail img { display: block; width: 100%; height: 5rem; object-fit: cover; border-radius: .3rem; margin-bottom: .35rem; }
+.lore-season-rail button[aria-pressed="true"], .lore-season-rail button:focus-visible { outline: 2px solid #ffc34d; outline-offset: 2px; }
+.lore-season-panel a { display: inline-block; margin: .5rem; }

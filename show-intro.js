@@ -14,6 +14,7 @@
     if (entry.isExternal || !show || !(entry.overviewSynopsis || show.synopsis)) continue;
     const data = {
       ...entry,
+      seasons: show.seasons || [],
       synopsis: entry.overviewSynopsis || show.synopsis,
       scope: [show.archiveStats?.seasons, show.archiveStats?.episodes].filter(Boolean).join(' · ')
     };
@@ -22,6 +23,107 @@
   }
 
   const img = dialog.querySelector('img');
+  const extras = document.createElement('div');
+  extras.className = 'lore-intro-extras';
+  dialog.querySelector('.lore-intro-actions').after(extras);
+
+  function renderExtras(entry) {
+    extras.replaceChildren();
+    if (entry.overviewLens?.length) {
+      const lens = document.createElement('details');
+      const summary = document.createElement('summary');
+      summary.textContent = 'Catalog Lens';
+      lens.append(summary);
+      for (const note of entry.overviewLens) {
+        const card = document.createElement('article');
+        const title = document.createElement('h3');
+        const copy = document.createElement('p');
+        title.textContent = note.title;
+        copy.textContent = note.summary;
+        card.append(title, copy);
+        if (note.item) {
+          const link = document.createElement('a');
+          link.href = '?show=' + encodeURIComponent(note.item) + (note.view ? '&view=' + encodeURIComponent(note.view) : '');
+          link.textContent = note.action || 'Explore archive';
+          card.append(link);
+        }
+        lens.append(card);
+      }
+      extras.append(lens);
+    }
+    if (!entry.seasons.some(season => season.overview)) return;
+    const rail = document.createElement('div');
+    rail.className = 'lore-season-rail';
+    rail.setAttribute('role', 'group');
+    rail.setAttribute('aria-label', 'Seasons');
+    const panel = document.createElement('div');
+    panel.className = 'lore-season-panel';
+    const buttons = entry.seasons.map(season => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'util-btn';
+      const art = document.createElement('img');
+      art.alt = '';
+      art.src = season.overview?.coverImage || entry.coverImage;
+      button.append(art, 'Season ' + season.season);
+      button.onclick = () => select(season);
+      rail.append(button);
+      return button;
+    });
+    let watched = [];
+    try {
+      const saved = JSON.parse(localStorage.getItem('loreclock_watched_' + entry.id) || '[]');
+      if (Array.isArray(saved)) watched = saved.filter(code => typeof code === 'string');
+    } catch {}
+    const watchedCounts = new Map(entry.seasons.map(season => [
+      season.season,
+      (season.episodes || []).filter((episode, index) => {
+        const code = episode.code || ('S' + String(season.season).padStart(2, '0') +
+          'E' + String(episode.episode || episode.number || index + 1).padStart(2, '0'));
+        return watched.includes(code);
+      }).length
+    ]));
+    function select(season) {
+      buttons.forEach((button, index) => button.setAttribute('aria-pressed', String(entry.seasons[index] === season)));
+      panel.replaceChildren();
+      const title = document.createElement('h3');
+      title.textContent = 'Season ' + season.season;
+      panel.append(title);
+      const progress = document.createElement('p');
+      progress.textContent = (watchedCounts.get(season.season) || 0) + ' / ' + (season.episodes?.length || 0) + ' watched';
+      panel.append(progress);
+      if (season.overview?.synopsis) {
+        const copy = document.createElement('p');
+        copy.textContent = season.overview.synopsis;
+        panel.append(copy);
+      }
+      const episodes = document.createElement('button');
+      episodes.className = 'util-btn';
+      episodes.textContent = 'View episodes';
+      episodes.onclick = () => exploreArchive(season.season);
+      panel.append(episodes);
+      if (season.overview?.trailer) {
+        const link = document.createElement('a');
+        link.href = season.overview.trailer;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = season.season > 1 ? 'Watch season trailer (prior-season spoilers)' : 'Watch season trailer';
+        panel.append(link);
+      }
+    }
+    rail.onkeydown = event => {
+      if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+      const index = buttons.indexOf(document.activeElement);
+      if (index < 0) return;
+      event.preventDefault();
+      event.stopPropagation();
+      const nextIndex = (index + (event.key === 'ArrowLeft' ? -1 : 1) + buttons.length) % buttons.length;
+      buttons[nextIndex].focus();
+      select(entry.seasons[nextIndex]);
+    };
+    extras.append(rail, panel);
+    select([...entry.seasons].reverse().find(season => watchedCounts.get(season.season)) || entry.seasons[0]);
+  }
   const heading = dialog.querySelector('h2');
   const trailerButton = dialog.querySelector('[data-intro-trailer]');
   const synopsis = dialog.querySelector('.lore-intro-synopsis');
@@ -150,6 +252,7 @@
 
   function render(entry) {
     current = entry;
+    renderExtras(entry);
     trailerButton.hidden = !theater || !theaterClose || !catalogTrailer(entry.id);
     img.style.setProperty('--lore-overview-cover-position', entry.coverPos || 'center 18%');
     if (entry.coverImage) {
@@ -206,7 +309,7 @@
     restore(origin);
   }
 
-  function exploreArchive() {
+  function exploreArchive(season) {
     if (!dialog.open || !current || !origin || !homeVisible()) return;
     const tile = triggerAt({
       id: current.id,
@@ -220,6 +323,10 @@
     dialog.close();
     // Replace the overview entry directly so history cannot restore catalog scroll during archive entry.
     tile.dispatchEvent(new Event('clockhub:open-archive'));
+    if (Number.isInteger(season)) {
+      document.dispatchEvent(new CustomEvent('clockhub:open-season', { detail: { season } }));
+      return;
+    }
     const heading = document.getElementById('ch-archive-label');
     heading?.setAttribute('tabindex', '-1');
     heading?.focus({ preventScroll: true });
