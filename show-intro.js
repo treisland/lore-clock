@@ -155,7 +155,9 @@
     const allows = (threshold = 1) => threshold <= spoilerLevel;
     const notes = (entry.overviewLens || []).filter(note => allows(note.minSeason));
     triggers[0].hidden = tabs[0].hidden = !notes.length;
-    triggers[0].querySelector('span').textContent = 'Catalog Lens (' + notes.length + ')';
+    const lensLabel = 'Catalog Lens (' + notes.length + ')';
+    triggers[0].setAttribute('aria-label', lensLabel);
+    triggers[0].querySelector('.lore-intro-tooltip').textContent = lensLabel + ' · L';
     triggers[1].hidden = tabs[1].hidden = !entry.seasons.some(season => season.overview);
     if (notes.length) {
       for (const note of notes) {

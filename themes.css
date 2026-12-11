@@ -889,3 +889,29 @@ html[data-theme="marvel-legacy"] {
 
 .lore-intro-icon-btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; }
 .lore-intro-icon-btn svg { width: 1.15rem; height: 1.15rem; flex: none; pointer-events: none; }
+
+.lore-intro-icon-btn[data-intro-icon-only] { position: relative; min-width: 44px; min-height: 44px; padding: .45rem; }
+.lore-intro-tooltip {
+  position: absolute;
+  z-index: 2;
+  bottom: calc(100% + .4rem);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: .35rem .5rem;
+  border: 1px solid #475474;
+  border-radius: .4rem;
+  background: #101622;
+  color: #f1f4fb;
+  font-size: .72rem;
+  white-space: nowrap;
+  pointer-events: none;
+  visibility: hidden;
+}
+.lore-intro-icon-btn:hover .lore-intro-tooltip,
+.lore-intro-icon-btn:focus-visible .lore-intro-tooltip { visibility: visible; }
+.lore-intro-panel-head .lore-intro-tooltip {
+  top: calc(100% + .4rem);
+  bottom: auto;
+  left: 0;
+  transform: none;
+}
