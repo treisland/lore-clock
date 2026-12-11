@@ -10,8 +10,8 @@
 ## 2. Multi-Agent Parallel Workflow (Scaling to Hundreds of Shows)
 When multiple agents work in parallel to add shows/films:
 1. **Isolate Show Assets**: Each worker agent owns **only** its assigned `shows/<slug>.js` and `images/<slug>/` directory.
-2. **Use the Scaffolder**: Run `node scripts/new-show.mjs --slug <slug> --title "<TITLE>" --medium tv|film|universe --folders <folder1,folder2> --theme <theme-id>` (or copy `templates/show-template.js`) to generate `shows/<slug>.js` and wire `index.html`, `sw.js`, `shows/registry.js`, and `themes.css` cleanly.
-3. **Avoid Shared-File Collisions**: If multiple agents run concurrently on separate branches/PRs, keep shared-file edits (`index.html`, `sw.js`, `shows/registry.js`, `shows/people.js`, `themes.css`) minimal and append-only, or have a single integrator run `new-show.mjs` / merge shared registrations after workers finish `shows/<slug>.js` + `images/<slug>/`.
+2. **Use the Scaffolder**: Run `node scripts/new-show.mjs --slug <slug> --title "<TITLE>" --medium tv|film|universe --folders <folder1,folder2> --theme <theme-id>` (or copy `templates/show-template.js`) to generate `shows/<slug>.js`. The scaffolder registers the show in `shows/registry.js`, adds the theme, and rebuilds the archive index.
+3. **Avoid Shared-File Collisions**: If multiple agents run concurrently on separate branches/PRs, keep shared-file edits (`shows/registry.js`, `shows/people.js`, `themes.css`) minimal and append-only. Have a single integrator merge shared registrations or run `new-show.mjs` after workers finish `shows/<slug>.js` + `images/<slug>/`, then rebuild the generated archive index.
 4. **Mandatory Validation Gate**: Every agent **must** run `node scripts/validate-shows.mjs` and `node --check shows/<slug>.js` before finishing. Zero validation errors are required.
 
 ---
@@ -23,8 +23,8 @@ Every new show, film, or universe requires:
 3. **`themes.css`**: Every theme ID in `themes: [{ id, label }]` must have a matching `html[data-theme="<id>"]` block.
 4. **`shows/registry.js`**: Add an entry to `window.LORE_CATALOG` with `id`, `medium` (`"tv" | "film" | "universe"`), `title`, `subtitle`, `coverImage`, `folders` (must match `window.LORE_FOLDERS` IDs), `tags`, and `isExternal: false`.
 5. **`shows/people.js`**: Ensure every `personId` referenced in the show's `credits` exists in `window.LORE_PEOPLE` (with local portrait in `images/people/`).
-6. **`index.html`**: Add `<script src="shows/<slug>.js"></script>` **before** `<script src="shows/registry.js"></script>`.
-7. **`sw.js`**: Add `"./shows/<slug>.js"` to `ASSETS` and bump `CACHE_NAME` when releasing.
+6. **Archive index**: Run `node scripts/build-archive-index.mjs` after changing archive or catalog data. The loader uses each registered local slug to find `shows/<slug>.js` when needed.
+7. **`sw.js`**: The service worker caches public archive scripts on demand. Bump `CACHE_NAME` when releasing.
 
 ---
 
@@ -85,6 +85,9 @@ See `templates/show-template.js` for a complete copy-pasteable example. Key rule
 
 ## 7. Validation Commands
 ```bash
+# Rebuild the archive index
+node scripts/build-archive-index.mjs
+
 # Validate all shows, dossiers, LENS cards, images, themes, and leak checks
 node scripts/validate-shows.mjs
 

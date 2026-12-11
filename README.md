@@ -57,10 +57,20 @@ docker compose up -d --build
 # Open http://localhost:8080
 ```
 
-### Validate All Show, People & Folder Data
+### Rebuild the Archive Index and Validate
 ```bash
+node scripts/build-archive-index.mjs
 node scripts/validate-shows.mjs
 ```
+
+### Test on-demand archive loading
+
+1. Open the local storefront in a fresh browser profile. In the Network panel, verify the catalog is usable before any individual archive script loads. Open Fringe and verify its archive script loads on demand. Check the title overview and Episodes view.
+2. Open `?show=fringe&card=olivia-dunham` in a fresh tab. Confirm the dossier opens directly and that lowering the Spoiler Guard still redacts later-season content.
+3. Open the MCU Watch Guide, follow its Iron Man archive link, then use browser Back. Verify both archive navigation and the original URL.
+4. With the service worker active, load an archive online before trying to reopen it offline. Try a different archive that has never been loaded to exercise the unavailable-archive state.
+
+The storefront currently reads public archives from the static show files. Before switching to API reads, verify that the API returns the same archive data and preserves season and installment order, continuity links, credits, themes, and spoiler rules. Stage a repeatable database import and keep a versioned static snapshot available during rollout.
 
 ---
 
@@ -71,7 +81,7 @@ See [AGENTS.md](AGENTS.md) for the full authoring & multi-agent architecture gui
   ```bash
   node scripts/new-show.mjs --slug <slug> --title "<TITLE>" --medium tv|film|universe --folders sci-fi,mystery --theme <theme-id>
   ```
-  This creates `shows/<slug>.js` and `images/<slug>/` and idempotently wires `index.html`, `sw.js`, `shows/registry.js`, and `themes.css` (supports `--wire-only` for integrator merges).
+  This creates `shows/<slug>.js` and `images/<slug>/`, adds the catalog entry and theme, and regenerates the archive index. Use `--wire-only` to register an existing archive. Rebuild the index after editing archive or catalog data.
 - **Season overviews and credits:** Keep synopsis and artwork metadata in the season’s `overview` and sourced career bios and `creditsLens` in `shows/people.js`.
 - **In-Universe Only:** Keep `dossiers`, `lens`, `seasons`, and `installments` strictly in-universe; real-world cast/crew belong exclusively in `credits` and `shows/people.js` (which powers the `R` / corner 3D card flip).
 - **Official Images First:** Store official promotional/publicity images locally under `images/<slug>/` or `images/people/` (only generate art if official images don't exist).

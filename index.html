@@ -13,7 +13,7 @@
     href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/treisland/clock-engine@d4da5fc5110db53c8d7d33aa3cd87160e52b88f6/engine.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/treisland/clock-engine@d43f2429cadd24562c867d12a708775962b5a9c5/engine.css" />
   <link rel="stylesheet" href="themes.css" />
 </head>
 <body>
@@ -33,6 +33,7 @@
           <span class="lore-intro-position"></span>
           <button class="util-btn" type="button" data-intro-next>Next →</button>
         </nav>
+        <p class="mono-label" role="status" data-intro-status></p>
         <div class="lore-intro-actions">
           <button class="util-btn lore-intro-explore lore-intro-icon-btn" type="button" data-intro-explore><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19V6a1 1 0 0 1 1-1h5l2 2h8a1 1 0 0 1 1 1v3M3 19l3-8h16l-3 8H3m6-4h6"/></svg><span>Explore dossier</span></button>
           <button class="util-btn lore-intro-icon-btn" type="button" data-intro-trailer aria-haspopup="dialog" aria-controls="ch-theater-modal" aria-expanded="false" hidden><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m8 5 12 7-12 7z" fill="currentColor" stroke="none"/></svg><span>Watch trailer</span></button>
@@ -55,45 +56,11 @@
     </div>
   </dialog>
 
-  <script src="shows/yellowjackets.js"></script>
-  <script src="shows/from.js"></script>
-  <script src="shows/avengers-doomsday.js"></script>
-  <script src="shows/mcu.js"></script>
-  <script src="shows/silo.js"></script>
-  <script src="shows/severance.js"></script>
-  <script src="shows/the-last-of-us.js"></script>
-  <script src="shows/foundation.js"></script>
-  <script src="shows/for-all-mankind.js"></script>
-  <script src="shows/evil.js"></script>
-  <script src="shows/the-good-place.js"></script>
-  <script src="shows/reggie-dinkins.js"></script>
-  <script src="shows/halloween.js"></script>
-  <script src="shows/halloween-1978.js"></script>
-  <script src="shows/halloween-3-1982.js"></script>
   <script src="shows/people.js"></script>
-  <script src="shows/supernatural.js"></script>
-  <script src="shows/eureka.js"></script>
-  <script src="shows/fringe.js"></script>
-  <script src="shows/invincible.js"></script>
-  <script src="shows/house-of-the-dragon.js"></script>
-  <script src="shows/black-monday.js"></script>
-  <script src="shows/the-secret-lives-of-mormon-wives.js"></script>
-  <script src="shows/attack-on-titan.js"></script>
-  <script src="shows/scrooged.js"></script>
-  <script src="shows/memento.js"></script>
-  <script src="shows/clue.js"></script>
-  <script src="shows/attack-the-block.js"></script>
-  <script src="shows/halloween-2018.js"></script>
-  <script src="shows/the-fifth-element.js"></script>
-  <script src="shows/warehouse-13.js"></script>
-  <script src="shows/battlestar-galactica-1978.js"></script>
-  <script src="shows/battlestar-galactica-2004.js"></script>
-  <script src="shows/iron-man.js"></script>
-  <script src="shows/the-avengers-2012.js"></script>
-  <script src="shows/avengers-infinity-war.js"></script>
-  <script src="shows/marvel-legacy.js"></script>
   <script src="shows/registry.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@d4da5fc5110db53c8d7d33aa3cd87160e52b88f6/engine.js"></script>
+  <script src="archive-index.js"></script>
+  <script src="archive-loader.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/treisland/clock-engine@d43f2429cadd24562c867d12a708775962b5a9c5/engine.js"></script>
   <script>
     window.LORE_HUB = ClockHub.init({
       storagePrefix: "loreclock",
@@ -118,6 +85,8 @@
       folders: window.LORE_FOLDERS,
       people: window.LORE_PEOPLE,
       items: window.LORE_SHOWS,
+      itemIndex: window.LORE_ARCHIVE_INDEX,
+      dataSource: window.LORE_ARCHIVE_SOURCE,
       defaultItem: "yellowjackets",
       gateMode: "spoiler",
       gateDefault: 4,

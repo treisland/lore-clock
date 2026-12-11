@@ -10,7 +10,7 @@
   const byTitle = new Map();
   const byId = new Map();
   for (const entry of window.LORE_CATALOG || []) {
-    const show = window.LORE_SHOWS?.[entry.id];
+    const show = window.LORE_ARCHIVE_INDEX?.[entry.id];
     if (entry.isExternal || !show || !(entry.overviewSynopsis || show.synopsis)) continue;
     const data = {
       ...entry,
@@ -22,6 +22,8 @@
     byId.set(entry.id, data);
   }
 
+  const status = dialog.querySelector('[data-intro-status]');
+  let pendingArchive = null;
   const img = dialog.querySelector('img');
   const overview = dialog.querySelector('.lore-intro-grid');
   const panel = dialog.querySelector('.lore-intro-panel');
@@ -451,6 +453,8 @@
   }
 
   function render(entry) {
+    pendingArchive = null;
+    status.textContent = '';
     current = entry;
     renderExtras(entry);
     trailerButton.hidden = !theater || !theaterClose || !catalogTrailer(entry.id);
@@ -509,7 +513,7 @@
     restore(origin);
   }
 
-  function exploreArchive(season) {
+  async function exploreArchive(season) {
     if (!dialog.open || !current || !origin || !homeVisible()) return;
     const tile = triggerAt({
       id: current.id,
@@ -517,6 +521,26 @@
       kind: origin.kind
     })?.closest('.show-tile');
     if (!tile) return;
+
+    const entry = current;
+    if (pendingArchive?.entry === entry) return;
+    if (!window.LORE_SHOWS[entry.id]) {
+      const request = { entry };
+      pendingArchive = request;
+      status.textContent = 'Loading archive…';
+      try {
+        await window.LORE_ARCHIVE_SOURCE.fetchShow(entry.id);
+      } catch {
+        if (pendingArchive === request) {
+          pendingArchive = null;
+          status.textContent = 'Could not load this archive. Select Explore dossier or View episodes to retry.';
+        }
+        return;
+      }
+      if (pendingArchive !== request || !dialog.open || current !== entry || !homeVisible()) return;
+      pendingArchive = null;
+      status.textContent = '';
+    }
 
     archiveReturn = origin;
     closeOverviewTheater();
@@ -542,6 +566,8 @@
   trailerButton.addEventListener('click', openOverviewTheater);
   dialog.addEventListener('close', () => {
     if (!dialog.open) {
+      pendingArchive = null;
+      status.textContent = '';
       closeOverviewTheater();
       closePanel({ restoreFocus: false, immediate: true });
     }
