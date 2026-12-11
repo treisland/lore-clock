@@ -1,126 +1,203 @@
 (() => {
   "use strict";
 
-  // This prototype is opt-in for one catalog entry. Clock Hub still owns
-  // loading archives, dossier deep links, and the directory filters.
-  const show = window.LORE_SHOWS?.supernatural;
+  // Lore Clock owns this catalog layer; Clock Hub still handles archives,
+  // dossier deep links, and the directory's search/filter state.
   const dialog = document.getElementById('lore-show-intro');
   const directory = document.getElementById('ch-home-body');
-  if (!show?.synopsis || !dialog?.showModal || !directory) return;
+  if (!dialog?.showModal || !directory) return;
 
-  const cover = dialog.querySelector('img');
-  cover.src = show.coverImage;
-  dialog.querySelector('h2').textContent = show.title;
-  dialog.querySelector('.lore-intro-synopsis').textContent = show.synopsis;
-  dialog.querySelector('.lore-intro-scope').textContent =
-    [show.archiveStats.seasons, show.archiveStats.episodes].join(' · ');
+  const byTitle = new Map();
+  const byId = new Map();
+  for (const entry of window.LORE_CATALOG || []) {
+    const show = window.LORE_SHOWS?.[entry.id];
+    if (entry.isExternal || !show || !(entry.overviewSynopsis || show.synopsis)) continue;
+    const data = {
+      ...entry,
+      synopsis: entry.overviewSynopsis || show.synopsis,
+      scope: [show.archiveStats?.seasons, show.archiveStats?.episodes].filter(Boolean).join(' · ')
+    };
+    byTitle.set(entry.title, data);
+    byId.set(entry.id, data);
+  }
 
+  const img = dialog.querySelector('img');
+  const heading = dialog.querySelector('h2');
+  const synopsis = dialog.querySelector('.lore-intro-synopsis');
+  const scope = dialog.querySelector('.lore-intro-scope');
+  const kicker = dialog.querySelector('.lore-intro-kicker');
+  const browse = dialog.querySelector('.lore-intro-navigation');
+  const position = dialog.querySelector('.lore-intro-position');
+  const previous = browse.querySelector('[data-intro-previous]');
+  const next = browse.querySelector('[data-intro-next]');
   const controls = '.show-tile-cover, .show-tile-open';
-  const homeVisible = () => !document.getElementById('ch-hub-home')?.classList.contains('hidden');
-  const isShowTile = (tile) => tile?.querySelector('.show-tile-cover img')?.getAttribute('src') === show.coverImage;
-  const matchingTiles = () => Array.from(directory.querySelectorAll('.show-tile')).filter(isShowTile);
+  const homeVisible = () => !document.getElementById('ch-hub-home').classList.contains('hidden');
+  const allTiles = () => Array.from(directory.querySelectorAll('.show-tile'));
+  const entryFor = tile => byTitle.get(tile?.querySelector('.show-tile-title')?.textContent.trim());
+  const tilesFor = id => allTiles().filter(tile => entryFor(tile)?.id === id);
   const triggerAt = (saved) => {
-    const tiles = matchingTiles();
+    const tiles = tilesFor(saved.id);
     return (tiles[saved.index] || tiles[0])?.querySelector(saved.kind);
   };
-  function labelTile() {
-    for (const tile of matchingTiles()) {
+  function visibleQueue() {
+    const queue = new Map();
+    for (const tile of allTiles()) {
+      if (tile.closest('.folder-shelf.is-collapsed')) continue;
+      const entry = entryFor(tile);
+      if (entry && !queue.has(entry.id)) queue.set(entry.id, entry);
+    }
+    return [...queue.values()];
+  }
+  function labelTiles() {
+    for (const tile of allTiles()) {
+      const entry = entryFor(tile);
+      if (!entry) continue;
       const button = tile.querySelector('.show-tile-open');
       if (button && button.textContent !== 'VIEW OVERVIEW') button.textContent = 'VIEW OVERVIEW';
       tile.querySelectorAll(controls).forEach(el => el.setAttribute('aria-haspopup', 'dialog'));
-      tile.querySelector('.show-tile-cover')?.setAttribute('aria-label', 'View Supernatural overview');
+      tile.querySelector('.show-tile-cover')?.setAttribute('aria-label', `View ${entry.title} overview`);
     }
   }
-  labelTile();
-  new MutationObserver(labelTile).observe(directory, { childList: true, subtree: true });
+  labelTiles();
+  new MutationObserver(labelTiles).observe(directory, { childList: true, subtree: true });
 
-  let previewContext;
+  let origin;
   let archiveReturn;
+  let current;
+  let queue = [];
   let exploring = false;
   let bypass = false;
-  const context = (target) => ({
+  const marker = 'lore-catalog-overview';
+  const makeContext = (id, target) => ({
+    id,
     scroll: window.scrollY,
-    index: matchingTiles().indexOf(target.closest('.show-tile')),
-    kind: target?.classList.contains('show-tile-open') ? '.show-tile-open' : '.show-tile-cover'
+    index: tilesFor(id).indexOf(target.closest('.show-tile')),
+    kind: target.classList.contains('show-tile-open') ? '.show-tile-open' : '.show-tile-cover'
   });
   function restore(saved) {
     if (!saved || !homeVisible()) return;
     requestAnimationFrame(() => {
-      triggerAt(saved)?.focus({ preventScroll: true });
+      (triggerAt(saved) || document.getElementById('ch-home-search'))?.focus({ preventScroll: true });
       window.scrollTo({ top: saved.scroll, behavior: 'instant' });
     });
   }
-  function openPreview() {
+  function render(entry) {
+    current = entry;
+    if (entry.coverImage) {
+      img.src = entry.coverImage;
+      img.hidden = false;
+    } else {
+      img.removeAttribute('src');
+      img.hidden = true;
+    }
+    heading.textContent = entry.title;
+    synopsis.textContent = entry.synopsis;
+    scope.textContent = entry.scope;
+    scope.hidden = !entry.scope;
+    kicker.textContent = ({ tv: 'TV series', film: 'Film', universe: 'Universe' }[entry.medium] || 'Title') + ' overview';
+    const index = queue.findIndex(item => item.id === entry.id);
+    browse.hidden = index < 0 || queue.length < 2;
+    const before = queue[index - 1];
+    const after = index < 0 ? undefined : queue[index + 1];
+    previous.disabled = !before;
+    next.disabled = !after;
+    previous.setAttribute('aria-label', before ? `Previous: ${before.title}` : 'Previous title');
+    next.setAttribute('aria-label', after ? `Next: ${after.title}` : 'Next title');
+    position.textContent = browse.hidden ? '' : `${index + 1} of ${queue.length}`;
     if (!dialog.open) dialog.showModal();
-    dialog.querySelector('h2').focus({ preventScroll: true });
+    dialog.scrollTop = 0;
+    heading.focus({ preventScroll: true });
+  }
+  function step(direction) {
+    const index = queue.findIndex(item => item.id === current?.id);
+    const entry = index < 0 ? undefined : queue[index + direction];
+    if (!entry || exploring) return;
+    render(entry);
+    if (history.state?.loreIntro === marker) {
+      history.replaceState({ ...history.state, selectedId: entry.id }, '');
+    }
   }
   function startPreview(event) {
     if (bypass || dialog.open || !homeVisible() || !(event.target instanceof Element)) return;
     const trigger = event.target.closest(controls);
-    if (!trigger || !directory.contains(trigger) || !isShowTile(trigger.closest('.show-tile'))) return;
+    if (!trigger || !directory.contains(trigger)) return;
+    const entry = entryFor(trigger.closest('.show-tile'));
+    if (!entry) return;
     if (event.type === 'keydown' && (!trigger.classList.contains('show-tile-cover') || !['Enter', ' '].includes(event.key))) return;
     event.preventDefault();
     event.stopImmediatePropagation();
-    previewContext = context(trigger);
-    history.pushState({ loreIntro: show.id, ...previewContext }, '');
-    openPreview();
+    origin = makeContext(entry.id, trigger);
+    queue = visibleQueue();
+    history.pushState({ loreIntro: marker, origin, selectedId: entry.id }, '');
+    render(entry);
   }
-  function backToCatalog() {
-    if (history.state?.loreIntro === show.id) history.back();
-    else {
-      dialog.close();
-      restore(previewContext);
+  function finishPreview() {
+    const selected = current;
+    dialog.close();
+    if (!exploring || !selected || !homeVisible()) {
+      exploring = false;
+      restore(origin);
+      return;
+    }
+    exploring = false;
+    archiveReturn = origin;
+    bypass = true;
+    try {
+      triggerAt({ id: selected.id, index: selected.id === origin.id ? origin.index : 0, kind: origin.kind })?.click();
+    } finally {
+      bypass = false;
+    }
+    if (homeVisible()) {
+      restore(archiveReturn);
+      archiveReturn = null;
+    } else {
+      const target = document.getElementById('ch-archive-label');
+      target?.setAttribute('tabindex', '-1');
+      target?.focus({ preventScroll: true });
     }
   }
+  function leavePreview() {
+    if (history.state?.loreIntro === marker) history.back();
+    else finishPreview();
+  }
+
   directory.addEventListener('click', startPreview, true);
   directory.addEventListener('keydown', startPreview, true);
-  dialog.querySelector('[data-intro-back]').addEventListener('click', backToCatalog);
+  previous.addEventListener('click', () => step(-1));
+  next.addEventListener('click', () => step(1));
+  dialog.addEventListener('keydown', event => {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    if (browse.hidden) return;
+    event.preventDefault();
+    event.stopPropagation();
+    step(event.key === 'ArrowLeft' ? -1 : 1);
+  });
+  dialog.querySelector('[data-intro-back]').addEventListener('click', leavePreview);
   dialog.addEventListener('cancel', event => {
     event.preventDefault();
-    backToCatalog();
+    leavePreview();
   });
   dialog.querySelector('[data-intro-explore]').addEventListener('click', () => {
     if (exploring) return;
     exploring = true;
-    backToCatalog();
+    leavePreview();
   });
 
-  // Registered after Clock Hub's history handler: it recreates the tile
-  // before we restore focus or hand the original open action back to it.
+  // The engine's listener runs first and recreates catalog tiles on Back.
   window.addEventListener('popstate', event => {
-    if (event.state?.loreIntro === show.id && homeVisible()) {
-      // The engine replaces the entry state while rendering the directory.
-      history.replaceState(event.state, '');
-      previewContext = { scroll: event.state.scroll, kind: event.state.kind, index: event.state.index };
-      openPreview();
-      return;
-    }
-    if (dialog.open) {
-      dialog.close();
-      if (exploring && homeVisible()) {
-        exploring = false;
-        archiveReturn = previewContext;
-        bypass = true;
-        try {
-          triggerAt(archiveReturn)?.click();
-        } finally {
-          bypass = false;
-        }
-        if (homeVisible()) {
-          restore(archiveReturn);
-          archiveReturn = null;
-        } else {
-          const heading = document.getElementById('ch-archive-label');
-          heading?.setAttribute('tabindex', '-1');
-          heading?.focus({ preventScroll: true });
-        }
-      } else {
-        exploring = false;
-        restore(previewContext);
+    if (event.state?.loreIntro === marker && homeVisible()) {
+      const entry = byId.get(event.state.selectedId);
+      if (entry) {
+        // Clock Hub replaces the current entry state when it renders home.
+        history.replaceState(event.state, '');
+        origin = event.state.origin;
+        queue = visibleQueue();
+        render(entry);
+        return;
       }
-    } else if (homeVisible() && archiveReturn) {
-      restore(archiveReturn);
     }
+    if (dialog.open) finishPreview();
+    else if (homeVisible() && archiveReturn) restore(archiveReturn);
   });
   for (const id of ['ch-hub-home-btn', 'ch-hub-back-btn']) {
     document.getElementById(id)?.addEventListener('click', () => restore(archiveReturn));

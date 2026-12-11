@@ -546,6 +546,20 @@ html:has(.lore-show-intro[open]) {
 .lore-intro-copy .lore-intro-back { min-height: 44px; }
 .lore-intro-copy button:focus-visible { outline: 2px solid #f8ca81; outline-offset: 4px; }
 
+/* Keep the approved poster treatment across different image proportions. */
+.lore-intro-art img { width: 100%; max-height: min(75dvh, 560px); }
+.lore-intro-art img[hidden], .lore-intro-navigation[hidden] { display: none; }
+.lore-intro-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+  margin-top: 1.25rem;
+}
+.lore-intro-navigation button { min-height: 44px; }
+.lore-intro-navigation button:disabled { opacity: .45; cursor: default; }
+.lore-intro-position { color: #b7c8e4; font-size: .8rem; }
+
 @keyframes lore-intro-enter {
   from { opacity: 0; transform: translateY(5px); }
   to { opacity: 1; transform: translateY(0); }

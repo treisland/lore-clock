@@ -35,7 +35,7 @@ An interactive, spoiler-safe countdown clock, conspiracy board, and dossier arch
 
 ## Highlights
 - **Hub Home Storefront**: Filter by `ALL`, `TV SERIES`, `FILMS`, or `UNIVERSES & SERIES`; browse alphabetically sorted **Curated Genre Folders** (with collapsible `FOLDER SHELVES`); build **Custom User Watchlists** (`localStorage`); and track followed actors/creators in `FOLLOWING`.
-- **Show overview prototype:** From the homepage, open Supernatural to preview its poster and full synopsis before choosing **Explore dossier**. Direct archive and dossier links bypass the preview.
+- **Catalog overviews:** Preview a title’s cover and spoiler-free synopsis before choosing **Explore dossier**. Browse the current results in order with Previous/Next or the Left/Right arrow keys. Direct archive and dossier links bypass the preview.
 - **4 Exploration Modes**: **3D Carousel**, **Chronological Timeline**, **Conspiracy Board** (with `NETWORK`, `TIMELINE`, `COLUMNS`, and `RING` layouts + drag-to-rearrange persistence + continuity branch highlighting), and **Episodes / Watch Guide**.
 - **In-Universe Lens & 3D Card Flip**: Dive deeper with `Enter` into **In-Universe Lens** (`COMPACT | LIST | GRID`, `600ms` smooth card glide + Lens reveal), or press `R` / click the portrait corner badge to flip character dossiers 180° (`600ms`) to reveal their real-world actor, bio, and follow toggle.
 - **People, Credits & Search**: 193 indexed actors, directors, writers, and creators (`shows/people.js`), `CAST & CREW` modal, `⌘K` / `Ctrl+K` Command Palette (2-column grid), and in-app YouTube Trailer Theater.
