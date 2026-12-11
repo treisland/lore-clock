@@ -4158,4 +4158,452 @@ window.LORE_PEOPLE = [
     "bio": "Tenoch Huerta Mejía is part of the studio-announced Avengers: Doomsday cast.",
     "image": "images/people/tenoch-huerta-mejia.jpg"
   },
+  {
+    "id": "eddie-mcclintock",
+    "name": "Eddie McClintock",
+    "bio": "Eddie McClintock plays Pete Lattimer in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/eddie-mcclintock.jpg"
+  },
+  {
+    "id": "joanne-kelly",
+    "name": "Joanne Kelly",
+    "bio": "Joanne Kelly plays Myka Bering in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/joanne-kelly.jpg"
+  },
+  {
+    "id": "saul-rubinek",
+    "name": "Saul Rubinek",
+    "bio": "Saul Rubinek plays Artie Nielsen in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/saul-rubinek.jpg"
+  },
+  {
+    "id": "allison-scagliotti",
+    "name": "Allison Scagliotti",
+    "bio": "Allison Scagliotti plays Claudia Donovan in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/allison-scagliotti.jpg"
+  },
+  {
+    "id": "genelle-williams",
+    "name": "Genelle Williams",
+    "bio": "Genelle Williams plays Leena in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/genelle-williams.jpg"
+  },
+  {
+    "id": "cch-pounder",
+    "name": "CCH Pounder",
+    "bio": "CCH Pounder plays Irene Frederic in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/cch-pounder.jpg"
+  },
+  {
+    "id": "aaron-ashmore",
+    "name": "Aaron Ashmore",
+    "bio": "Aaron Ashmore plays Steve Jinks in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/aaron-ashmore.jpg"
+  },
+  {
+    "id": "simon-reynolds",
+    "name": "Simon Reynolds",
+    "bio": "Simon Reynolds plays Daniel Dickinson in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/simon-reynolds.jpg"
+  },
+  {
+    "id": "roger-rees",
+    "name": "Roger Rees",
+    "bio": "Roger Rees plays James MacPherson in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/roger-rees.jpg"
+  },
+  {
+    "id": "jaime-murray",
+    "name": "Jaime Murray",
+    "bio": "Jaime Murray plays Helena G. Wells in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jaime-murray.jpg"
+  },
+  {
+    "id": "anthony-michael-hall",
+    "name": "Anthony Michael Hall",
+    "bio": "Anthony Michael Hall plays Walter Sykes in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/anthony-michael-hall.jpg"
+  },
+  {
+    "id": "brent-spiner",
+    "name": "Brent Spiner",
+    "bio": "Brent Spiner plays Brother Adrian in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/brent-spiner.jpg"
+  },
+  {
+    "id": "anthony-head",
+    "name": "Anthony Head",
+    "bio": "Anthony Head plays Paracelsus in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/anthony-head.jpg"
+  },
+  {
+    "id": "kelly-hu",
+    "name": "Kelly Hu",
+    "bio": "Kelly Hu plays Abigail Chow in Warehouse 13.",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kelly-hu.jpg"
+  },
+  {
+    "id": "d-brent-mote",
+    "name": "D. Brent Mote",
+    "bio": "D. Brent Mote is credited on Warehouse 13.",
+    "roles": [
+      "Creator"
+    ]
+  },
+  {
+    "id": "lorne-greene",
+    "name": "Lorne Greene",
+    "bio": "Lorne Greene plays Commander Adama in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/lorne-greene.jpg"
+  },
+  {
+    "id": "richard-hatch",
+    "name": "Richard Hatch",
+    "bio": "Richard Hatch plays Captain Apollo in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/richard-hatch.jpg"
+  },
+  {
+    "id": "dirk-benedict",
+    "name": "Dirk Benedict",
+    "bio": "Dirk Benedict plays Lieutenant Starbuck in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/dirk-benedict.jpg"
+  },
+  {
+    "id": "herbert-jefferson-jr",
+    "name": "Herbert Jefferson, Jr.",
+    "bio": "Herbert Jefferson, Jr. plays Lieutenant Boomer in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/herbert-jefferson-jr.jpg"
+  },
+  {
+    "id": "terry-carter",
+    "name": "Terry Carter",
+    "bio": "Terry Carter plays Colonel Tigh in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/terry-carter.jpg"
+  },
+  {
+    "id": "maren-jensen",
+    "name": "Maren Jensen",
+    "bio": "Maren Jensen plays Athena in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/maren-jensen.jpg"
+  },
+  {
+    "id": "tony-swartz",
+    "name": "Tony Swartz",
+    "bio": "Tony Swartz plays Flight Sergeant Jolly in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tony-swartz.jpg"
+  },
+  {
+    "id": "laurette-spang",
+    "name": "Laurette Spang",
+    "bio": "Laurette Spang plays Cassiopeia in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/laurette-spang.jpg"
+  },
+  {
+    "id": "jane-seymour",
+    "name": "Jane Seymour",
+    "bio": "Jane Seymour plays Serina in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jane-seymour.jpg"
+  },
+  {
+    "id": "noah-hathaway",
+    "name": "Noah Hathaway",
+    "bio": "Noah Hathaway plays Boxey in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/noah-hathaway.jpg"
+  },
+  {
+    "id": "john-colicos",
+    "name": "John Colicos",
+    "bio": "John Colicos plays Count Baltar in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/john-colicos.jpg"
+  },
+  {
+    "id": "patrick-macnee",
+    "name": "Patrick Macnee",
+    "bio": "Patrick Macnee plays Imperious Leader in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/patrick-macnee.jpg"
+  },
+  {
+    "id": "jonathan-harris",
+    "name": "Jonathan Harris",
+    "bio": "Jonathan Harris plays Lucifer in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jonathan-harris.jpg"
+  },
+  {
+    "id": "lloyd-bridges",
+    "name": "Lloyd Bridges",
+    "bio": "Lloyd Bridges plays Commander Cain in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/lloyd-bridges.jpg"
+  },
+  {
+    "id": "anne-lockhart",
+    "name": "Anne Lockhart",
+    "bio": "Anne Lockhart plays Lieutenant Sheba in Battlestar Galactica (1978).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/anne-lockhart.jpg"
+  },
+  {
+    "id": "glen-a-larson",
+    "name": "Glen A. Larson",
+    "bio": "Glen A. Larson is credited on Battlestar Galactica (1978).",
+    "roles": [
+      "Creator"
+    ]
+  },
+  {
+    "id": "edward-james-olmos",
+    "name": "Edward James Olmos",
+    "bio": "Edward James Olmos plays William Adama in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/edward-james-olmos.jpg"
+  },
+  {
+    "id": "mary-mcdonnell",
+    "name": "Mary McDonnell",
+    "bio": "Mary McDonnell plays Laura Roslin in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/mary-mcdonnell.jpg"
+  },
+  {
+    "id": "michael-hogan",
+    "name": "Michael Hogan",
+    "bio": "Michael Hogan plays Saul Tigh in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michael-hogan.jpg"
+  },
+  {
+    "id": "jamie-bamber",
+    "name": "Jamie Bamber",
+    "bio": "Jamie Bamber plays Lee “Apollo” Adama in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/jamie-bamber.jpg"
+  },
+  {
+    "id": "katee-sackhoff",
+    "name": "Katee Sackhoff",
+    "bio": "Katee Sackhoff plays Kara “Starbuck” Thrace in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/katee-sackhoff.jpg"
+  },
+  {
+    "id": "grace-park",
+    "name": "Grace Park",
+    "bio": "Grace Park plays Sharon “Boomer” Valerii in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/grace-park.jpg"
+  },
+  {
+    "id": "tahmoh-penikett",
+    "name": "Tahmoh Penikett",
+    "bio": "Tahmoh Penikett plays Karl “Helo” Agathon in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tahmoh-penikett.jpg"
+  },
+  {
+    "id": "tricia-helfer",
+    "name": "Tricia Helfer",
+    "bio": "Tricia Helfer plays Number Six in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/tricia-helfer.jpg"
+  },
+  {
+    "id": "aaron-douglas",
+    "name": "Aaron Douglas",
+    "bio": "Aaron Douglas plays Galen Tyrol in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/aaron-douglas.jpg"
+  },
+  {
+    "id": "alessandro-juliani",
+    "name": "Alessandro Juliani",
+    "bio": "Alessandro Juliani plays Felix Gaeta in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/alessandro-juliani.jpg"
+  },
+  {
+    "id": "kandyse-mcclure",
+    "name": "Kandyse McClure",
+    "bio": "Kandyse McClure plays Anastasia “Dee” Dualla in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kandyse-mcclure.jpg"
+  },
+  {
+    "id": "paul-campbell",
+    "name": "Paul Campbell",
+    "bio": "Paul Campbell plays Billy Keikeya in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/paul-campbell.jpg"
+  },
+  {
+    "id": "kate-vernon",
+    "name": "Kate Vernon",
+    "bio": "Kate Vernon plays Ellen Tigh in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/kate-vernon.jpg"
+  },
+  {
+    "id": "michael-trucco",
+    "name": "Michael Trucco",
+    "bio": "Michael Trucco plays Samuel Anders in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michael-trucco.jpg"
+  },
+  {
+    "id": "michelle-forbes",
+    "name": "Michelle Forbes",
+    "bio": "Michelle Forbes plays Helena Cain in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/michelle-forbes.jpg"
+  },
+  {
+    "id": "dean-stockwell",
+    "name": "Dean Stockwell",
+    "bio": "Dean Stockwell plays Brother Cavil in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/dean-stockwell.jpg"
+  },
+  {
+    "id": "lucy-lawless",
+    "name": "Lucy Lawless",
+    "bio": "Lucy Lawless plays D’Anna Biers in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/lucy-lawless.jpg"
+  },
+  {
+    "id": "rekha-sharma",
+    "name": "Rekha Sharma",
+    "bio": "Rekha Sharma plays Tory Foster in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/rekha-sharma.jpg"
+  },
+  {
+    "id": "mark-sheppard",
+    "name": "Mark Sheppard",
+    "bio": "Mark Sheppard plays Romo Lampkin in Battlestar Galactica (2004).",
+    "roles": [
+      "Cast"
+    ],
+    "image": "images/people/mark-sheppard.jpg"
+  },
 ];
