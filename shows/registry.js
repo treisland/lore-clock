@@ -219,7 +219,7 @@ window.LORE_CATALOG = [
     subtitle: "An FBI agent recruits a scientist and his estranged son to investigate a pattern of impossible crimes.",
     overviewSynopsis: "FBI agent Olivia Dunham follows a case that conventional forensics cannot explain. Working with the brilliant and unpredictable Walter Bishop and his estranged son Peter, she investigates a pattern of strange events that may be connected by the same experimental science.",
     coverImage: "images/fringe/cover.jpg",
-    coverPos: "center center",
+    coverPos: "center 12%",
     folders: ["sci-fi","mystery","multiverse"],
     tags: ["fringe science", "FBI", "investigation", "archive"],
     isExternal: false,

@@ -1,4 +1,4 @@
-// Key art: Warner TV Serie, https://warnertv.de/serie/sendungen/fringe.
+// Cover: FOX Season 1 key art via TMDB, https://www.themoviedb.org/tv/1705-fringe/season/1/images/posters.
 // Character gallery portraits: FOX publicity via https://www.formulatv.com/series/fringe/fotos/.
 // Additional imagery: FOX episode press stills and frame grabs via TVMaze, TVLine,
 // IMDb, The Daily Beast, and https://www.fringeconnections.com/characters.
@@ -23,7 +23,7 @@ window.LORE_SHOWS.fringe = {
   synopsis: "After an impossible incident aboard an international flight, FBI agent Olivia Dunham turns to an institutionalized scientist and his estranged son. Their investigation points to a Pattern connecting cases that conventional forensics cannot explain.",
   meterLabel: "CASE ARCHIVE",
   coverImage: "images/fringe/cover.jpg",
-  coverPos: "center center",
+  coverPos: "center 12%",
   tags: ["sci-fi", "mystery", "parallel worlds", "investigation"],
   trailerId: "29bSzbqZ3xE",
   themes: [{ id: "fringe-amber", label: "AMBER PROTOCOL" }],
