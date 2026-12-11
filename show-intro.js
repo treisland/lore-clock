@@ -226,10 +226,7 @@
       const target = document.getElementById('ch-archive-label');
       target?.setAttribute('tabindex', '-1');
       target?.focus({ preventScroll: true });
-      // The dialog and browser history can restore the previous catalog scroll.
-      requestAnimationFrame(() => {
-        if (!homeVisible()) window.scrollTo({ top: 0, behavior: 'instant' });
-      });
+      window.scrollTo({ top: 0, behavior: 'instant' });
     }
   }
   function leavePreview() {
@@ -274,7 +271,12 @@
         return;
       }
     }
-    if (dialog.open) finishPreview();
+    if (dialog.open && exploring) {
+      // Let history restore the catalog scroll before replacing the catalog with the archive.
+      requestAnimationFrame(() => {
+        if (dialog.open && exploring) finishPreview();
+      });
+    } else if (dialog.open) finishPreview();
     else if (homeVisible() && archiveReturn) restore(archiveReturn);
   });
   for (const id of ['ch-hub-home-btn', 'ch-hub-back-btn']) {
