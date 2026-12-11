@@ -536,7 +536,6 @@ html:has(.lore-show-intro[open]) {
 .lore-intro-copy h2:focus { outline: none; }
 .lore-intro-synopsis { color: #d3ddee; line-height: 1.6; }
 .lore-intro-copy .lore-intro-explore {
-  margin-top: 1rem;
   min-height: 44px;
   background: #d8e7ff;
   border-color: #d8e7ff;
@@ -578,6 +577,45 @@ html:has(.lore-show-intro[open]) {
 .lore-intro-navigation button:disabled { opacity: .45; cursor: default; }
 .lore-intro-position { color: #b7c8e4; font-size: .8rem; }
 
+.lore-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem;
+  margin-top: 1rem;
+}
+.lore-intro-actions button { min-height: 44px; }
+.lore-intro-trailer-link { color: #d8e7ff; font-size: .875rem; }
+.lore-intro-actions [hidden], .lore-intro-trailer[hidden] { display: none; }
+
+.lore-intro-trailer {
+  display: grid;
+  align-content: center;
+  width: 100%;
+  height: 100%;
+  padding: .75rem;
+  animation: lore-intro-trailer-enter 180ms ease-out both;
+}
+.lore-intro-trailer iframe {
+  display: block;
+  width: 100%;
+  min-height: 200px;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #060914;
+}
+
+@media (min-width: 641px) {
+  .lore-show-intro.is-trailer .lore-intro-grid {
+    grid-template-columns: minmax(0, 56%) minmax(0, 1fr);
+  }
+}
+
+@keyframes lore-intro-trailer-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
 @keyframes lore-intro-enter {
   from { opacity: 0; transform: translateY(5px); }
   to { opacity: 1; transform: translateY(0); }
@@ -589,5 +627,5 @@ html:has(.lore-show-intro[open]) {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .lore-show-intro[open] { animation: none; }
+  .lore-show-intro[open], .lore-intro-trailer { animation: none; }
 }

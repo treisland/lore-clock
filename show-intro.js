@@ -7,6 +7,27 @@
   const directory = document.getElementById('ch-home-body');
   if (!dialog?.showModal || !directory) return;
 
+  function youtubeId(value) {
+    if (typeof value !== 'string') return null;
+    const idPattern = /^[A-Za-z0-9_-]{11}$/;
+    if (idPattern.test(value)) return value;
+    try {
+      const url = new URL(value);
+      if (url.protocol !== 'https:') return null;
+      const host = url.hostname;
+      const path = url.pathname.split('/').filter(Boolean);
+      let id;
+      if (host === 'youtu.be') id = path[0];
+      else if (['youtube.com', 'www.youtube.com', 'm.youtube.com', 'www.youtube-nocookie.com'].includes(host)) {
+        id = url.pathname === '/watch' ? url.searchParams.get('v') :
+          (['embed', 'shorts'].includes(path[0]) ? path[1] : null);
+      }
+      return id && idPattern.test(id) ? id : null;
+    } catch {
+      return null;
+    }
+  }
+
   const byTitle = new Map();
   const byId = new Map();
   for (const entry of window.LORE_CATALOG || []) {
@@ -14,6 +35,7 @@
     if (entry.isExternal || !show || !(entry.overviewSynopsis || show.synopsis)) continue;
     const data = {
       ...entry,
+      videoId: [entry.trailerUrl, entry.trailerId, show.trailerUrl, show.trailerId].map(youtubeId).find(Boolean),
       synopsis: entry.overviewSynopsis || show.synopsis,
       scope: [show.archiveStats?.seasons, show.archiveStats?.episodes].filter(Boolean).join(' · ')
     };
@@ -23,6 +45,9 @@
 
   const img = dialog.querySelector('img');
   const heading = dialog.querySelector('h2');
+  const trailerStage = dialog.querySelector('#lore-intro-trailer');
+  const trailerButton = dialog.querySelector('[data-intro-trailer]');
+  const trailerLink = dialog.querySelector('.lore-intro-trailer-link');
   const synopsis = dialog.querySelector('.lore-intro-synopsis');
   const scope = dialog.querySelector('.lore-intro-scope');
   const kicker = dialog.querySelector('.lore-intro-kicker');
@@ -81,8 +106,43 @@
       window.scrollTo({ top: saved.scroll, behavior: 'instant' });
     });
   }
+  function stopTrailer() {
+    // Removing the frame also stops audio and avoids loading a player until requested.
+    trailerStage.replaceChildren();
+    trailerStage.hidden = true;
+    trailerLink.hidden = true;
+    trailerLink.removeAttribute('href');
+    dialog.classList.remove('is-trailer');
+    img.hidden = !current?.coverImage;
+    trailerButton.textContent = 'Watch trailer';
+    trailerButton.setAttribute('aria-expanded', 'false');
+  }
+  function toggleTrailer() {
+    if (!current?.videoId) return;
+    if (!trailerStage.hidden) {
+      stopTrailer();
+      return;
+    }
+    const videoId = current.videoId;
+    const iframe = document.createElement('iframe');
+    iframe.title = `${current.title} trailer player`;
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&playsinline=1&rel=0`;
+    trailerLink.href = `https://www.youtube.com/watch?v=${videoId}`;
+    trailerLink.hidden = false;
+    trailerStage.replaceChildren(iframe);
+    trailerStage.hidden = false;
+    img.hidden = true;
+    dialog.classList.add('is-trailer');
+    trailerButton.textContent = 'Back to poster';
+    trailerButton.setAttribute('aria-expanded', 'true');
+  }
   function render(entry) {
     current = entry;
+    stopTrailer();
+    trailerButton.hidden = !entry.videoId;
     img.style.setProperty('--lore-overview-cover-position', entry.coverPos || 'center 18%');
     if (entry.coverImage) {
       img.src = entry.coverImage;
@@ -134,6 +194,7 @@
   }
   function finishPreview() {
     const selected = current;
+    stopTrailer();
     dialog.close();
     if (!exploring || !selected || !homeVisible()) {
       exploring = false;
@@ -164,6 +225,8 @@
 
   directory.addEventListener('click', startPreview, true);
   directory.addEventListener('keydown', startPreview, true);
+  trailerButton.addEventListener('click', toggleTrailer);
+  dialog.addEventListener('close', stopTrailer);
   previous.addEventListener('click', () => step(-1));
   next.addEventListener('click', () => step(1));
   dialog.addEventListener('keydown', event => {

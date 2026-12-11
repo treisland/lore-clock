@@ -20,7 +20,10 @@
   <div id="clock-hub-root"></div>
   <dialog id="lore-show-intro" class="lore-show-intro" aria-labelledby="lore-intro-title">
     <div class="lore-intro-grid">
-      <div class="lore-intro-art"><img alt="" hidden></div>
+      <div class="lore-intro-art">
+        <img alt="" hidden>
+        <div id="lore-intro-trailer" class="lore-intro-trailer" hidden></div>
+      </div>
       <div class="lore-intro-copy">
         <button class="util-btn lore-intro-back" type="button" data-intro-back>← Back to catalog</button>
         <p class="lore-intro-kicker"></p>
@@ -32,7 +35,11 @@
           <span class="lore-intro-position"></span>
           <button class="util-btn" type="button" data-intro-next>Next →</button>
         </nav>
-        <button class="util-btn lore-intro-explore" type="button" data-intro-explore>Explore dossier →</button>
+        <div class="lore-intro-actions">
+          <button class="util-btn lore-intro-explore" type="button" data-intro-explore>Explore dossier →</button>
+          <button class="util-btn" type="button" data-intro-trailer aria-controls="lore-intro-trailer" aria-expanded="false" hidden>Watch trailer</button>
+          <a class="lore-intro-trailer-link" target="_blank" rel="noopener noreferrer" hidden>Open on YouTube ↗</a>
+        </div>
       </div>
     </div>
   </dialog>
