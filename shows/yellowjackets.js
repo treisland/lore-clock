@@ -1539,62 +1539,74 @@ window.LORE_SHOWS.yellowjackets = {
       {
         "personId": "melanie-lynskey",
         "character": "Adult Shauna Shipman",
-        "dossierId": "shauna-shipman"
+        "dossierId": "shauna-shipman",
+        "variantId": "present"
       },
       {
         "personId": "sophie-nelisse",
         "character": "Teen Shauna Shipman",
-        "dossierId": "shauna-shipman"
+        "dossierId": "shauna-shipman",
+        "variantId": "1996"
       },
       {
         "personId": "tawny-cypress",
         "character": "Adult Taissa Turner",
-        "dossierId": "taissa-turner"
+        "dossierId": "taissa-turner",
+        "variantId": "present"
       },
       {
         "personId": "jasmin-savoy-brown",
         "character": "Teen Taissa Turner",
-        "dossierId": "taissa-turner"
+        "dossierId": "taissa-turner",
+        "variantId": "1996"
       },
       {
         "personId": "christina-ricci",
         "character": "Adult Misty Quigley",
-        "dossierId": "misty-quigley"
+        "dossierId": "misty-quigley",
+        "variantId": "present"
       },
       {
         "personId": "sammi-hanratty",
         "character": "Teen Misty Quigley",
-        "dossierId": "misty-quigley"
+        "dossierId": "misty-quigley",
+        "variantId": "1996"
       },
       {
         "personId": "juliette-lewis",
         "character": "Adult Natalie Scatorccio",
-        "dossierId": "natalie-scatorccio"
+        "dossierId": "natalie-scatorccio",
+        "variantId": "present"
       },
       {
         "personId": "sophie-thatcher",
         "character": "Teen Natalie Scatorccio",
-        "dossierId": "natalie-scatorccio"
+        "dossierId": "natalie-scatorccio",
+        "variantId": "1996"
       },
       {
         "personId": "simone-kessell",
         "character": "Adult Lottie Matthews",
-        "dossierId": "lottie-matthews"
+        "dossierId": "lottie-matthews",
+        "variantId": "present"
       },
       {
         "personId": "courtney-eaton",
         "character": "Teen Lottie Matthews",
-        "dossierId": "lottie-matthews"
+        "dossierId": "lottie-matthews",
+        "variantId": "1996"
       },
       {
         "personId": "lauren-ambrose",
         "character": "Adult Vanessa 'Van' Palmer",
-        "dossierId": "van-palmer"
+        "dossierId": "van-palmer",
+        "variantId": "present"
       },
       {
         "personId": "liv-hewson",
         "character": "Teen Vanessa 'Van' Palmer",
-        "dossierId": "van-palmer"
+        "dossierId": "van-palmer",
+        "variantId": "1996"
       },
       {
         "personId": "ella-purnell",

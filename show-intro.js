@@ -78,8 +78,6 @@
   let archiveReturn;
   let current;
   let queue = [];
-  let exploring = false;
-  let bypass = false;
   const marker = 'lore-catalog-overview';
   const makeContext = (id, target) => ({
     id,
@@ -90,6 +88,7 @@
   function restore(saved) {
     if (!saved || !homeVisible()) return;
     requestAnimationFrame(() => {
+      if (!homeVisible()) return;
       (triggerAt(saved) || document.getElementById('ch-home-search'))?.focus({ preventScroll: true });
       window.scrollTo({ top: saved.scroll, behavior: 'instant' });
     });
@@ -181,14 +180,14 @@
   function step(direction) {
     const index = queue.findIndex(item => item.id === current?.id);
     const entry = index < 0 ? undefined : queue[index + direction];
-    if (!entry || exploring) return;
+    if (!entry) return;
     render(entry);
     if (history.state?.loreIntro === marker) {
       history.replaceState({ ...history.state, selectedId: entry.id }, '');
     }
   }
   function startPreview(event) {
-    if (bypass || dialog.open || !homeVisible() || !(event.target instanceof Element)) return;
+    if (dialog.open || !homeVisible() || !(event.target instanceof Element)) return;
     const trigger = event.target.closest(controls);
     if (!trigger || !directory.contains(trigger)) return;
     const entry = entryFor(trigger.closest('.show-tile'));
@@ -202,31 +201,30 @@
     render(entry);
   }
   function finishPreview() {
-    const selected = current;
     closeOverviewTheater();
     dialog.close();
-    if (!exploring || !selected || !homeVisible()) {
-      exploring = false;
-      restore(origin);
-      return;
-    }
-    exploring = false;
-    archiveReturn = origin;
-    bypass = true;
-    try {
-      triggerAt({ id: selected.id, index: selected.id === origin.id ? origin.index : 0, kind: origin.kind })?.click();
-    } finally {
-      bypass = false;
-    }
-    if (homeVisible()) {
-      restore(archiveReturn);
-      archiveReturn = null;
-    } else {
-      const target = document.getElementById('ch-archive-label');
-      target?.setAttribute('tabindex', '-1');
-      target?.focus({ preventScroll: true });
-    }
+    restore(origin);
   }
+
+  function exploreArchive() {
+    if (!dialog.open || !current || !origin || !homeVisible()) return;
+    const tile = triggerAt({
+      id: current.id,
+      index: current.id === origin.id ? origin.index : 0,
+      kind: origin.kind
+    })?.closest('.show-tile');
+    if (!tile) return;
+
+    archiveReturn = origin;
+    closeOverviewTheater();
+    dialog.close();
+    // Replace the overview entry directly so history cannot restore catalog scroll during archive entry.
+    tile.dispatchEvent(new Event('clockhub:open-archive'));
+    const heading = document.getElementById('ch-archive-label');
+    heading?.setAttribute('tabindex', '-1');
+    heading?.focus({ preventScroll: true });
+  }
+
   function leavePreview() {
     if (history.state?.loreIntro === marker) history.back();
     else finishPreview();
@@ -250,11 +248,7 @@
     event.preventDefault();
     leavePreview();
   });
-  dialog.querySelector('[data-intro-explore]').addEventListener('click', () => {
-    if (exploring) return;
-    exploring = true;
-    leavePreview();
-  });
+  dialog.querySelector('[data-intro-explore]').addEventListener('click', exploreArchive);
 
   // The engine's listener runs first and recreates catalog tiles on Back.
   window.addEventListener('popstate', event => {
