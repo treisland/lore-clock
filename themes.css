@@ -464,3 +464,178 @@ html[data-theme="supernatural-roadhouse"] {
     max-height: 300px;
   }
 }
+
+/* Lore Clock's opt-in catalog introduction. */
+html:has(.lore-show-intro[open]) {
+  overflow: hidden;
+}
+
+.lore-show-intro {
+  width: min(860px, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 0;
+  border-radius: 20px;
+  border: 1px solid #475474;
+  color: #f1f4fb;
+  background: #101625;
+  box-shadow: 0 24px 100px #03050ccc;
+  overflow: auto;
+}
+
+.lore-show-intro[open] {
+  animation: lore-intro-enter 200ms ease-out;
+  transition: opacity 360ms ease, transform 360ms cubic-bezier(.2, .7, .25, 1);
+}
+
+.lore-show-intro::backdrop {
+  background: #060914ca;
+}
+
+.lore-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(200px, 35%) minmax(0, 1fr);
+}
+
+.lore-intro-art {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: #080c15;
+}
+
+.lore-intro-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 75dvh;
+  object-fit: contain;
+}
+
+.lore-intro-copy {
+  padding: clamp(1.25rem, 4vw, 3rem);
+  align-self: center;
+}
+
+.lore-intro-kicker, .lore-intro-scope {
+  color: #b7c8e4;
+  font-size: .8rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.lore-intro-kicker { margin: 1.5rem 0 .5rem; }
+.lore-intro-scope { margin: .6rem 0 1rem; }
+
+.lore-intro-copy h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.95rem, 6vw, 3.5rem);
+  line-height: .98;
+  overflow-wrap: anywhere;
+}
+
+.lore-intro-copy h2:focus { outline: none; }
+.lore-intro-synopsis { color: #d3ddee; line-height: 1.6; }
+.lore-intro-copy .lore-intro-explore {
+  min-height: 44px;
+  background: #d8e7ff;
+  border-color: #d8e7ff;
+  color: #101625;
+}
+
+.lore-intro-copy .lore-intro-back { min-height: 44px; }
+.lore-intro-copy button:focus-visible { outline: 2px solid #f8ca81; outline-offset: 4px; }
+
+/* Keep the approved poster treatment across different image proportions. */
+.lore-intro-art img { width: 100%; max-height: min(75dvh, 560px); }
+.lore-intro-art img[hidden], .lore-intro-navigation[hidden] { display: none; }
+
+@media (min-width: 641px) {
+  .lore-intro-art {
+    position: relative;
+    min-height: min(460px, 75dvh);
+    overflow: hidden;
+  }
+
+  .lore-intro-art img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: cover;
+    object-position: var(--lore-overview-cover-position, center 18%);
+  }
+}
+.lore-intro-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+  margin-top: 1.25rem;
+}
+.lore-intro-navigation button { min-height: 44px; }
+.lore-intro-navigation button:disabled { opacity: .45; cursor: default; }
+.lore-intro-position { color: #b7c8e4; font-size: .8rem; }
+
+.lore-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem;
+  margin-top: 1rem;
+}
+.lore-intro-actions button { min-height: 44px; }
+.lore-intro-actions [hidden] { display: none; }
+
+.lore-show-intro.is-behind-theater {
+  opacity: .55;
+  transform: translateX(-2.5rem) scale(.97);
+}
+
+/* The YouTube button is the only fallback copy Lore Clock needs. */
+#ch-theater-modal .theater-hint { display: none; }
+#ch-theater-modal .theater-footer { justify-content: flex-end; }
+
+.lore-theater-bridge {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.lore-theater-bridge::backdrop { background: rgba(5, 8, 16, .34); }
+.lore-theater-bridge > .theater-backdrop { background: transparent; backdrop-filter: none; }
+.lore-theater-bridge[open] .theater-modal-card {
+  animation: lore-theater-enter 320ms cubic-bezier(.2, .7, .25, 1);
+}
+
+@keyframes lore-theater-enter {
+  from { opacity: 0; transform: translateX(1.5rem); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes lore-intro-enter {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 640px) {
+  .lore-intro-grid { grid-template-columns: minmax(0, 1fr); }
+  .lore-intro-art img { max-height: min(42dvh, 300px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lore-show-intro[open], .lore-theater-bridge[open] .theater-modal-card { animation: none; }
+  .lore-show-intro[open] { transition: none; }
+  .lore-show-intro.is-behind-theater { transform: none; }
+}

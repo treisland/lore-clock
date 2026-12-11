@@ -18,6 +18,27 @@
 </head>
 <body>
   <div id="clock-hub-root"></div>
+  <dialog id="lore-show-intro" class="lore-show-intro" aria-labelledby="lore-intro-title">
+    <div class="lore-intro-grid">
+      <div class="lore-intro-art"><img alt="" hidden></div>
+      <div class="lore-intro-copy">
+        <button class="util-btn lore-intro-back" type="button" data-intro-back>← Back to catalog</button>
+        <p class="lore-intro-kicker"></p>
+        <h2 id="lore-intro-title" tabindex="-1"></h2>
+        <p class="lore-intro-scope"></p>
+        <p class="lore-intro-synopsis"></p>
+        <nav class="lore-intro-navigation" aria-label="Browse overviews" hidden>
+          <button class="util-btn" type="button" data-intro-previous>← Previous</button>
+          <span class="lore-intro-position"></span>
+          <button class="util-btn" type="button" data-intro-next>Next →</button>
+        </nav>
+        <div class="lore-intro-actions">
+          <button class="util-btn lore-intro-explore" type="button" data-intro-explore>Explore dossier →</button>
+          <button class="util-btn" type="button" data-intro-trailer aria-haspopup="dialog" aria-controls="ch-theater-modal" aria-expanded="false" hidden>Watch trailer</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
   <script src="shows/yellowjackets.js"></script>
   <script src="shows/from.js"></script>
@@ -116,5 +137,6 @@
       });
     }
   </script>
+  <script src="show-intro.js"></script>
 </body>
 </html>
