@@ -18,6 +18,19 @@
 </head>
 <body>
   <div id="clock-hub-root"></div>
+  <dialog id="lore-show-intro" class="lore-show-intro" aria-labelledby="lore-intro-title">
+    <div class="lore-intro-grid">
+      <div class="lore-intro-art"><img alt="" width="423" height="616"></div>
+      <div class="lore-intro-copy">
+        <button class="util-btn lore-intro-back" type="button" data-intro-back>← Back to catalog</button>
+        <p class="lore-intro-kicker">TV series overview</p>
+        <h2 id="lore-intro-title" tabindex="-1"></h2>
+        <p class="lore-intro-scope"></p>
+        <p class="lore-intro-synopsis"></p>
+        <button class="util-btn lore-intro-explore" type="button" data-intro-explore>Explore dossier →</button>
+      </div>
+    </div>
+  </dialog>
 
   <script src="shows/yellowjackets.js"></script>
   <script src="shows/from.js"></script>
@@ -116,5 +129,6 @@
       });
     }
   </script>
+  <script src="show-intro.js"></script>
 </body>
 </html>

@@ -464,3 +464,98 @@ html[data-theme="supernatural-roadhouse"] {
     max-height: 300px;
   }
 }
+
+/* Lore Clock's opt-in catalog introduction. */
+html:has(.lore-show-intro[open]) {
+  overflow: hidden;
+}
+
+.lore-show-intro {
+  width: min(860px, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 0;
+  border-radius: 20px;
+  border: 1px solid #475474;
+  color: #f1f4fb;
+  background: #101625;
+  box-shadow: 0 24px 100px #03050ccc;
+  overflow: auto;
+}
+
+.lore-show-intro[open] {
+  animation: lore-intro-enter 200ms ease-out both;
+}
+
+.lore-show-intro::backdrop {
+  background: #060914ca;
+}
+
+.lore-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(200px, 35%) minmax(0, 1fr);
+}
+
+.lore-intro-art {
+  display: grid;
+  place-items: center;
+  background: #080c15;
+}
+
+.lore-intro-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 75dvh;
+  object-fit: contain;
+}
+
+.lore-intro-copy {
+  padding: clamp(1.25rem, 4vw, 3rem);
+  align-self: center;
+}
+
+.lore-intro-kicker, .lore-intro-scope {
+  color: #b7c8e4;
+  font-size: .8rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.lore-intro-kicker { margin: 1.5rem 0 .5rem; }
+.lore-intro-scope { margin: .6rem 0 1rem; }
+
+.lore-intro-copy h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.95rem, 6vw, 3.5rem);
+  line-height: .98;
+  overflow-wrap: anywhere;
+}
+
+.lore-intro-copy h2:focus { outline: none; }
+.lore-intro-synopsis { color: #d3ddee; line-height: 1.6; }
+.lore-intro-copy .lore-intro-explore {
+  margin-top: 1rem;
+  min-height: 44px;
+  background: #d8e7ff;
+  border-color: #d8e7ff;
+  color: #101625;
+}
+
+.lore-intro-copy .lore-intro-back { min-height: 44px; }
+.lore-intro-copy button:focus-visible { outline: 2px solid #f8ca81; outline-offset: 4px; }
+
+@keyframes lore-intro-enter {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 640px) {
+  .lore-intro-grid { grid-template-columns: minmax(0, 1fr); }
+  .lore-intro-art img { max-height: min(42dvh, 300px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lore-show-intro[open] { animation: none; }
+}
