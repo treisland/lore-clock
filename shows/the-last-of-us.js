@@ -807,6 +807,10 @@ window.LORE_SHOWS["the-last-of-us"] = {
     ],
     "cast": [
       {
+        "personId": "melanie-lynskey",
+        "character": "Kathleen"
+      },
+      {
         "personId": "pedro-pascal",
         "character": "Joel Miller",
         "dossierId": "joel-miller"
