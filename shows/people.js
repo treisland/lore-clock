@@ -2446,4 +2446,94 @@ window.LORE_PEOPLE = [
     ],
     "image": "images/people/peter-cullen.jpg"
   },
+  {
+    "id": "aj-simmons",
+    "name": "AJ Simmons",
+    "image": "images/people/aj-simmons.jpg",
+    "bio": "AJ Simmons portrays Randall Kirkland in FROM.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "angela-moore",
+    "name": "Angela Moore",
+    "image": "images/people/angela-moore.jpg",
+    "bio": "Angela Moore portrays Bakta in FROM.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "elizabeth-moy",
+    "name": "Elizabeth Moy",
+    "image": "images/people/elizabeth-moy.jpg",
+    "bio": "Elizabeth Moy portrays Tian-Chen Liu in FROM.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "hannah-cheramy",
+    "name": "Hannah Cheramy",
+    "image": "images/people/hannah-cheramy.jpg",
+    "bio": "Hannah Cheramy portrays Julie Matthews in FROM.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "julia-doyle",
+    "name": "Julia Doyle",
+    "image": "images/people/julia-doyle.jpg",
+    "bio": "Julia Doyle portrays Sophia in FROM.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "kaelen-ohm",
+    "name": "Kaelen Ohm",
+    "image": "images/people/kaelen-ohm.jpg",
+    "bio": "Kaelen Ohm portrays Marielle Sinclair in FROM.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "nathan-d-simmons",
+    "name": "Nathan D. Simmons",
+    "image": "images/people/nathan-d-simmons.jpg",
+    "bio": "Nathan D. Simmons portrays Elgin Williams in FROM.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "robert-joy",
+    "name": "Robert Joy",
+    "image": "images/people/robert-joy.jpg",
+    "bio": "Robert Joy portrays Henry Kavanaugh in FROM.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "samantha-brown",
+    "name": "Samantha Brown",
+    "image": "images/people/samantha-brown.jpg",
+    "bio": "Samantha Brown portrays Dani Acosta in FROM.",
+    "roles": [
+      "Cast"
+    ]
+  },
+  {
+    "id": "simon-webster",
+    "name": "Simon Webster",
+    "image": "images/people/simon-webster.jpg",
+    "bio": "Simon Webster portrays Ethan Matthews in FROM.",
+    "roles": [
+      "Cast"
+    ]
+  },
 ];
