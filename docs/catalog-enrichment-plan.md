@@ -95,3 +95,9 @@ Scores below are provisional and out of 10. A range indicates an area that needs
 - **Credit depth**. Start with the linked variant pairs already in Yellowjackets and Fringe, then address Reggie Dinkins, Supernatural, and Doomsday gaps. Across films and hubs, prioritize credited characters linked to dossiers and sourced bios before expanding long crew lists. Four people currently have Credits Lens cards, including one director.
 
 - **Board and list parity**. The Doomsday guide stores viewing notes as `whyWatch` and `connectsTo`. The Watch Guide displays them, while the board uses installment drawer rendering. Share safe viewing details across both surfaces and verify that later-stage notes remain hidden. Treat spoiler leaks, incorrect prerequisites, and destructive progress updates as release blockers regardless of the numeric score.
+### Cast & Crew enrichment
+
+- **Cast**. Verify principal and recurring credits. Record performers by era, continuity, or voice role where supported. Link each visible credit to the appropriate dossier, and reuse shared people records across archives.
+- **TV crew**. Verify creators and showrunners at series level. Pilot episode-level writing and directing credits in Yellowjackets and Fringe, with the exact screen credit, a source, and a link to the credited episode.
+- **Film crew**. Add verified department leads for directing, writing, cinematography, editing, music, and production design. Start with self-contained films and their linked franchise archives.
+- **Profiles**. Add concise career bios and sourced Credits Lens cards for roles shared across eras, cross-catalog credits, and notable crew work. Apply Spoiler Guard to role names, cards, and destinations that reveal protected details.
