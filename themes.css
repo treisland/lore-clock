@@ -817,8 +817,27 @@ html[data-theme="marvel-legacy"] {
 .lore-intro-extras article { margin-top: .8rem; }
 .lore-intro-extras h3 { margin: 0 0 .3rem; }
 .lore-intro-extras a { color: #ffe19a; }
-.lore-season-rail { display: flex; gap: .65rem; overflow-x: auto; padding: .3rem; }
-.lore-season-rail button { flex: 0 0 7rem; padding: .4rem; }
+.lore-season-toolbar { display: flex; flex-wrap: wrap; gap: .4rem; }
+.lore-season-toolbar [aria-pressed="true"] { border: 1px solid #ffc34d; color: #ffe19a; }
+.lore-season-picker { display: flex; align-items: center; gap: .35rem; }
+.lore-season-arrow { flex: none; padding: .5rem; font-size: 1rem; }
+.lore-season-rail { flex: 1; min-width: 0; display: grid; gap: .55rem; padding: .3rem; }
+.lore-season-rail button { min-width: 0; padding: .4rem; }
+.lore-season-picker[data-layout="carousel"] .lore-season-rail {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.lore-season-picker[data-layout="carousel"] .lore-season-rail::-webkit-scrollbar { display: none; }
+.lore-season-picker[data-layout="carousel"] .lore-season-rail button { flex: 0 0 calc((100% - 1.1rem) / 3); }
+.lore-season-picker[data-layout="grid"] .lore-season-rail { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lore-season-picker[data-layout="list"] .lore-season-rail button {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  text-align: left;
+}
+.lore-season-picker[data-layout="list"] .lore-season-rail img { width: 3.5rem; height: 2.7rem; margin: 0; }
 .lore-season-rail img { display: block; width: 100%; height: 5rem; object-fit: cover; border-radius: .3rem; margin-bottom: .35rem; }
 .lore-season-rail button[aria-pressed="true"], .lore-season-rail button:focus-visible { outline: 2px solid #ffc34d; outline-offset: 2px; }
 .lore-season-panel a { display: inline-block; margin: .5rem; }
