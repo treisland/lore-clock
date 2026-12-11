@@ -106,23 +106,40 @@
       window.scrollTo({ top: saved.scroll, behavior: 'instant' });
     });
   }
-  function stopTrailer() {
-    // Removing the frame also stops audio and avoids loading a player until requested.
-    trailerStage.replaceChildren();
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let trailerExitTimer;
+  function finishTrailerExit() {
+    window.clearTimeout(trailerExitTimer);
+    trailerStage.classList.remove('is-leaving');
+    dialog.classList.remove('is-trailer-exiting');
     trailerStage.hidden = true;
+  }
+  function stopTrailer(slideOut = false) {
+    const playExit = slideOut && dialog.classList.contains('is-trailer') && !reduceMotion.matches;
+    finishTrailerExit();
+    // Remove the frame immediately. Only the empty player surface animates out;
+    // playback must not continue while the poster comes back.
+    trailerStage.replaceChildren();
     trailerLink.hidden = true;
     trailerLink.removeAttribute('href');
     dialog.classList.remove('is-trailer');
     img.hidden = !current?.coverImage;
     trailerButton.textContent = 'Watch trailer';
     trailerButton.setAttribute('aria-expanded', 'false');
+    if (playExit) {
+      trailerStage.classList.add('is-leaving');
+      dialog.classList.add('is-trailer-exiting');
+      trailerStage.hidden = false;
+      trailerExitTimer = window.setTimeout(finishTrailerExit, 650);
+    }
   }
   function toggleTrailer() {
     if (!current?.videoId) return;
-    if (!trailerStage.hidden) {
-      stopTrailer();
+    if (dialog.classList.contains('is-trailer')) {
+      stopTrailer(true);
       return;
     }
+    finishTrailerExit();
     const videoId = current.videoId;
     const iframe = document.createElement('iframe');
     iframe.title = `${current.title} trailer player`;
@@ -226,7 +243,10 @@
   directory.addEventListener('click', startPreview, true);
   directory.addEventListener('keydown', startPreview, true);
   trailerButton.addEventListener('click', toggleTrailer);
-  dialog.addEventListener('close', stopTrailer);
+  dialog.addEventListener('close', () => { if (!dialog.open) stopTrailer(); });
+  trailerStage.addEventListener('animationend', event => {
+    if (event.target === trailerStage && event.animationName === 'lore-intro-trailer-exit') finishTrailerExit();
+  });
   previous.addEventListener('click', () => step(-1));
   next.addEventListener('click', () => step(1));
   dialog.addEventListener('keydown', event => {
