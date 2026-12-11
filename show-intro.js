@@ -23,18 +23,142 @@
   }
 
   const img = dialog.querySelector('img');
-  const extras = document.createElement('div');
-  extras.className = 'lore-intro-extras';
-  dialog.querySelector('.lore-intro-actions').after(extras);
+  const overview = dialog.querySelector('.lore-intro-grid');
+  const panel = dialog.querySelector('.lore-intro-panel');
+  const tabs = [...panel.querySelectorAll('[role="tab"]')];
+  const panes = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  const triggers = [dialog.querySelector('[data-intro-lens]'), dialog.querySelector('[data-intro-seasons]')];
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const desktop = matchMedia('(min-width: 960px)');
+  const animation = { duration: 600, easing: 'cubic-bezier(.4, 0, .2, 1)' };
+  let panelAnimation;
+  let cardAnimation;
+  let activeTab = -1;
+  let panelTrigger;
+  let revealSelectedSeason;
+  const activeAnimations = new Set();
+
+  function lockScrollDuring(effect) {
+    activeAnimations.add(effect);
+    dialog.classList.add('is-title-panel-animating');
+    const finish = () => {
+      activeAnimations.delete(effect);
+      if (!activeAnimations.size) dialog.classList.remove('is-title-panel-animating');
+    };
+    effect.finished.then(finish, finish);
+    return effect;
+  }
+
+  function changeLayout(update) {
+    const first = overview.getBoundingClientRect();
+    cardAnimation?.cancel();
+    update();
+    if (motion.matches || !desktop.matches || !first.width) return;
+    const last = overview.getBoundingClientRect();
+    if (!last.width) return;
+    cardAnimation = lockScrollDuring(overview.animate([
+      { transformOrigin: 'top left', transform: `translate(${first.left - last.left}px, ${first.top - last.top}px) scale(${first.width / last.width}, ${first.height / last.height})` },
+      { transformOrigin: 'top left', transform: 'none' }
+    ], animation));
+  }
+
+  function setTab(index) {
+    activeTab = index;
+    tabs.forEach((tab, i) => {
+      tab.setAttribute('aria-selected', String(i === index));
+      tab.tabIndex = i === index ? 0 : -1;
+      panes[i].hidden = i !== index;
+      triggers[i].setAttribute('aria-expanded', String(i === index));
+    });
+  }
+
+  function showPanel(index, trigger = triggers[index]) {
+    if (triggers[index].hidden) return;
+    const wasOpen = activeTab >= 0;
+    if (!wasOpen || triggers.includes(trigger)) panelTrigger = trigger;
+    setTab(index);
+    if (!wasOpen) {
+      panelAnimation?.cancel();
+      changeLayout(() => {
+        dialog.classList.add('has-title-panel');
+        panel.hidden = false;
+        panel.inert = false;
+      });
+      if (!motion.matches) panelAnimation = lockScrollDuring(panel.animate([
+        { opacity: 0, transform: 'translateX(18px) scale(.97)' },
+        { opacity: 1, transform: 'none' }
+      ], animation));
+    }
+    tabs[index].focus({ preventScroll: desktop.matches });
+    if (index === 1) revealSelectedSeason?.();
+  }
+
+  function closePanel({ restoreFocus = true, immediate = false } = {}) {
+    if (activeTab < 0 && (panel.hidden || !immediate)) return;
+    panelAnimation?.cancel();
+    activeTab = -1;
+    triggers.forEach(trigger => trigger.setAttribute('aria-expanded', 'false'));
+    if (restoreFocus) panelTrigger?.focus({ preventScroll: true });
+    panel.inert = true;
+    const hide = () => {
+      const update = () => {
+        panel.hidden = true;
+        dialog.classList.remove('has-title-panel');
+        setTab(-1);
+      };
+      if (immediate) {
+        cardAnimation?.cancel();
+        update();
+      } else changeLayout(update);
+    };
+    if (immediate || motion.matches) {
+      hide();
+      return;
+    }
+    const closing = lockScrollDuring(panel.animate([
+      { opacity: 1, transform: 'none' },
+      { opacity: 0, transform: 'translateX(18px) scale(.97)' }
+    ], { ...animation, fill: 'forwards' }));
+    panelAnimation = closing;
+    closing.finished.then(() => {
+      if (panelAnimation !== closing) return;
+      hide();
+      closing.cancel();
+    }, () => {});
+  }
+
+  function togglePanel(index) {
+    if (activeTab === index) closePanel();
+    else showPanel(index);
+  }
+
+  triggers.forEach((trigger, index) => trigger.addEventListener('click', () => togglePanel(index)));
+  tabs.forEach((tab, index) => tab.addEventListener('click', () => showPanel(index, tab)));
+  panel.querySelector('[data-intro-panel-close]').addEventListener('click', () => closePanel());
+  panel.querySelector('[role="tablist"]').addEventListener('keydown', event => {
+    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+    const visible = tabs.map((tab, index) => tab.hidden ? -1 : index).filter(index => index >= 0);
+    if (!visible.length) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const step = event.key === 'ArrowLeft' ? -1 : 1;
+    const index = event.key === 'Home' ? visible[0] : event.key === 'End' ? visible.at(-1)
+      : visible[(visible.indexOf(activeTab) + step + visible.length) % visible.length];
+    showPanel(index, tabs[index]);
+  });
 
   function renderExtras(entry) {
-    extras.replaceChildren();
-    if (entry.overviewLens?.length) {
-      const lens = document.createElement('details');
-      const summary = document.createElement('summary');
-      summary.textContent = 'Catalog Lens';
-      lens.append(summary);
-      for (const note of entry.overviewLens) {
+    closePanel({ restoreFocus: false, immediate: true });
+    panes.forEach(pane => pane.replaceChildren());
+    revealSelectedSeason = undefined;
+    const spoilerLevel = window.LORE_HUB?.getCatalogSpoilerLevel(entry.id) ?? 1;
+    const allows = (threshold = 1) => threshold <= spoilerLevel;
+    const notes = (entry.overviewLens || []).filter(note => allows(note.minSeason));
+    triggers[0].hidden = tabs[0].hidden = !notes.length;
+    triggers[0].querySelector('span').textContent = 'Catalog Lens (' + notes.length + ')';
+    triggers[1].hidden = tabs[1].hidden = !entry.seasons.some(season => season.overview);
+    if (notes.length) {
+      for (const note of notes) {
         const card = document.createElement('article');
         const title = document.createElement('h3');
         const copy = document.createElement('p');
@@ -43,15 +167,53 @@
         card.append(title, copy);
         if (note.item) {
           const link = document.createElement('a');
-          link.href = '?show=' + encodeURIComponent(note.item) + (note.view ? '&view=' + encodeURIComponent(note.view) : '');
-          link.textContent = note.action || 'Explore archive';
+          const route = new URLSearchParams({ show: note.item });
+          for (const field of ['view', 'season', 'card', 'branch']) {
+            if (note[field]) route.set(field, String(note[field]));
+          }
+          link.href = '?' + route;
+          link.textContent = note.action || (note.card ? 'Open dossier'
+            : note.season ? 'View episodes' : note.view === 'episodes' ? 'Open watch guide' : 'Explore archive');
           card.append(link);
         }
-        lens.append(card);
+        panes[0].append(card);
       }
-      extras.append(lens);
     }
-    if (!entry.seasons.some(season => season.overview)) return;
+    if (triggers[1].hidden) return;
+    const layouts = ['Carousel', 'Grid', 'List'];
+    let layout = 'Carousel';
+    try {
+      const saved = localStorage.getItem('loreclock_season_layout');
+      if (layouts.includes(saved)) layout = saved;
+    } catch {}
+    const toolbar = document.createElement('div');
+    toolbar.className = 'lore-season-toolbar';
+    toolbar.setAttribute('role', 'group');
+    toolbar.setAttribute('aria-label', 'Season layout');
+    const layoutButtons = layouts.map(label => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'util-btn';
+      button.textContent = label;
+      button.onclick = () => {
+        setLayout(label);
+        try { localStorage.setItem('loreclock_season_layout', label); } catch {}
+      };
+      toolbar.append(button);
+      return button;
+    });
+    const picker = document.createElement('div');
+    picker.className = 'lore-season-picker';
+    const previousSeason = document.createElement('button');
+    const nextSeason = document.createElement('button');
+    [previousSeason, nextSeason].forEach((button, index) => {
+      button.type = 'button';
+      button.className = 'util-btn lore-season-arrow';
+      button.textContent = index ? '›' : '‹';
+      button.setAttribute('aria-label', index ? 'Next season' : 'Previous season');
+      button.onclick = () => select(entry.seasons[activeSeason + (index ? 1 : -1)]);
+    });
+    let activeSeason = 0;
     const rail = document.createElement('div');
     rail.className = 'lore-season-rail';
     rail.setAttribute('role', 'group');
@@ -64,7 +226,10 @@
       button.className = 'util-btn';
       const art = document.createElement('img');
       art.alt = '';
-      art.src = season.overview?.coverImage || entry.coverImage;
+      const priorSeason = Math.max(1, season.season - 1);
+      const cover = allows(season.overview?.coverMinSeason ?? season.overview?.minSeason ?? priorSeason)
+        ? season.overview?.coverImage : "";
+      art.src = cover || entry.coverImage;
       button.append(art, 'Season ' + season.season);
       button.onclick = () => select(season);
       rail.append(button);
@@ -83,8 +248,34 @@
         return watched.includes(code);
       }).length
     ]));
-    function select(season) {
-      buttons.forEach((button, index) => button.setAttribute('aria-pressed', String(entry.seasons[index] === season)));
+    revealSelectedSeason = (smooth = false) => {
+      if (layout !== 'Carousel' || !rail.clientWidth) return;
+      const selected = buttons[activeSeason].getBoundingClientRect();
+      const viewport = rail.getBoundingClientRect();
+      rail.scrollTo({
+        left: rail.scrollLeft + selected.left - viewport.left - (viewport.width - selected.width) / 2,
+        behavior: smooth && !motion.matches ? 'smooth' : 'instant'
+      });
+    };
+
+    function setLayout(value) {
+      layout = value;
+      picker.dataset.layout = value.toLowerCase();
+      layoutButtons.forEach((button, index) => button.setAttribute('aria-pressed', String(layouts[index] === value)));
+      previousSeason.hidden = nextSeason.hidden = value !== 'Carousel' || buttons.length < 2;
+      revealSelectedSeason();
+    }
+
+    function select(season, smooth = true) {
+      activeSeason = entry.seasons.indexOf(season);
+      buttons.forEach((button, index) => {
+        const selected = index === activeSeason;
+        button.setAttribute('aria-pressed', String(selected));
+        button.tabIndex = selected ? 0 : -1;
+      });
+      previousSeason.disabled = activeSeason === 0;
+      nextSeason.disabled = activeSeason === buttons.length - 1;
+      revealSelectedSeason(smooth);
       panel.replaceChildren();
       const title = document.createElement('h3');
       title.textContent = 'Season ' + season.season;
@@ -92,7 +283,8 @@
       const progress = document.createElement('p');
       progress.textContent = (watchedCounts.get(season.season) || 0) + ' / ' + (season.episodes?.length || 0) + ' watched';
       panel.append(progress);
-      if (season.overview?.synopsis) {
+      const priorSeason = Math.max(1, season.season - 1);
+      if (season.overview?.synopsis && allows(season.overview.minSeason ?? priorSeason)) {
         const copy = document.createElement('p');
         copy.textContent = season.overview.synopsis;
         panel.append(copy);
@@ -102,27 +294,35 @@
       episodes.textContent = 'View episodes';
       episodes.onclick = () => exploreArchive(season.season);
       panel.append(episodes);
-      if (season.overview?.trailer) {
+      if (season.overview?.trailer && allows(season.overview.trailerMinSeason ?? priorSeason)) {
         const link = document.createElement('a');
         link.href = season.overview.trailer;
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
         link.textContent = season.season > 1 ? 'Watch season trailer (prior-season spoilers)' : 'Watch season trailer';
         panel.append(link);
+      } else if (season.overview?.trailer) {
+        const locked = document.createElement('p');
+        locked.textContent = 'Season trailer is locked by Spoiler Guard.';
+        panel.append(locked);
       }
     }
     rail.onkeydown = event => {
-      if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
-      const index = buttons.indexOf(document.activeElement);
-      if (index < 0) return;
+      const row = layout === 'Grid' ? 2 : 1;
+      const movement = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -row, ArrowDown: row };
+      if (!(event.key in movement) && !['Home', 'End'].includes(event.key)) return;
+      if (layout === 'Carousel' && ['ArrowUp', 'ArrowDown'].includes(event.key)) return;
       event.preventDefault();
       event.stopPropagation();
-      const nextIndex = (index + (event.key === 'ArrowLeft' ? -1 : 1) + buttons.length) % buttons.length;
-      buttons[nextIndex].focus();
+      const nextIndex = event.key === 'Home' ? 0 : event.key === 'End' ? buttons.length - 1
+        : Math.min(buttons.length - 1, Math.max(0, activeSeason + movement[event.key]));
       select(entry.seasons[nextIndex]);
+      buttons[nextIndex].focus({ preventScroll: layout === 'Carousel' });
     };
-    extras.append(rail, panel);
-    select([...entry.seasons].reverse().find(season => watchedCounts.get(season.season)) || entry.seasons[0]);
+    picker.append(previousSeason, rail, nextSeason);
+    panes[1].append(toolbar, picker, panel);
+    setLayout(layout);
+    select([...entry.seasons].reverse().find(season => watchedCounts.get(season.season)) || entry.seasons[0], false);
   }
   const heading = dialog.querySelector('h2');
   const trailerButton = dialog.querySelector('[data-intro-trailer]');
@@ -340,12 +540,23 @@
   directory.addEventListener('click', startPreview, true);
   directory.addEventListener('keydown', startPreview, true);
   trailerButton.addEventListener('click', openOverviewTheater);
-  dialog.addEventListener('close', () => { if (!dialog.open) closeOverviewTheater(); });
+  dialog.addEventListener('close', () => {
+    if (!dialog.open) {
+      closeOverviewTheater();
+      closePanel({ restoreFocus: false, immediate: true });
+    }
+  });
   previous.addEventListener('click', () => step(-1));
   next.addEventListener('click', () => step(1));
   dialog.addEventListener('keydown', event => {
-    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
-    if (browse.hidden) return;
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.key.toLowerCase() === 'l' && !event.repeat && !triggers[0].hidden &&
+        !event.target.closest('input, textarea, select, [contenteditable="true"]')) {
+      event.preventDefault();
+      togglePanel(0);
+      return;
+    }
+    if (!['ArrowLeft', 'ArrowRight'].includes(event.key) || panel.contains(event.target) || browse.hidden) return;
     event.preventDefault();
     event.stopPropagation();
     step(event.key === 'ArrowLeft' ? -1 : 1);
@@ -353,6 +564,10 @@
   dialog.querySelector('[data-intro-back]').addEventListener('click', leavePreview);
   dialog.addEventListener('cancel', event => {
     event.preventDefault();
+    if (!panel.hidden) {
+      closePanel();
+      return;
+    }
     leavePreview();
   });
   dialog.querySelector('[data-intro-explore]').addEventListener('click', exploreArchive);

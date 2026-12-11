@@ -815,6 +815,7 @@ window.LORE_SHOWS["black-monday"] = {
   "seasons": [
     {
       "season": 1,
+      overview: {"synopsis":"A new trader and his algorithm present an opportunity for Mo Monroe’s firm on Wall Street."},
       "title": "SEASON 1",
       "year": "2019",
       "episodes": [
@@ -934,6 +935,7 @@ window.LORE_SHOWS["black-monday"] = {
     },
     {
       "season": 2,
+      overview: {"synopsis":"The crash sends Dawn, Blair, and Mo in different directions as they try to find their footing again."},
       "title": "SEASON 2",
       "year": "2020",
       "episodes": [
@@ -1053,6 +1055,7 @@ window.LORE_SHOWS["black-monday"] = {
     },
     {
       "season": 3,
+      overview: {"synopsis":"A new interest in music gives Mo a different stage while the others consider chances to start over."},
       "title": "SEASON 3",
       "year": "2021",
       "episodes": [

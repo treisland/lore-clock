@@ -2,6 +2,21 @@ window.LORE_SHOWS = window.LORE_SHOWS || {};
 
 window.LORE_SHOWS["reggie-dinkins"] = {
   id: "reggie-dinkins",
+  dossierFilterGroups: {
+    "DINKINS ESTATE & NEW JERSEY": [
+      "reggie-dinkins",
+      "monica-reese-dinkins",
+      "rusty-boyd",
+      "brina",
+      "carmelo",
+      "jerry-basmati"
+    ],
+    "DOCUMENTARY & PUBLIC LIFE": [
+      "arthur-tobin",
+      "gambling-scandal",
+      "hall-of-fame-campaign"
+    ]
+  },
   medium: "tv",
   title: "THE FALL AND RISE OF REGGIE DINKINS",
   titleLeft: "REGGIE ",
@@ -73,6 +88,7 @@ window.LORE_SHOWS["reggie-dinkins"] = {
   seasons: [
     {
       season: 1,
+      overview: {"synopsis":"A former running back hires a documentary filmmaker in the hope that a new account of his life will change how people see him."},
       title: "Season 1",
       episodes: [
         { episode: 1, title: "Pilot", airdate: "2026-01-18", summary: "Twenty years after a career-ending gambling scandal, disgraced former running back Reggie Dinkins hires filmmaker Arthur Tobin to rehabilitate his public image.", dossiers: ["reggie-dinkins", "arthur-tobin", "gambling-scandal"] },
@@ -89,6 +105,7 @@ window.LORE_SHOWS["reggie-dinkins"] = {
     },
     {
       season: 2,
+      overview: {"synopsis":"New opportunities and family rivalries complicate Reggie and Monica’s efforts to move forward."},
       title: "Season 2",
       episodes: [
         { episode: 1, title: "We Keep the Kisses", airdate: "2026-11-02", summary: "Reggie and Monica navigate new opportunities as Carmelo's secret romance with their rivals' daughter threatens a family meltdown.", dossiers: ["carmelo", "reggie-dinkins", "jerry-basmati"] },
@@ -283,11 +300,16 @@ window.LORE_SHOWS["reggie-dinkins"] = {
       timelineDate: "COMEBACK CAMPAIGN // HALL OF FAME",
       chronologyOrder: 8,
       summary: "Reggie's bitter longtime adversary who literally joined the Pro Football Hall of Fame voting committee for the express purpose of keeping Reggie out.",
-      briefing: "Along with his wife Tisha, Jerry turns every youth football camp and alumni event into proxy warfare against the Dinkinses. His resolve faces its ultimate test when his daughter Delilah falls for Carmelo.",
+      briefing: "Jerry and Tisha’s rivalry with the Dinkinses resurfaces when Reggie and Monica revive their youth football camp.",
       intelLabel: "PRIMARY OBJECTIVE",
       intelValue: "Block Reggie Dinkins from Canton",
       appearances: ["Season 1", "Season 2"],
       connections: ["reggie-dinkins", "carmelo", "hall-of-fame-campaign"],
+      relationships: [{ dossierId: "carmelo", label: "Family rivalry", minSeason: 2 }],
+      lens: [
+        { label: "YOUTH CAMP", title: "RIVAL FAMILIES", value: "The revived football camp brings the Basmatis and the Dinkinses back into direct competition.", accent: "crimson", minSeason: 1 },
+        { label: "FAMILY", title: "CROSSING THE DIVIDE", value: "Delilah and Carmelo’s relationship puts the family feud under a new strain.", accent: "gold", minSeason: 2 },
+      ],
     },
     {
       id: "gambling-scandal",
@@ -310,6 +332,10 @@ window.LORE_SHOWS["reggie-dinkins"] = {
       intelValue: "Dialed Brett Mann's Radio Show Instead of Bookie",
       appearances: ["Season 1"],
       connections: ["reggie-dinkins", "hall-of-fame-campaign"],
+      lens: [
+        { label: "BROADCAST", title: "PUBLIC RECORD", value: "The wrong-number call turns what Reggie expected to be a private conversation into a live broadcast.", accent: "crimson", minSeason: 1 },
+        { label: "AFTERMATH", title: "TWENTY-YEAR GAP", value: "Two decades separate the ban from the documentary, leaving Reggie to rebuild a public image shaped by the scandal.", accent: "gold", minSeason: 1 },
+      ],
     },
     {
       id: "hall-of-fame-campaign",
@@ -332,6 +358,10 @@ window.LORE_SHOWS["reggie-dinkins"] = {
       intelValue: "Jerry Basmati's Committee Vote",
       appearances: ["Season 1", "Season 2"],
       connections: ["reggie-dinkins", "jerry-basmati", "gambling-scandal"],
+      lens: [
+        { label: "DOCUMENTARY", title: "DIFFERENT OBJECTIVES", value: "Reggie wants a film that changes voters’ minds. Tobin is making a portrait of the man behind the campaign.", accent: "gold", minSeason: 1 },
+        { label: "PUBLICITY", title: "RESCUE OPPORTUNITY", value: "A former coach’s missing cat gives Reggie a chance to help and invites him to think about how the rescue might affect his Hall of Fame campaign.", accent: "emerald", minSeason: 1 },
+      ],
     },
   ],
 };

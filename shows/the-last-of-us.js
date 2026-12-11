@@ -2,6 +2,31 @@ window.LORE_SHOWS = window.LORE_SHOWS || {};
 
 window.LORE_SHOWS["the-last-of-us"] = {
   id: "the-last-of-us",
+  dossierFilterGroups: {
+    "BOSTON & THE NORTHEAST": [
+      "joel-miller",
+      "ellie-williams",
+      "tess-servopoulos",
+      "bill-and-frank",
+      "marlene-fireflies"
+    ],
+    "OUTBREAK & QUARANTINE ZONES": [
+      "fedra-qzs",
+      "cordyceps-mycelium"
+    ],
+    "SALT LAKE & SEATTLE": [
+      "marlene-fireflies",
+      "salt-lake-hospital",
+      "abby-anderson",
+      "seattle-wlf-seraphites"
+    ],
+    "JACKSON": [
+      "tommy-miller",
+      "jackson-wyoming",
+      "dina",
+      "jesse"
+    ]
+  },
   medium: "tv",
   title: "THE LAST OF US",
   titleLeft: "THE LAST",
@@ -617,7 +642,25 @@ window.LORE_SHOWS["the-last-of-us"] = {
       timelineDate: "2029 // JACKSON PATROLS",
       chronologyOrder: 13,
       summary: "Dina patrols with Ellie and helps keep the Jackson community running.",
+      intelLabel: "DUTY",
+      intelValue: "Patrols the ground outside Jackson",
       connections: ["ellie-williams", "jackson-wyoming"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "Patrol partner",
+          value: "Dina accompanies Ellie on patrols outside Jackson.",
+          accent: "gold",
+          minSeason: 2,
+        },
+        {
+          label: "CONTEXT",
+          title: "A shared home",
+          value: "Patrol work helps the residents of Jackson warn each other of danger beyond the settlement.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "jesse",
@@ -633,12 +676,35 @@ window.LORE_SHOWS["the-last-of-us"] = {
       timelineDate: "2029 // JACKSON PATROLS",
       chronologyOrder: 14,
       summary: "Jesse takes responsibility for patrols and looks out for his friends in Jackson.",
+      intelLabel: "DUTY",
+      intelValue: "Helps organize Jackson’s patrols",
       connections: ["dina", "ellie-williams", "jackson-wyoming"],
+      lens: [
+        {
+          label: "CONTEXT",
+          title: "Patrol responsibilities",
+          value: "Jesse helps keep Jackson's patrols organized.",
+          accent: "gold",
+          minSeason: 2,
+        },
+        {
+          label: "CONTEXT",
+          title: "Personal obligations",
+          value: "He looks out for Ellie and Dina alongside the work of defending Jackson.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+      ],
     },
   ],
+  // Season overview reference: https://www.hbo.com/the-last-of-us
   seasons: [
     {
       season: 1,
+      overview: {
+        synopsis: "Joel agrees to escort Ellie out of a quarantine zone. As they cross the country, both have to decide how much they can trust the communities they find.",
+        minSeason: 1,
+      },
       title: "Season 1",
       episodes: [
         {
@@ -708,6 +774,10 @@ window.LORE_SHOWS["the-last-of-us"] = {
     },
     {
       season: 2,
+      overview: {
+        synopsis: "Five years later, Joel and Ellie live in Jackson. The community offers stability, but events beyond its gates put their relationship under strain.",
+        minSeason: 1,
+      },
       title: "Season 2",
       episodes: [
         {

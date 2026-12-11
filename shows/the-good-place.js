@@ -777,6 +777,7 @@ window.LORE_SHOWS["the-good-place"] = {
   seasons: [
     {
       "season": 1,
+      overview: {"synopsis":"Eleanor tries to belong in a neighborhood built for people who led exemplary lives."},
       "title": "Season 1",
       "episodes": [
         {
@@ -932,6 +933,7 @@ window.LORE_SHOWS["the-good-place"] = {
     },
     {
       "season": 2,
+      overview: {"synopsis":"New arrangements in the neighborhood test the group’s friendships and grasp of moral philosophy."},
       "title": "Season 2",
       "episodes": [
         {
@@ -1085,6 +1087,7 @@ window.LORE_SHOWS["the-good-place"] = {
     },
     {
       "season": 3,
+      overview: {"synopsis":"A study in Australia brings the group together to reconsider the choices that brought them there."},
       "title": "Season 3",
       "episodes": [
         {
@@ -1239,6 +1242,7 @@ window.LORE_SHOWS["the-good-place"] = {
     },
     {
       "season": 4,
+      overview: {"synopsis":"A new group arrives for an experiment that will test whether people can learn to do better."},
       "title": "Season 4",
       "episodes": [
         {

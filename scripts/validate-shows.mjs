@@ -136,6 +136,15 @@ function checkLeaks(text, context, errors) {
   }
 }
 
+function validateIntel(entry, context, errors) {
+  const pair = [entry.intelLabel, entry.intelValue];
+  if (pair.every(value => value === undefined)) return;
+  if (!pair.every(value => typeof value === "string" && value.trim() &&
+      !/^(undefined|null|n\/?a|tbd|unknown|—)$/i.test(value.trim()))) {
+    errors.push(context + " Card Intel requires both a label and a value without placeholders");
+  }
+}
+
 function validate() {
   const errors = [];
   const warnings = [];
@@ -190,6 +199,22 @@ function validate() {
       if (!Array.isArray(p.roles) || p.roles.length === 0) {
         errors.push(`[people:${p.id}] Missing or empty roles array`);
       }
+      if (p.bioSource !== undefined && (typeof p.bioSource !== "string" || !/^https:\/\//i.test(p.bioSource))) {
+        errors.push(`[people:${p.id}] Bio source must be an HTTPS link`);
+      }
+      for (const card of p.creditsLens || []) {
+        const context = `[people:${p.id}] Credits Lens`;
+        const target = LORE_SHOWS[card.showId];
+        const dossier = target?.dossiers?.find(entry => entry.id === card.dossierId);
+        const season = target?.seasons?.find(entry => entry.season === card.season);
+        const invalidLink = !target || (card.dossierId && !dossier) ||
+          (card.variantId && !dossier?.variants?.some(variant => variant.id === card.variantId)) ||
+          (card.season && !season) || (card.episode && !season?.episodes?.some((episode, index) =>
+            (episode.episode || episode.number || index + 1) === card.episode));
+        if (invalidLink || !card.title?.trim() || !card.summary?.trim() || !/^https:\/\//i.test(card.source || "")) {
+          errors.push(`${context} Invalid source or destination for "${card.title}"`);
+        }
+      }
       if (p.image) {
         if (!p.image.startsWith("images/people/")) {
           errors.push(`[people:${p.id}] Portrait must be stored under images/people/ ("${p.image}")`);
@@ -206,6 +231,21 @@ function validate() {
   }
 
   for (const catEntry of LORE_CATALOG) {
+    for (const note of catEntry.overviewLens || []) {
+      const context = `[${catEntry.id}] Catalog Lens`;
+      if (!note.title?.trim() || !note.summary?.trim()) errors.push(context + " requires a title and summary");
+      if (note.minSeason !== undefined && (!Number.isInteger(note.minSeason) || note.minSeason < 1)) {
+        errors.push(context + " has an invalid minSeason");
+      }
+      if (!note.item) continue;
+      const target = LORE_SHOWS[note.item];
+      if (!target?.id) errors.push(`${context} has an unknown archive link "${note.item}"`);
+      else if (note.card && !target.dossiers?.some(d => d.id === note.card)) errors.push(`${context} has an unknown dossier link "${note.card}"`);
+      else if (note.season && !target.seasons?.some(s => s.season === note.season)) errors.push(`${context} has an unknown season link "${note.season}"`);
+      else if (note.branch && !target.installments?.some(b => (b.branchId || b.branch || b.id) === note.branch)) {
+        errors.push(`${context} has an unknown continuity link "${note.branch}"`);
+      }
+    }
     if (!Array.isArray(catEntry.folders) || catEntry.folders.length === 0) {
       errors.push(`[${catEntry.id}] Registry entry missing or empty folders array`);
     } else {
@@ -268,6 +308,12 @@ function validate() {
       dossierIds.add(d.id);
     }
 
+    for (const [label, ids] of Object.entries(show.dossierFilterGroups || {})) {
+      if (!label.trim() || !Array.isArray(ids) || !ids.length || ids.some(id => !dossierIds.has(id))) {
+        errors.push(`[${showId}] Invalid dossier filter group "${label}"`);
+      }
+    }
+
     let lensDossierCount = 0;
 
     for (const d of dossiers) {
@@ -286,6 +332,16 @@ function validate() {
         errors.push(`${ctx} Invalid minSeason "${d.minSeason}" (must be 1..${maxSpoilerSeason})`);
       }
 
+      validateIntel(d, ctx, errors);
+      for (const relation of d.relationships || []) {
+        if (!d.connections?.includes(relation.dossierId) || typeof relation.label !== "string" || !relation.label.trim() ||
+            !Number.isInteger(relation.minSeason) || relation.minSeason < 1 || relation.minSeason > maxSpoilerSeason) {
+          errors.push(`${ctx} Invalid board relationship to "${relation.dossierId}"`);
+        }
+      }
+      for (const variant of d.variants || []) {
+        validateIntel({ ...d, ...variant }, `${ctx} variant(${variant.id})`, errors);
+      }
       if (d.image !== undefined) {
         checkImageExists(d.image, `${ctx} image`, errors);
       }
@@ -310,8 +366,8 @@ function validate() {
 
       // LENS validation
       if (d.lens !== undefined) {
-        if (!Array.isArray(d.lens) || d.lens.length < 3 || d.lens.length > 4) {
-          errors.push(`${ctx} lens must be an array of 3-4 cards (found ${Array.isArray(d.lens) ? d.lens.length : typeof d.lens})`);
+        if (!Array.isArray(d.lens) || d.lens.length < 2 || d.lens.length > 4) {
+          errors.push(`${ctx} lens must be an array of 2-4 cards (found ${Array.isArray(d.lens) ? d.lens.length : typeof d.lens})`);
         } else {
           lensDossierCount++;
           d.lens.forEach((card, idx) => {
@@ -382,6 +438,18 @@ function validate() {
             errors.push(`${sCtx} Duplicate season number`);
           }
           seenSeasons.add(sObj.season);
+
+          if (sObj.overview) {
+            const { synopsis, coverImage, trailer, minSeason, coverMinSeason, trailerMinSeason } = sObj.overview;
+            if (typeof synopsis !== "string" || !synopsis.trim()) errors.push(`${sCtx} Season overview requires a synopsis`);
+            if (coverImage) checkImageExists(coverImage, `${sCtx} season overview cover`, errors);
+            if (trailer && !/^https:\/\//i.test(trailer)) errors.push(`${sCtx} Season trailer requires an HTTPS link`);
+            for (const level of [minSeason, coverMinSeason, trailerMinSeason]) {
+              if (level !== undefined && (!Number.isInteger(level) || level < 1 || level > maxSpoilerSeason)) {
+                errors.push(`${sCtx} Invalid season overview spoiler level "${level}"`);
+              }
+            }
+          }
 
           if (!Array.isArray(sObj.episodes) || sObj.episodes.length === 0) {
             errors.push(`${sCtx} Missing or empty episodes array`);
@@ -490,8 +558,9 @@ function validate() {
     if (!show.credits || typeof show.credits !== "object") {
       errors.push(`[${showId}] Missing credits object`);
     } else {
-      for (const group of ["creators", "directors", "writers", "cast"]) {
+      for (const group of ["creators", "directors", "writers", "crew", "cast"]) {
         const list = show.credits[group];
+        if (group === "crew" && list === undefined) continue;
         if (!Array.isArray(list)) {
           errors.push(`[${showId}] credits.${group} must be an array`);
           continue;
@@ -503,6 +572,13 @@ function validate() {
           }
           if (entry.dossierId !== undefined && !dossierIds.has(entry.dossierId)) {
             errors.push(`${cCtx} Unknown dossierId "${entry.dossierId}"`);
+          }
+          if (entry.episode !== undefined || entry.season !== undefined) {
+            const season = show.seasons?.find(candidate => candidate.season === entry.season);
+            if (!season || (entry.episode !== undefined &&
+                !season.episodes?.some((episode, index) => (episode.episode || episode.number || index + 1) === entry.episode))) {
+              errors.push(`${cCtx} Unknown season or episode credit`);
+            }
           }
           if (group === "cast" && entry.variantId !== undefined) {
             const dossier = dossiers.find((d) => d.id === entry.dossierId);

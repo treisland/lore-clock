@@ -38,9 +38,9 @@ window.LORE_SHOWS["halloween-1978"] = {
     default: "1978 FILM ARCHIVE",
   },
   particleColors: ["#f97316", "#dc2626", "#fbbf24", "#38bdf8"],
-  gateOptions: {
+  spoilerLabels: {
     4: "FULL 1978 CASE RECORD",
-    3: "CLIMAX & VANISHING",
+    3: "LAMPKIN LANE CONFRONTATION",
     2: "HADDONFIELD STALKING",
     1: "1963 ORIGIN & ESCAPE",
   },
@@ -222,6 +222,22 @@ window.LORE_SHOWS["halloween-1978"] = {
       intelValue: "1963 Murder Site & 1978 Observation Post",
       appearances: ["Halloween (1978)"],
       connections: ["judith-myers-1963", "michael-myers-1978", "laurie-strode-1978", "sam-loomis-1978"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Key delivery",
+          value: "Laurie's father asks her to leave a key at the house, putting her on the porch where Michael can observe her.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Town memory",
+          value: "The abandoned house remains a local landmark because of what happened there in 1963.",
+          accent: "gold",
+          minSeason: 1,
+        },
+      ],
     },
     {
       id: "smiths-grove-1978",
@@ -246,6 +262,22 @@ window.LORE_SHOWS["halloween-1978"] = {
       intelValue: "October 30, 1978 // 20:30 Hours",
       appearances: ["Halloween (1978)"],
       connections: ["michael-myers-1978", "sam-loomis-1978", "haddonfield-oct31-1978"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Loomis's assignment",
+          value: "Loomis has observed Michael during his years of custody and treats him as a continuing threat.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Transport failure",
+          value: "Michael leaves custody before Loomis can complete the planned transfer.",
+          accent: "gold",
+          minSeason: 1,
+        },
+      ],
     },
     {
       id: "judith-myers-1963",
@@ -317,6 +349,22 @@ window.LORE_SHOWS["halloween-1978"] = {
       intelValue: "First Witness to The Shape Across the Street",
       appearances: ["Halloween (1978)"],
       connections: ["laurie-strode-1978", "haddonfield-oct31-1978"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "At the Doyle house",
+          value: "Tommy is Laurie's babysitting charge on Halloween night.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "A witness at the window",
+          value: "He notices the masked figure outside while the adults around him dismiss his fears.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "haddonfield-oct31-1978",
@@ -378,8 +426,26 @@ window.LORE_SHOWS["halloween-1978"] = {
       accent: "gold",
       timelineDate: "OCTOBER 31, 1978 // BABYSITTING",
       chronologyOrder: 9,
+      intelLabel: "BABYSITTING ASSIGNMENT",
+      intelValue: "Watches Lindsey Wallace across the street from Laurie.",
       summary: "Laurie's friend and fellow babysitter makes plans of her own for Halloween night.",
       connections: ["laurie-strode-1978", "leigh-brackett"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Nearby houses",
+          value: "Annie's assignment at the Wallace house puts her across the street from Laurie.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Changing plans",
+          value: "She asks Laurie to look after Lindsey so she can leave to pick up Paul.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "lynda-van-der-klok",
@@ -394,8 +460,26 @@ window.LORE_SHOWS["halloween-1978"] = {
       accent: "gold",
       timelineDate: "OCTOBER 31, 1978 // HALLOWEEN NIGHT",
       chronologyOrder: 10,
+      intelLabel: "SOCIAL CIRCLE",
+      intelValue: "Carves out a private evening with Bob while her friends babysit.",
       summary: "Lynda spends Halloween with her boyfriend Bob and checks in with her friends.",
       connections: ["annie-brackett", "laurie-strode-1978"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Friends on Lampkin Lane",
+          value: "Lynda knows both Laurie and Annie from school.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "House access",
+          value: "She and Bob arrive at the Wallace house after learning they can have time alone there.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "leigh-brackett",
@@ -410,8 +494,26 @@ window.LORE_SHOWS["halloween-1978"] = {
       accent: "gold",
       timelineDate: "OCTOBER 31, 1978 // POLICE RESPONSE",
       chronologyOrder: 11,
+      intelLabel: "JURISDICTION",
+      intelValue: "The Haddonfield sheriff checks reports of trouble on Halloween night.",
       summary: "Haddonfield's sheriff listens to Loomis's warning and tries to determine whether the escaped patient is in town.",
       connections: ["annie-brackett", "sam-loomis-1978"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Authority on Halloween night",
+          value: "Brackett is responsible for public safety in Haddonfield, including the busy night of trick-or-treating.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "A joint search",
+          value: "He works with Loomis to investigate the warning that Michael has returned.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
   ],
   credits: {
@@ -423,8 +525,13 @@ window.LORE_SHOWS["halloween-1978"] = {
       { personId: "john-carpenter", role: "Director" },
     ],
     writers: [
-      { personId: "john-carpenter", role: "Screenwriter" },
-      { personId: "debra-hill", role: "Screenwriter" },
+      { personId: "john-carpenter", role: "Co-writer" },
+      { personId: "debra-hill", role: "Co-writer" },
+    ],
+    crew: [
+      { personId: "dean-cundey", role: "Director of Photography" },
+      { personId: "john-carpenter", role: "Composer" },
+      { personId: "debra-hill", role: "Producer" },
     ],
     cast: [
       { personId: "jamie-lee-curtis", role: "Laurie Strode", dossierId: "laurie-strode-1978" },

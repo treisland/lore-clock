@@ -2,6 +2,24 @@ window.LORE_SHOWS = window.LORE_SHOWS || {};
 
 window.LORE_SHOWS.silo = {
   id: "silo",
+  dossierFilterGroups: {
+    "SILO 18": [
+      "juliette-nichols",
+      "bernard-holland",
+      "robert-sims",
+      "lukas-kyle",
+      "martha-walker",
+      "shirley-campbell",
+      "billings-paul",
+      "the-pact-and-order",
+      "relics-and-hard-drive-18"
+    ],
+    "OUTSIDE & OTHER SILOS": [
+      "solo-jimmy-conroy",
+      "silo-17-and-the-algorithm",
+      "the-safeguard-and-the-outside"
+    ]
+  },
   medium: "tv",
   title: "SILO",
   titleLeft: "SI",
@@ -62,7 +80,7 @@ window.LORE_SHOWS.silo = {
       status: "ON DUTY",
       accent: "emerald",
       minSeason: 1,
-      timelineDate: "THE GENERATOR",
+      timelineDate: "S1 // GENERATOR CRISIS",
       chronologyOrder: 1,
       summary: "Juliette maintains the machinery that keeps the Silo running.",
       briefing: "When George Wilkins dies, she looks for answers beyond the official account and draws the attention of Sheriff Becker.",
@@ -81,7 +99,7 @@ window.LORE_SHOWS.silo = {
         {
           label: "CLEANING",
           title: "WALKING OVER THE HILL",
-          value: "Refused to clean the sensor, survived the dome illusion, and reached Silo 17.",
+          value: "Rejected the image in her visor and walked beyond the hill outside Silo 18.",
           accent: "gold",
           minSeason: 1,
         },
@@ -114,7 +132,7 @@ window.LORE_SHOWS.silo = {
       status: "ON DUTY",
       accent: "crimson",
       minSeason: 1,
-      timelineDate: "HEAD OF IT",
+      timelineDate: "S1 // INVESTIGATION OF THE SHERIFF",
       chronologyOrder: 2,
       summary: "Bernard oversees the Silo's computer systems.",
       briefing: "He treats control of information as part of his duty to keep the community stable.",
@@ -126,7 +144,7 @@ window.LORE_SHOWS.silo = {
         {
           label: "COVER",
           title: "ACTING MAYOR",
-          value: "Eliminated Mayor Jahns and seized executive authority to contain the Down Deep threat.",
+          value: "Took on the mayor's duties after Jahns died, increasing IT’s influence over the other departments.",
           accent: "crimson",
           minSeason: 1,
         },
@@ -159,7 +177,7 @@ window.LORE_SHOWS.silo = {
       status: "ON DUTY",
       accent: "crimson",
       minSeason: 1,
-      timelineDate: "JUDICIAL SECURITY",
+      timelineDate: "S1 // JUDICIAL INTERVENTION",
       chronologyOrder: 3,
       summary: "Sims leads enforcement operations for Judicial.",
       briefing: "As an enforcer of the Pact, he has authority to intervene when investigations cross Judicial's boundaries.",
@@ -204,7 +222,7 @@ window.LORE_SHOWS.silo = {
       status: "RESEARCHING",
       accent: "gold",
       minSeason: 1,
-      timelineDate: "CAFETERIA OBSERVATIONS",
+      timelineDate: "S1 // CAFETERIA OBSERVATIONS",
       chronologyOrder: 4,
       summary: "Lukas studies the moving lights visible on the cafeteria screen.",
       briefing: "He collects observations about the sky even though he has little information to explain what he sees.",
@@ -230,7 +248,7 @@ window.LORE_SHOWS.silo = {
         {
           label: "SILENCE",
           title: "THE TUNNEL WARNING",
-          value: "Spoke with the Algorithm at the subterranean door and returned shaken to his core.",
+          value: "Returned shaken after speaking with the unseen voice beyond the subterranean door.",
           accent: "crimson",
           minSeason: 2,
         },
@@ -251,8 +269,8 @@ window.LORE_SHOWS.silo = {
       minSeason: 1,
       timelineDate: "LEVEL 144 WORKSHOP",
       chronologyOrder: 5,
-      summary: "Agoraphobic electrical genius who mentored Juliette in Mechanical and engineered the heat-tape swap that saved her life outside.",
-      briefing: "After decades confined to her workshop, Walker stepped out onto the landings to rally Supply and Mechanical. Even under IT interrogation, she outmaneuvered Bernard's surveillance by feeding him false intelligence to protect the rebellion.",
+      summary: "Walker repairs electronics in Mechanical and mentors Juliette from her workshop in the Deep.",
+      briefing: "She keeps apart from most of Silo 18, but Juliette can come to her for technical expertise and advice.",
       intelLabel: "SIGNATURE FEAT",
       intelValue: "Supply Heat-Tape Suit Seal",
       appearances: ["Season 1", "Season 2", "Season 3"],
@@ -334,17 +352,17 @@ window.LORE_SHOWS.silo = {
       type: "resident",
       categoryLabel: "RESIDENT DOSSIER // MECHANICAL",
       title: "SHIRLEY CAMPBELL",
-      subtitle: "Engineer // Down Deep Resistance Leader",
+      subtitle: "Mechanical engineer",
       era: "SILO 18",
-      status: "REBELLION COMMANDER",
+      status: "MECHANICAL CREW",
       accent: "crimson",
       minSeason: 1,
       timelineDate: "LEVEL 144 – LEVEL 1",
       chronologyOrder: 7,
-      summary: "Fierce Mechanical engineer and Juliette's closest ally who galvanized the Down Deep uprising after Juliette walked over the hill.",
-      briefing: "Refusing to accept Judicial's narrative after Judge Meadows's murder, Shirley and Knox led Mechanical up the stairs through barricades and ambushes, using gunpowder and sheer solidarity to break IT's stranglehold on Silo 18.",
+      summary: "Shirley works alongside Juliette and Knox in Mechanical, where maintaining the generator requires the crew to trust each other.",
+      briefing: "She questions the way Judicial treats Mechanical and stands up for her fellow workers.",
       intelLabel: "TACTICAL ROLE",
-      intelValue: "Down Deep Frontline Commander",
+      intelValue: "Defends the crew in Mechanical",
       appearances: ["Season 1", "Season 2", "Season 3"],
       connections: ["juliette-nichols", "martha-walker", "billings-paul"],
       lens: [
@@ -379,17 +397,17 @@ window.LORE_SHOWS.silo = {
       type: "resident",
       categoryLabel: "RESIDENT DOSSIER // SHERIFF",
       title: "PAUL BILLINGS",
-      subtitle: "Chief Deputy // Sheriff of Silo 18",
+      subtitle: "Deputy sheriff",
       era: "SILO 18",
-      status: "DEFECTED TO TRUTH",
+      status: "ON DUTY",
       accent: "gold",
       minSeason: 1,
       timelineDate: "JUDICIAL – MECHANICAL",
       chronologyOrder: 8,
-      summary: "Devout Pact scholar appointed Sheriff by Judicial who secretly battled the Syndrome and uncovered the lies of the Founders.",
-      briefing: "Hand-picked by Sims to keep Juliette in line, Billings memorized every clause of the Pact—until a torn page from a Georgia picture book shattered his faith in IT. Siding with Mechanical, he broadcast the truth across the Silo.",
+      summary: "Billings works alongside Juliette in the sheriff's department and knows the Pact in detail.",
+      briefing: "Judicial trusts him to follow formal procedure. Working with Juliette brings his reading of those rules into conflict with the demands of an investigation.",
       intelLabel: "DEFINING TRAIT",
-      intelValue: "Pact Legalist Turned Whistleblower",
+      intelValue: "Knowledge of the Pact",
       appearances: ["Season 1", "Season 2", "Season 3"],
       connections: ["robert-sims", "shirley-campbell", "relics-and-hard-drive-18"],
       lens: [
@@ -423,18 +441,18 @@ window.LORE_SHOWS.silo = {
       iconKey: "book",
       type: "faction",
       categoryLabel: "PROTOCOL DOSSIER // LAW",
-      title: "THE PACT & THE ORDER",
-      subtitle: "Public Constitution vs. Secret Playbook",
+      title: "THE PACT",
+      subtitle: "Public rules of Silo 18",
       era: "FOUNDING – PRESENT",
       status: "COMPROMISED",
       accent: "gold",
       minSeason: 1,
       timelineDate: "140+ YEARS POST-REBELLION",
       chronologyOrder: 9,
-      summary: "The dual texts governing Silo 18: the public Pact that forbids relics and elevators, and the secret Order used by IT to stage-manage rebellions.",
-      briefing: "Every citizen knows the Pact by heart, yet only the Head of IT and their Shadow may read the Order—a cold manual prescribing how to frame Mechanical, sacrifice a Sheriff, and contain unrest before the Algorithm intervenes.",
-      intelLabel: "HIDDEN CLAUSE",
-      intelValue: "In Case of Failure, Prepare for Safeguard",
+      summary: "The Pact governs life in Silo 18 and limits which objects and knowledge residents can keep.",
+      briefing: "Residents invoke the Pact in disputes over authority, contraband and punishment. Judicial and the sheriff enforce its restrictions.",
+      intelLabel: "PUBLIC RULE",
+      intelValue: "Relics from before the rebellion are prohibited",
       appearances: ["Season 1", "Season 2", "Season 3"],
       connections: ["bernard-holland", "robert-sims", "silo-17-and-the-algorithm"],
       lens: [
@@ -597,9 +615,16 @@ window.LORE_SHOWS.silo = {
       ],
     },
   ],
+  // Season overviews, official trailers and key art: https://www.apple.com/tv-pr/originals/silo/
   seasons: [
     {
       season: 1,
+      overview: {
+        synopsis: "A death in Mechanical leads engineer Juliette Nichols to question what the people who run her underground home are willing to reveal.",
+        minSeason: 1,
+        trailer: "https://www.youtube.com/watch?v=8ZYhuvIv1pA",
+        trailerMinSeason: 1,
+      },
       title: "Season 1",
       episodes: [
         {
@@ -676,6 +701,14 @@ window.LORE_SHOWS.silo = {
     },
     {
       season: 2,
+      overview: {
+        synopsis: "Juliette takes shelter in a place abandoned after a war. Back home, the people of Mechanical question the official account of her departure.",
+        minSeason: 1,
+        trailer: "https://www.youtube.com/watch?v=CLJDR-vFUdY",
+        trailerMinSeason: 1,
+        coverImage: "images/silo/season-2-key-art.jpg",
+        coverMinSeason: 1,
+      },
       title: "Season 2",
       episodes: [
         {
@@ -752,6 +785,14 @@ window.LORE_SHOWS.silo = {
     },
     {
       season: 3,
+      overview: {
+        synopsis: "The Silo faces the consequences of rebellion. In an earlier era, a journalist and a congressman follow a conspiracy that helps explain how the underground settlements began.",
+        minSeason: 2,
+        trailer: "https://www.youtube.com/watch?v=BLBvbMtjyAQ",
+        trailerMinSeason: 2,
+        coverImage: "images/silo/season-3-key-art.jpg",
+        coverMinSeason: 2,
+      },
       title: "Season 3",
       episodes: [
         {

@@ -1766,6 +1766,7 @@ window.LORE_SHOWS.invincible = {
   "seasons": [
     {
       "season": 1,
+      overview: {"synopsis":"Mark Grayson starts superhero training under his father and finds that rescues rarely fit around school and family."},
       "title": "SEASON 1",
       "year": "2021",
       "episodes": [
@@ -1872,6 +1873,7 @@ window.LORE_SHOWS.invincible = {
     },
     {
       "season": 2,
+      overview: {"synopsis":"New responsibilities on Earth collide with a stranger’s project spanning alternate realities."},
       "title": "SEASON 2",
       "year": "2023–2024",
       "episodes": [
@@ -1968,6 +1970,7 @@ window.LORE_SHOWS.invincible = {
     },
     {
       "season": 3,
+      overview: {"synopsis":"Intensified training and a new threat test how far Mark is willing to follow Cecil’s orders."},
       "title": "SEASON 3",
       "year": "2025",
       "episodes": [
@@ -2062,6 +2065,7 @@ window.LORE_SHOWS.invincible = {
     },
     {
       "season": 4,
+      overview: {"synopsis":"Mark considers how to use his strength while people he cares about deal with the fallout of recent attacks."},
       "title": "SEASON 4",
       "year": "2026",
       "episodes": [

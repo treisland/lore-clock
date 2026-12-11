@@ -699,6 +699,7 @@ window.LORE_SHOWS.evil = {
   seasons: [
     {
       "season": 1,
+      overview: {"synopsis":"A forensic psychologist, a priest-in-training, and a technician investigate claims of possession and miracles."},
       "title": "Season 1",
       "episodes": [
         {
@@ -855,6 +856,7 @@ window.LORE_SHOWS.evil = {
     },
     {
       "season": 2,
+      overview: {"synopsis":"Assessing Leland forces the team to apply its usual methods to someone it already knows."},
       "title": "Season 2",
       "episodes": [
         {
@@ -1006,6 +1008,7 @@ window.LORE_SHOWS.evil = {
     },
     {
       "season": 3,
+      overview: {"synopsis":"An experiment to measure the soul gives the team a case with no obvious line between faith and evidence."},
       "title": "Season 3",
       "episodes": [
         {
@@ -1123,6 +1126,7 @@ window.LORE_SHOWS.evil = {
     },
     {
       "season": 4,
+      overview: {"synopsis":"A particle accelerator becomes the focus of an investigation while pressure mounts on the team’s families."},
       "title": "Season 4",
       "episodes": [
         {

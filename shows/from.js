@@ -483,17 +483,22 @@ window.LORE_SHOWS.from = {
       title: "THE BOY IN WHITE",
       subtitle: "Spectral Guide in All-White Attire",
       era: "THE FOREST",
-      status: "OBSERVING / AGING",
+      status: "DAYLIGHT APPARITION",
       accent: "gold",
       minSeason: 1,
       timelineDate: "1978 – PRESENT",
       chronologyOrder: 4,
-      summary: "A mysterious boy in clean white clothes who appears in daylight to guide select residents toward Farway Trees—and pushed Tabitha out of the Lighthouse.",
-      briefing: "Though seemingly benevolent compared to the Forest's other entities, his cryptic warnings ('It's the only way') and gradual aging suggest the rules of Township itself are changing.",
+      summary: "A mysterious boy in clean white clothes appears to select residents, sometimes offering guidance without explaining where he came from.",
+      briefing: "His appearance in daylight distinguishes him from the nocturnal creatures. The people who encounter him have to decide whether to follow his signals.",
       intelLabel: "KEY INTERACTIONS",
-      intelValue: "Victor, Ethan, Sara & Tabitha",
+      intelValue: "Victor, Ethan & Sara",
       appearances: ["Season 1", "Season 2", "Season 3", "Season 4"],
       connections: ["victor-kavanaugh", "tabitha-matthews", "farway-trees", "sara-myers"],
+      relationships: [
+        { dossierId: "victor-kavanaugh", label: "Daylight sightings", minSeason: 1 },
+        { dossierId: "tabitha-matthews", label: "Lighthouse encounter", minSeason: 2 },
+        { dossierId: "sara-myers", label: "Guidance in the woods", minSeason: 1 },
+      ],
       lens: [
         {
           label: "GUIDANCE",
@@ -1577,6 +1582,7 @@ window.LORE_SHOWS.from = {
   seasons: [
     {
       "season": 1,
+      overview: {"synopsis":"The Matthews family is stranded in a town that offers shelter before dark but no apparent way out."},
       "title": "Season 1",
       "episodes": [
         {
@@ -1712,6 +1718,7 @@ window.LORE_SHOWS.from = {
     },
     {
       "season": 2,
+      overview: {"synopsis":"A busload of newcomers puts pressure on the settlement as a search for answers leads below ground."},
       "title": "Season 2",
       "episodes": [
         {
@@ -1841,6 +1848,7 @@ window.LORE_SHOWS.from = {
     },
     {
       "season": 3,
+      overview: {"synopsis":"Winter brings shortages as Boyd tries to hold the settlement together and the creatures change tactics."},
       "title": "Season 3",
       "episodes": [
         {
@@ -1968,6 +1976,7 @@ window.LORE_SHOWS.from = {
     },
     {
       "season": 4,
+      overview: {"synopsis":"An unexpected arrival puts new pressure on the people searching for a way out."},
       "title": "Season 4",
       "episodes": [
         {

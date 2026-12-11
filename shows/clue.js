@@ -23,7 +23,7 @@ window.LORE_SHOWS["clue"] = {
   phaseLabels: {archive: "CASE ARCHIVE OPEN", default: "CASE ARCHIVE OPEN"},
   particleColors: ["#dca7bc", "#b43e65", "#fbbf24"],
   categories: [{id: "all", label: "ALL DOSSIERS"}, {id: "character", label: "CHARACTERS"}, {id: "case", label: "PLACES & CASE FILES"}, {id: "evidence", label: "EVIDENCE"}],
-  gateOptions: {1: "DINNER INVITATION", 2: "THE SEARCH", 3: "THE RECONSTRUCTION", 4: "ALL THREE ENDINGS"},
+  spoilerLabels: {1: "DINNER INVITATION", 2: "THE SEARCH", 3: "THE RECONSTRUCTION", 4: "ALL THREE ENDINGS"},
   icons: {
     badge: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="32,8 38,22 54,24 42,34 45,50 32,42 19,50 22,34 10,24 26,22" stroke-linejoin="round"/></svg>`,
     vault: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="12" y="12" width="40" height="40" rx="4"/><circle cx="32" cy="32" r="11"/></svg>`,
@@ -93,6 +93,22 @@ window.LORE_SHOWS["clue"] = {
       connections: ["wadsworth", "hill-house", "the-secret-passages"],
       image: "images/clue/yvette.jpg",
       imagePos: "center 12%",
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Household access",
+          value: "Yvette moves between guest areas and service rooms as part of her role at dinner.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Hospitality routine",
+          value: "Early duties put her in a position to observe who arrives and where they gather.",
+          accent: "gold",
+          minSeason: 1,
+        },
+      ],
     },
     {
       id: "miss-scarlet",
@@ -202,6 +218,22 @@ window.LORE_SHOWS["clue"] = {
       connections: ["mr-boddy", "yvette"],
       image: "images/clue/mrs-white.jpg",
       imagePos: "center 12%",
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Alias rule",
+          value: "Like the other guests, she is introduced under a name supplied for the evening.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Past scrutiny",
+          value: "Questions about her late husbands make her wary of how the other guests interpret her answers.",
+          accent: "gold",
+          minSeason: 1,
+        },
+      ],
     },
     {
       id: "professor-plum",
@@ -223,6 +255,22 @@ window.LORE_SHOWS["clue"] = {
       connections: ["miss-scarlet", "mr-boddy"],
       image: "images/clue/professor-plum.jpg",
       imagePos: "center 12%",
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Shared arrival",
+          value: "Plum gives Miss Scarlet a ride when her car breaks down.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "A common arrangement",
+          value: "At the mansion he learns that he and the others are dealing with the same invitation and constraints.",
+          accent: "gold",
+          minSeason: 1,
+        },
+      ],
     },
     {
       id: "colonel-mustard",
@@ -244,6 +292,22 @@ window.LORE_SHOWS["clue"] = {
       connections: ["mr-boddy", "wadsworth"],
       image: "images/clue/colonel-mustard.jpg",
       imagePos: "center 12%",
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Group behavior",
+          value: "Mustard tries to organize people who have no reason to trust one another.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Search logistics",
+          value: "Splitting up means his orders cannot keep everyone in sight at once.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "mr-green",
@@ -349,6 +413,22 @@ window.LORE_SHOWS["clue"] = {
       intelValue: "Works in the kitchen while the guests arrive and sit down to dinner.",
       appearances: ["Setup"],
       connections: ["mrs-peacock", "hill-house"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Kitchen assignment",
+          value: "The cook prepares dinner in the service wing while the guests assemble.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "A separate workspace",
+          value: "Her role puts her in rooms the guests do not initially watch.",
+          accent: "gold",
+          minSeason: 1,
+        },
+      ],
     },
     {
       id: "the-motorist",
@@ -368,6 +448,22 @@ window.LORE_SHOWS["clue"] = {
       intelValue: "A stranded driver comes to the mansion after dinner asking to use a telephone.",
       appearances: ["Escalation"],
       connections: ["hill-house", "wadsworth"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Reason for calling",
+          value: "The driver comes to the mansion asking to use the telephone.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "An outsider arrives",
+          value: "The visit interrupts the guests while they are trying to account for one another.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "hill-house",
@@ -432,6 +528,22 @@ window.LORE_SHOWS["clue"] = {
       briefing: "The person who opens a package is not necessarily the last person to handle its contents. The guests must account for where each object went after the study.",
       appearances: ["Dinner invitation"],
       connections: ["mr-boddy", "wadsworth", "hill-house"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "A box per guest",
+          value: "Boddy hands out separate packages rather than displaying the weapons together.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "A changing inventory",
+          value: "The original recipient of a weapon may not be the last person who handles it.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "the-secret-passages",
@@ -452,6 +564,22 @@ window.LORE_SHOWS["clue"] = {
       briefing: "The passages undermine claims about who could reach a room unseen. Any reconstruction of the evening must account for both routes.",
       appearances: ["The search"],
       connections: ["hill-house", "yvette", "the-cook"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Unseen transit",
+          value: "A concealed route makes a hallway sighting an unreliable way to track movement.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Testing the floor plan",
+          value: "The rooms and their connections matter as much as the order in which incidents are reported.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "the-reenactment",
@@ -472,6 +600,22 @@ window.LORE_SHOWS["clue"] = {
       briefing: "The tour puts the incidents in sequence before the guests hear competing explanations for who was responsible.",
       appearances: ["The reconstruction"],
       connections: ["wadsworth", "hill-house", "the-secret-passages"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Route reconstruction",
+          value: "Wadsworth retraces a series of movements through the house.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "A theory under test",
+          value: "His account ties opportunities to who could enter or leave rooms unnoticed.",
+          accent: "gold",
+          minSeason: 3,
+        },
+      ],
     },
     {
       id: "the-three-accounts",
@@ -522,11 +666,15 @@ window.LORE_SHOWS["clue"] = {
     creators: [
     ],
     directors: [
-      { personId: "jonathan-lynn" },
+      { personId: "jonathan-lynn", role: "Director" },
     ],
     writers: [
-      { personId: "jonathan-lynn" },
-      { personId: "john-landis" },
+      { personId: "jonathan-lynn", role: "Screenplay and story" },
+      { personId: "john-landis", role: "Story" },
+    ],
+    crew: [
+      { personId: "victor-j-kemper", role: "Director of Photography" },
+      { personId: "john-landis", role: "Executive Producer" },
     ],
     cast: [
       { personId: "tim-curry", character: "Wadsworth", dossierId: "wadsworth" },

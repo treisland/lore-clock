@@ -1688,6 +1688,7 @@ window.LORE_SHOWS["house-of-the-dragon"] = {
   "seasons": [
     {
       "season": 1,
+      overview: {"synopsis":"A succession decision puts competing loyalties in House Targaryen under public pressure."},
       "title": "SEASON 1",
       "year": "2022",
       "episodes": [
@@ -1805,6 +1806,7 @@ window.LORE_SHOWS["house-of-the-dragon"] = {
     },
     {
       "season": 2,
+      overview: {"synopsis":"Rival factions look for ways to answer their losses while potential allies weigh the cost of taking part."},
       "title": "SEASON 2",
       "year": "2024",
       "episodes": [
@@ -1900,6 +1902,7 @@ window.LORE_SHOWS["house-of-the-dragon"] = {
     },
     {
       "season": 3,
+      overview: {"synopsis":"The struggle for the capital and the sea lanes puts pressure on the alliances supporting rival claims."},
       "title": "SEASON 3",
       "year": "2026",
       "episodes": [

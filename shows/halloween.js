@@ -37,10 +37,10 @@ window.LORE_SHOWS.halloween = {
     default: "FRANCHISE ARCHIVE",
   },
   particleColors: ["#f97316", "#dc2626", "#fbbf24", "#38bdf8"],
-  gateOptions: {
-    4: "ALL TIMELINES (1978–2022)",
-    3: "THRU H20 & REBOOT (1978–2009)",
-    2: "CLASSIC & THORN ERA (1978–1995)",
+  spoilerLabels: {
+    4: "ALL TIMELINES INCLUDING THE 2018 TRILOGY",
+    3: "THROUGH H20 & REBOOT",
+    2: "HALLOWEEN II, THORN & ANTHOLOGY",
     1: "1978 ORIGINAL ONLY",
   },
   branches: [
@@ -322,13 +322,29 @@ window.LORE_SHOWS.halloween = {
       timelineDate: "1963 – 2018",
       chronologyOrder: 6,
       summary:
-        "Maximum-security psychiatric institution in Warren County, Illinois where Michael Myers was confined for decades under the supervision of Dr. Sam Loomis and later Dr. Ranbir Sartain.",
+        "A psychiatric institution in Warren County, Illinois, where Dr. Sam Loomis observes Michael Myers in custody before his escape in 1978.",
       briefing:
         "Every major outbreak begins along its perimeter roads: the 1978 rainy-night escape, the 1988 ambulance transfer ambush, the 1995 Cult of Thorn underground ward, and the 2018 prisoner bus crash engineered by Sartain.",
       intelLabel: "SECURITY RECORD",
       intelValue: "Multiple Catastrophic Containment Failures",
       appearances: ["Halloween (1978)", "Halloween 4", "Halloween 6", "Halloween (2018)", "Reboot"],
       connections: ["michael-myers", "sam-loomis", "cult-of-thorn", "halloween-1978"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Institutional custody",
+          value: "Loomis spends years trying to understand Michael while he is held at the facility.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Later psychiatric care",
+          value: "Decades later, Ranbir Sartain studies Michael at Smith's Grove.",
+          accent: "gold",
+          minSeason: 4,
+        },
+      ],
     },
     {
       id: "haddonfield-memorial",
@@ -354,6 +370,22 @@ window.LORE_SHOWS.halloween = {
       intelValue: "Establishes Strode-Myers Sibling Link (Erased in Blumhouse)",
       appearances: ["Halloween II (1981)"],
       connections: ["halloween-1978", "laurie-strode", "sam-loomis", "jamie-lloyd", "keri-tate-h20"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "An immediate sequel",
+          value: "Laurie's transfer there follows the attack at the Doyle residence on the same night.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Hospital vulnerability",
+          value: "Patient rooms and service corridors give the pursuing Shape routes beyond the public entrance.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "silver-shamrock",
@@ -427,6 +459,22 @@ window.LORE_SHOWS.halloween = {
       intelValue: "Target of the Thorn Sacrifice Cycle",
       appearances: ["Halloween 4", "Halloween 5", "Halloween 6"],
       connections: ["laurie-strode", "michael-myers", "sam-loomis", "cult-of-thorn", "tommy-doyle"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "The Carruthers household",
+          value: "Jamie lives with her foster family when Michael returns to town.",
+          accent: "emerald",
+          minSeason: 2,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Loomis intervenes",
+          value: "Loomis understands why the return puts Jamie in danger and tries to reach her first.",
+          accent: "gold",
+          minSeason: 2,
+        },
+      ],
     },
     {
       id: "cult-of-thorn",
@@ -498,6 +546,22 @@ window.LORE_SHOWS.halloween = {
       intelValue: "Laurie's babysitting charge",
       appearances: ["Halloween (1978)", "Halloween 6", "Halloween Kills"],
       connections: ["halloween-1978", "laurie-strode", "cult-of-thorn", "frank-hawkins"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Babysitting night",
+          value: "Laurie is responsible for Tommy while Annie watches a child across the street.",
+          accent: "emerald",
+          minSeason: 1,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "The town mobilizes",
+          value: "As an adult in the later continuity, Tommy helps organize residents who want to confront Michael.",
+          accent: "gold",
+          minSeason: 4,
+        },
+      ],
     },
     {
       id: "keri-tate-h20",
@@ -571,6 +635,22 @@ window.LORE_SHOWS.halloween = {
       intelValue: "Final Chapter of the H20 Continuity",
       appearances: ["Halloween: Resurrection (2002)"],
       connections: ["keri-tate-h20", "myers-house", "laurie-strode", "michael-myers"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Webcast setup",
+          value: "The organizers place cameras in the house so a remote audience can watch the participants.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Old rooms, new purpose",
+          value: "A staged attraction puts people into the same house that Michael knows intimately.",
+          accent: "gold",
+          minSeason: 3,
+        },
+      ],
     },
     {
       id: "reboot-haddonfield",
@@ -596,6 +676,22 @@ window.LORE_SHOWS.halloween = {
       intelValue: "Complete Reset Independent of 1978–2002",
       appearances: ["Halloween (2007)", "Halloween II (2009)"],
       connections: ["michael-myers", "laurie-strode", "sam-loomis", "myers-house", "smiths-grove"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Separate childhood",
+          value: "This continuity gives Michael a different family history from the 1978 film's path.",
+          accent: "emerald",
+          minSeason: 3,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "Life in custody",
+          value: "The masks he makes at Smith's Grove become an important part of how he presents himself.",
+          accent: "gold",
+          minSeason: 3,
+        },
+      ],
     },
     {
       id: "karen-nelson",
@@ -621,6 +717,22 @@ window.LORE_SHOWS.halloween = {
       intelValue: "Executed the 2018 Basement Trap & 2018 Decoy",
       appearances: ["Halloween (2018)", "Halloween Kills"],
       connections: ["laurie-strode", "allyson-nelson", "myers-house", "halloween-1978"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Early training",
+          value: "Karen grows up learning drills that Laurie considers necessary for survival.",
+          accent: "emerald",
+          minSeason: 4,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "An uneasy reunion",
+          value: "The events of the 2018 transfer bring her own household into contact with Laurie's preparations.",
+          accent: "gold",
+          minSeason: 4,
+        },
+      ],
     },
     {
       id: "allyson-nelson",
@@ -694,6 +806,22 @@ window.LORE_SHOWS.halloween = {
       intelValue: "Prevented Myers's 1978 Execution",
       appearances: ["Halloween (2018)", "Halloween Kills", "Halloween Ends"],
       connections: ["halloween-1978", "laurie-strode", "tommy-doyle", "michael-myers"],
+      lens: [
+        {
+          label: "FIELD INTEL",
+          title: "Prior knowledge",
+          value: "His memories of the 1978 response change how he understands the later attacks.",
+          accent: "emerald",
+          minSeason: 4,
+        },
+        {
+          label: "FIELD INTEL",
+          title: "A second response",
+          value: "Decades later he again answers calls during a dangerous Halloween night.",
+          accent: "gold",
+          minSeason: 4,
+        },
+      ],
     },
     {
       id: "corey-cunningham",
@@ -748,11 +876,12 @@ window.LORE_SHOWS.halloween = {
     {
       branch: "thorn",
       title: "THORN TIMELINE (1978–1995)",
+      summary: "Start with Halloween (1978), then follow Halloween II (1981) and the Jamie Lloyd films. The theatrical and producer’s cuts of The Curse of Michael Myers are alternate versions of the same final entry.",
       films: [
         {
           number: 1,
           position: 1,
-          minSeason: 2,
+          minSeason: 1,
           title: "Halloween",
           year: 1978,
           runtime: "91 min",
@@ -771,7 +900,7 @@ window.LORE_SHOWS.halloween = {
           runtime: "92 min",
           image: "images/halloween/films/halloween-2-1981.jpg",
           summary:
-            "On the same Halloween night, Myers pursues a wounded Laurie Strode to Haddonfield Memorial Hospital as Dr. Loomis uncovers a hidden sibling bloodline.",
+            "On the same Halloween night, an injured Laurie is taken to Haddonfield Memorial Hospital while Dr. Loomis continues searching for Michael.",
           dossiers: ["haddonfield-memorial", "laurie-strode", "sam-loomis", "michael-myers"],
         },
         {
@@ -795,7 +924,7 @@ window.LORE_SHOWS.halloween = {
           runtime: "96 min",
           image: "images/halloween/films/halloween-5-1989.jpg",
           summary:
-            "A psychic link binds mute survivor Jamie Lloyd to her uncle as the mysterious Man in Black shadows Haddonfield and breaks Myers out of jail.",
+            "Jamie Lloyd struggles with the aftermath of the previous Halloween while Dr. Loomis searches for Michael and a stranger enters Haddonfield.",
           dossiers: ["jamie-lloyd", "cult-of-thorn", "myers-house", "sam-loomis"],
         },
         {
@@ -807,7 +936,7 @@ window.LORE_SHOWS.halloween = {
           runtime: "87 min",
           image: "images/halloween/films/halloween-6-1995.jpg",
           summary:
-            "Six years after Jamie's abduction, adult Tommy Doyle and Dr. Loomis confront the Cult of Thorn beneath Smith's Grove to save Jamie's newborn son.",
+            "Tommy Doyle investigates Michael Myers's history while Dr. Loomis is drawn back into the case.",
           dossiers: ["cult-of-thorn", "tommy-doyle", "jamie-lloyd", "smiths-grove", "sam-loomis"],
         },
       ],
@@ -815,6 +944,7 @@ window.LORE_SHOWS.halloween = {
     {
       branch: "anthology",
       title: "ANTHOLOGY BRANCH (1982)",
+      summary: "Start here for the separate Santa Mira story. No earlier Michael Myers films are required.",
       films: [
         {
           number: 3,
@@ -826,7 +956,7 @@ window.LORE_SHOWS.halloween = {
           linkedItemId: "halloween-3-1982",
           image: "images/halloween/films/halloween-3-1982.jpg",
           summary:
-            "In a standalone world where the 1978 film exists only as a broadcast movie, Dr. Dan Challis uncovers Silver Shamrock's Stonehenge mask-sacrifice plot in Santa Mira.",
+            "Dr. Dan Challis and Ellie Grimbridge trace a suspicious death and a Halloween mask to Santa Mira.",
           dossiers: ["silver-shamrock"],
         },
       ],
@@ -834,10 +964,12 @@ window.LORE_SHOWS.halloween = {
     {
       branch: "h20",
       title: "H20 TIMELINE (1978–2002)",
+      summary: "Begin with Halloween (1978) and Halloween II (1981), then continue through H20 and Resurrection. The Jamie Lloyd and Thorn entries belong to a different branch.",
       films: [
         {
           number: 14,
           position: 1,
+          minSeason: 1,
           title: "Halloween",
           year: 1978,
           runtime: "91 min",
@@ -849,6 +981,7 @@ window.LORE_SHOWS.halloween = {
         {
           number: 15,
           position: 2,
+          minSeason: 2,
           title: "Halloween II",
           year: 1981,
           runtime: "92 min",
@@ -859,25 +992,25 @@ window.LORE_SHOWS.halloween = {
         {
           number: 7,
           position: 3,
-          minSeason: 2,
+          minSeason: 3,
           title: "Halloween H20: 20 Years Later",
           year: 1998,
           runtime: "86 min",
           image: "images/halloween/films/halloween-h20-1998.jpg",
           summary:
-            "Bypassing the Thorn era, Laurie Strode lives under the alias Keri Tate at a California boarding school until Michael Myers tracks her down twenty years after 1978.",
+            "Twenty years after the original Halloween night, a California boarding school becomes the focus of Laurie Strode's efforts to keep her family safe.",
           dossiers: ["keri-tate-h20", "laurie-strode", "michael-myers", "haddonfield-memorial"],
         },
         {
           number: 8,
           position: 4,
-          minSeason: 2,
+          minSeason: 3,
           title: "Halloween: Resurrection",
           year: 2002,
           runtime: "94 min",
           image: "images/halloween/films/halloween-resurrection-2002.jpg",
           summary:
-            "After eliminating Laurie at Grace Andersen Sanitarium, Myers returns to 45 Lampkin Lane during a live-streamed Dangertainment reality broadcast.",
+            "A live webcast sends a group of college students into the abandoned Myers house on Halloween night.",
           dossiers: ["dangertainment-house", "myers-house", "michael-myers", "laurie-strode"],
         },
       ],
@@ -885,11 +1018,12 @@ window.LORE_SHOWS.halloween = {
     {
       branch: "reboot",
       title: "REBOOT TIMELINE (2007–2009)",
+      summary: "Begin with the 2007 reimagining and continue to its 2009 sequel. Earlier films are not prerequisites.",
       films: [
         {
           number: 9,
           position: 1,
-          minSeason: 2,
+          minSeason: 3,
           title: "Halloween",
           year: 2007,
           runtime: "109 min",
@@ -901,13 +1035,13 @@ window.LORE_SHOWS.halloween = {
         {
           number: 10,
           position: 2,
-          minSeason: 2,
+          minSeason: 3,
           title: "Halloween II",
           year: 2009,
           runtime: "105 min",
           image: "images/halloween/films/halloween-2-2009.jpg",
           summary:
-            "Haunted by visions of his mother and a white horse, a wandering Michael Myers returns to Haddonfield as Laurie Strode spirals under severe post-traumatic stress.",
+            "Laurie struggles with the trauma of the first attack as Michael returns to Haddonfield.",
           dossiers: ["reboot-haddonfield", "michael-myers", "laurie-strode", "sam-loomis"],
         },
       ],
@@ -915,10 +1049,12 @@ window.LORE_SHOWS.halloween = {
     {
       branch: "blumhouse",
       title: "BLUMHOUSE TIMELINE (1978–2022)",
+      summary: "Watch Halloween (1978), then the 2018 film, Kills, and Ends. Halloween II (1981) and the other sequel paths are separate.",
       films: [
         {
           number: 16,
           position: 1,
+          minSeason: 1,
           title: "Halloween",
           year: 1978,
           runtime: "91 min",
@@ -930,38 +1066,38 @@ window.LORE_SHOWS.halloween = {
         {
           number: 11,
           position: 2,
-          minSeason: 2,
+          minSeason: 4,
           title: "Halloween",
           year: 2018,
           linkedItemId: "halloween-2018",
           runtime: "106 min",
           image: "images/halloween/films/halloween-2018.jpg",
           summary:
-            "Erasing all prior sequels after 1978, Myers escapes a prisoner bus crash forty years later and collides with Laurie Strode, Karen, and Allyson at Laurie's fortified compound.",
+            "Forty years after the original attack, a prison transfer puts Laurie on alert while Karen and Allyson try to get on with their lives.",
           dossiers: ["halloween-1978", "laurie-strode", "karen-nelson", "allyson-nelson", "frank-hawkins"],
         },
         {
           number: 12,
           position: 3,
-          minSeason: 2,
+          minSeason: 4,
           title: "Halloween Kills",
           year: 2021,
           runtime: "105 min",
           image: "images/halloween/films/halloween-kills-2021.jpg",
           summary:
-            "Surviving the compound fire, Myers carves through Haddonfield's firefighters and Tommy Doyle's vigilante mob to reach his childhood bedroom window.",
+            "As the Haddonfield attacks continue, a group of townspeople organizes a search for Michael Myers.",
           dossiers: ["michael-myers", "myers-house", "tommy-doyle", "karen-nelson", "frank-hawkins"],
         },
         {
           number: 13,
           position: 4,
-          minSeason: 2,
+          minSeason: 4,
           title: "Halloween Ends",
           year: 2022,
           runtime: "111 min",
           image: "images/halloween/films/halloween-ends-2022.jpg",
           summary:
-            "Four years after the 2018 massacre, outcast Corey Cunningham encounters a weakened Myers in the storm drains before Laurie and Allyson end The Shape forever.",
+            "Four years later, a young man's encounter with Laurie and Allyson draws him into Haddonfield's unresolved history.",
           dossiers: ["corey-cunningham", "allyson-nelson", "laurie-strode", "michael-myers"],
         },
       ],
@@ -990,7 +1126,8 @@ window.LORE_SHOWS.halloween = {
       { personId: "nick-castle", role: "Michael Myers / The Shape", dossierId: "michael-myers" },
       { personId: "judy-greer", role: "Karen Nelson", dossierId: "karen-nelson" },
       { personId: "andi-matichak", role: "Allyson Nelson", dossierId: "allyson-nelson" },
-      { personId: "danielle-harris", role: "Jamie Lloyd / Annie Brackett", dossierId: "jamie-lloyd" },
+      { personId: "danielle-harris", character: "Jamie Lloyd", dossierId: "jamie-lloyd", minSeason: 2 },
+      { personId: "danielle-harris", character: "Annie Brackett (reboot)", minSeason: 3 },
     ],
   },
 };
