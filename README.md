@@ -80,7 +80,7 @@ Set `apiBase` in `lore-config.js` to the trusted backend origin, or leave it emp
 
 Account requests use session cookies. Public archive reads omit them. Sign-in is independent of watchlist, pin, and progress sync.
 
-The account dialog lists the account role and connected sign-in providers. With
+The header shows the account name and role, and the account dialog lists connected sign-in providers. With
 a curator or admin account, open **Account → Open AI Studio** to review recent
 archive jobs. Admins can enqueue new archives. Run the backend worker separately
 with `npm run worker` in the server checkout to process jobs. Studio drafts can

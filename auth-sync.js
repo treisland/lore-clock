@@ -2,8 +2,14 @@
   "use strict";
 
   const labels = { pocketid: "PocketID", discord: "Discord", google: "Google", github: "GitHub" };
+  const roles = { member: "Member", curator: "Curator", admin: "Admin" };
   const button = document.getElementById("lore-account");
+  const nameLabel = button.querySelector("[data-account-name]");
+  const roleLabel = button.querySelector("[data-account-role]");
   const dialog = document.getElementById("lore-account-dialog");
+  const title = dialog.querySelector("h2");
+  const providerList = dialog.querySelector("[data-account-providers]");
+  const providerValue = providerList.querySelector("dd");
   const status = dialog.querySelector("[role='status']");
   const actions = dialog.querySelector("[data-account-actions]");
   const base = window.LORE_CONFIG.apiBase;
@@ -115,6 +121,7 @@
 
   async function refresh() {
     actions.replaceChildren();
+    providerList.hidden = true;
     busy(true);
     if (dialog.open) status.textContent = "Checking your account…";
     try {
@@ -122,14 +129,19 @@
       if (res.status === 404) res = await request("/api/auth/get-session");
       if (!res.ok) throw new Error("Account unavailable");
       const { user, role, providers: connected = [] } = await res.json() || {};
-      button.textContent = user ? "Account" : "Sign in";
+      const name = user?.displayName || user?.name || "Account";
+      const roleName = user && Object.hasOwn(roles, role) ? roles[role] : "";
+      nameLabel.textContent = user ? name : "Sign in";
+      roleLabel.textContent = roleName;
+      roleLabel.hidden = !roleName;
+      button.title = user ? [name, roleName].filter(Boolean).join(" · ") : "";
+      button.setAttribute("aria-label", user ? [name, roleName, "Account"].filter(Boolean).join(", ") : "Sign in");
+      title.textContent = user ? "Account" : "Sign in";
       if (user) {
-        const name = user.displayName || user.name || user.email;
         const providers = connected.filter(provider => Object.hasOwn(labels, provider)).map(provider => labels[provider]);
-        const details = [name ? "Signed in as " + name : "Signed in"];
-        if (role) details.push("Role: " + role);
-        if (providers.length) details.push("Connected providers: " + providers.join(", "));
-        status.textContent = details.join(". ") + ".";
+        providerValue.textContent = providers.join(", ");
+        providerList.hidden = providers.length === 0;
+        status.textContent = "";
         if (role === "curator" || role === "admin") action("Open AI Studio", () => openStudio(role));
         action("Sign out", signOut);
       } else if (dialog.open) {

@@ -890,25 +890,100 @@ html[data-theme="marvel-legacy"] {
 .lore-intro-icon-btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; }
 .lore-intro-icon-btn svg { width: 1.15rem; height: 1.15rem; flex: none; pointer-events: none; }
 
-#lore-account[hidden] {
+#lore-account[hidden],
+#lore-account [hidden],
+#lore-account-dialog [hidden] {
   display: none;
+}
+
+#lore-account {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  max-width: 100%;
+}
+
+#lore-account [data-account-name] {
+  max-inline-size: 13ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#lore-account [data-account-role] {
+  padding-inline-start: .45rem;
+  border-inline-start: 1px solid rgb(255 255 255 / 18%);
+  color: var(--accent-primary);
+  font-size: .625rem;
+  text-transform: uppercase;
 }
 
 #lore-account-dialog {
   width: min(24rem, calc(100% - 2rem));
   padding: 1.25rem;
-  border: 1px solid var(--accent-primary);
+  border: 1px solid rgb(255 255 255 / 16%);
   border-radius: .75rem;
   color: #f8fafc;
-  background: var(--bg-void);
+  background: #0d111a;
+  box-shadow: 0 1.25rem 4rem rgb(0 0 0 / 45%);
 }
 
 #lore-account-dialog::backdrop {
   background: rgb(0 0 0 / 75%);
 }
 
+.lore-account-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.lore-account-heading h2 {
+  margin: 0;
+  font-size: 1.125rem;
+  letter-spacing: 0;
+}
+
+.lore-account-heading button {
+  min-width: 2rem;
+  padding: .25rem;
+  font-size: 1.125rem;
+}
+
+#lore-account-dialog [data-account-providers] {
+  margin: 1rem 0 0;
+  padding: .85rem 1rem;
+  border: 1px solid rgb(255 255 255 / 10%);
+  border-radius: .5rem;
+  background: rgb(255 255 255 / 3%);
+}
+
+#lore-account-dialog dt {
+  color: #a4afbf;
+  font-size: .75rem;
+}
+
+#lore-account-dialog dd {
+  margin: .2rem 0 0;
+  font-size: .875rem;
+}
+
+.lore-account-status {
+  margin: 0;
+  color: #c3cbd8;
+  font-size: .875rem;
+}
+
+.lore-account-status:not(:empty) {
+  margin-block-start: .85rem;
+}
+
 #lore-account-dialog [data-account-actions] {
   display: grid;
   gap: .5rem;
-  margin-block: 1rem;
+}
+
+#lore-account-dialog [data-account-actions]:not(:empty) {
+  margin-block-start: 1rem;
 }

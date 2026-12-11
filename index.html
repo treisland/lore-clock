@@ -56,12 +56,21 @@
     </div>
   </dialog>
 
-  <button class="util-btn" type="button" id="lore-account" aria-haspopup="dialog" aria-controls="lore-account-dialog" hidden>Sign in</button>
+  <button class="util-btn" type="button" id="lore-account" aria-haspopup="dialog" aria-controls="lore-account-dialog" hidden>
+    <span data-account-name>Sign in</span>
+    <span data-account-role hidden></span>
+  </button>
   <dialog id="lore-account-dialog" aria-labelledby="lore-account-title">
-    <h2 id="lore-account-title">Lore-Clock account</h2>
-    <p role="status"></p>
+    <header class="lore-account-heading">
+      <h2 id="lore-account-title">Sign in</h2>
+      <form method="dialog"><button class="util-btn" aria-label="Close account dialog">×</button></form>
+    </header>
+    <dl data-account-providers hidden>
+      <dt>Connected sign-in providers</dt>
+      <dd></dd>
+    </dl>
+    <p role="status" class="lore-account-status"></p>
     <div data-account-actions></div>
-    <form method="dialog"><button class="util-btn">Close</button></form>
   </dialog>
   <script src="lore-config.js"></script>
   <script src="shows/people.js"></script>
