@@ -8,6 +8,46 @@
   const actions = dialog.querySelector("[data-account-actions]");
   const base = window.LORE_CONFIG.apiBase;
   let pending = false;
+  let studioAssets;
+
+  function loadStudio() {
+    if (studioAssets) return studioAssets;
+    const style = document.createElement("link");
+    style.rel = "stylesheet";
+    style.crossOrigin = "use-credentials";
+    style.href = base + "/admin/studio.css";
+    const script = document.createElement("script");
+    script.crossOrigin = "use-credentials";
+    script.src = base + "/admin/studio.js";
+    const loaded = element => new Promise((resolve, reject) => {
+      element.onload = resolve;
+      element.onerror = reject;
+      document.head.append(element);
+    });
+    studioAssets = Promise.all([loaded(style), loaded(script)]).then(() => {
+      if (typeof window.LoreStudio?.open !== "function") throw new Error("Studio unavailable");
+    }).catch(error => {
+      style.remove();
+      script.remove();
+      studioAssets = null;
+      throw error;
+    });
+    return studioAssets;
+  }
+
+  async function openStudio(role) {
+    busy(true);
+    try {
+      await loadStudio();
+      if (!dialog.open) return;
+      dialog.close();
+      window.LoreStudio.open(role);
+    } catch {
+      status.textContent = "Could not open AI Studio. Try again.";
+    } finally {
+      busy(false);
+    }
+  }
 
   function request(path, options = {}) {
     return fetch(base + path, {
@@ -78,13 +118,19 @@
     busy(true);
     if (dialog.open) status.textContent = "Checking your account…";
     try {
-      const res = await request("/api/auth/get-session");
+      let res = await request("/api/me/account");
+      if (res.status === 404) res = await request("/api/auth/get-session");
       if (!res.ok) throw new Error("Account unavailable");
-      const { user } = await res.json() || {};
+      const { user, role, providers: connected = [] } = await res.json() || {};
       button.textContent = user ? "Account" : "Sign in";
       if (user) {
         const name = user.displayName || user.name || user.email;
-        status.textContent = name ? "Signed in as " + name : "Signed in";
+        const providers = connected.filter(provider => Object.hasOwn(labels, provider)).map(provider => labels[provider]);
+        const details = [name ? "Signed in as " + name : "Signed in"];
+        if (role) details.push("Role: " + role);
+        if (providers.length) details.push("Connected providers: " + providers.join(", "));
+        status.textContent = details.join(". ") + ".";
+        if (role === "curator" || role === "admin") action("Open AI Studio", () => openStudio(role));
         action("Sign out", signOut);
       } else if (dialog.open) {
         const providerResponse = await request("/api/auth/providers");

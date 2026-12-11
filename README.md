@@ -80,6 +80,13 @@ Set `apiBase` in `lore-config.js` to the trusted backend origin, or leave it emp
 
 Account requests use session cookies. Public archive reads omit them. Sign-in is independent of watchlist, pin, and progress sync.
 
+The account dialog lists the account role and connected sign-in providers. With
+a curator or admin account, open **Account → Open AI Studio** to review recent
+archive jobs. Admins can enqueue new archives. Run the backend worker separately
+with `npm run worker` in the server checkout to process jobs. Studio drafts can
+be reviewed in the drawer. Public archive releases still use the snapshot
+publisher.
+
 ### Check TV premiere dates
 
 Run `node scripts/sync-tvmaze.mjs --premieres` to compare configured TV countdowns with TVMaze. The daily GitHub Actions report flags differences and missing source dates for review. Verify changes against official release information before editing the countdown in Git.
