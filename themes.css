@@ -1060,3 +1060,13 @@ html[data-theme="obsession-willow"] {
   --accent-gold: #f59e0b;
   --accent-gold-glow: rgba(245, 158, 11, 0.42);
 }
+
+.lore-intro-cast:not([hidden]) { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.65rem; margin-block:1rem; }
+.lore-intro-cast .util-btn { grid-column:1/-1; justify-self:start; color:var(--accent-primary); }
+.lore-featured-person { padding:0; background:none; border:0; color:inherit; cursor:pointer; align-self:start; }
+.lore-featured-person span { display:grid; place-items:center; position:relative; margin:0 auto .4rem; width:min(100%,58px); aspect-ratio:1; background:#192233; border:1px solid #44536a; border-radius:50%; overflow:hidden; }
+.lore-featured-person img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 15%; }
+.lore-featured-person:is(:hover,:focus-visible) span { border-color:var(--accent-primary); }
+.lore-featured-person :is(strong,small) { display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:.74rem; }
+.lore-featured-person small { color:#aabbcf; margin-top:.2rem; }
+@media(max-width:540px){.lore-intro-cast:not([hidden]) {grid-template-columns:repeat(5,82px);overflow-x:auto;padding:.3rem;}}

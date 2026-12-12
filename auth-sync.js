@@ -181,6 +181,7 @@
     }
     function sync() {
       if (!studioRole) {
+        document.querySelectorAll(".lore-manage-person").forEach(el => el.remove());
         document.querySelectorAll(".lore-edit-credit").forEach(el => el.remove());
         return;
       }
@@ -192,10 +193,21 @@
       const name = body?.querySelector(".person-name")?.textContent;
       if (!name) return;
       const directory = window.LORE_DIRECTORY;
-      // The renderer exposes IDs on credits and the flip, but only a name on a standalone profile.
-      const matches = directory?.people.filter(person => person.name === name) || [];
+      const matches = directory?.people.filter(person => body.dataset.personId ? person.id === body.dataset.personId : person.name === name) || [];
       if (matches.length !== 1) return;
       const personId = matches[0].id;
+      const wrap = body.querySelector(".person-follow-wrap");
+      if (wrap && !wrap.querySelector(".lore-manage-person")) {
+        const manage = document.createElement("button");
+        manage.type = "button";
+        manage.className = "util-btn lore-manage-person";
+        manage.textContent = "Manage person";
+        manage.onclick = async () => {
+          await loadStudio();
+          if (studioRole && manage.isConnected) window.LoreStudio.manageArchive(studioRole, readerTarget().slug, null, manage, null, {personId});
+        };
+        wrap.append(manage);
+      }
       const targets = [];
       for (const row of body.querySelectorAll(".person-credit-row")) {
         const jump = row.querySelector(".person-jump-dossier");
