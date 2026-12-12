@@ -122,6 +122,14 @@
     }
     const archive = await publicJson("/api/v1/archive/" + encodeURIComponent(id) + "?release=" + release);
     if (archive.id !== id || !Array.isArray(archive.categories)) throw new Error("Invalid archive");
+    if (Array.isArray(people)) {
+      const existing = new Map(directory.people.map(person => [String(person.id), person]));
+      for (const profile of people) {
+        const person = existing.get(String(profile.id));
+        if (person) Object.assign(person, profile);
+        else directory.people.push(profile);
+      }
+    }
     window.LORE_HUB.refreshArchive(archive, people);
   }
 
