@@ -167,5 +167,27 @@
     return archive;
   }
 
-  window.LORE_ARCHIVE_SOURCE = { fetchShow, loadDirectory, refreshPublished, syncPublishedCatalog };
+  // Register before the hub's route listener. Back from the same URL closes only
+  // the editor, leaving the carousel, cast face and board viewport untouched.
+  let editorEntry;
+  window.addEventListener("popstate", event => {
+    const entry = editorEntry;
+    if (!entry) return;
+    editorEntry = null;
+    if (entry.url === location.href) event.stopImmediatePropagation();
+    entry.close?.();
+  });
+  function pushEditor(close) {
+    if (editorEntry) return;
+    const entry = { url: location.href, close };
+    history.pushState({ ...history.state, loreEditor: true }, "", entry.url);
+    editorEntry = entry;
+    return () => {
+      if (editorEntry !== entry) return;
+      entry.close = null;
+      if (location.href === entry.url) history.back();
+      else editorEntry = null;
+    };
+  }
+  window.LORE_ARCHIVE_SOURCE = { fetchShow, loadDirectory, refreshPublished, syncPublishedCatalog, pushEditor };
 })();
