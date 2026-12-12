@@ -6,6 +6,7 @@
   const button = document.getElementById("lore-account");
   const shortcut = document.getElementById("lore-studio-shortcut");
   const jobCount = shortcut.querySelector("[data-studio-count]");
+  const runningDot = shortcut.querySelector("[data-studio-running]");
   const nameLabel = button.querySelector("[data-account-name]");
   const roleLabel = button.querySelector("[data-account-role]");
   const dialog = document.getElementById("lore-account-dialog");
@@ -21,6 +22,19 @@
   let studioTimer;
   const contextButtons = [];
 
+  function setStudioActivity(active = 0, review = 0) {
+    const needsReview = Number.isInteger(review) && review > 0;
+    const running = Number.isInteger(active) && active > 0;
+    jobCount.textContent = needsReview ? String(review) : "";
+    jobCount.hidden = !needsReview;
+    runningDot.hidden = needsReview || !running;
+    const label = ["AI Studio"];
+    if (needsReview) label.push(review + (review === 1 ? " item needs review" : " items need review"));
+    if (running) label.push(active + (active === 1 ? " job active" : " jobs active"));
+    shortcut.setAttribute("aria-label", label.join(", "));
+    shortcut.title = label.join(" · ");
+  }
+
   function updateStudioRole(role) {
     clearInterval(studioTimer);
     studioRole = role;
@@ -28,7 +42,7 @@
     shortcut.hidden = !role;
     window.LORE_HUB.setCatalogItemAction?.(role ? buildCatalogAction : undefined);
     contextButtons.forEach(refresh => refresh());
-    jobCount.hidden = true;
+    setStudioActivity();
     if (!role) return;
     const check = async () => {
       if (document.hidden) return;
@@ -36,11 +50,9 @@
         const response = await request("/api/admin/jobs?count=1");
         if (!response.ok || studioRole !== role) return;
         const { active, review = 0 } = await response.json();
-        const count = active + review;
-        jobCount.textContent = String(count);
-        jobCount.hidden = !Number.isInteger(count) || count < 1;
+        setStudioActivity(active, review);
       } catch {
-        jobCount.hidden = true;
+        setStudioActivity();
       }
     };
     check();
@@ -311,8 +323,13 @@
   });
   window.LORE_READY.then(() => {
     installStudioAction("ch-m-share", "Edit dossier", true);
-    document.getElementById("ch-open-about")?.before(shortcut);
-    document.getElementById("ch-open-about")?.before(button);
+    const anchor = document.getElementById("ch-open-about") || document.getElementById("ch-open-picker");
+    if (anchor) {
+      const accountTools = document.createElement("div");
+      accountTools.className = "lore-account-tools";
+      accountTools.append(button, shortcut);
+      anchor.before(accountTools);
+    }
     button.hidden = false;
     refresh();
   });
