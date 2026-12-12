@@ -1,5 +1,5 @@
 const CACHE_PREFIX = `lore-clock-static:${self.registration.scope}:`;
-const CACHE_NAME = `${CACHE_PREFIX}v72`;
+const CACHE_NAME = `${CACHE_PREFIX}v73`;
 const SCOPE_URL = new URL(self.registration.scope);
 const ENGINE_BASE = "https://cdn.jsdelivr.net/gh/treisland/clock-engine@77395c95a822e2cd066cb6712dcd0201a1555eaa/";
 const ENGINE_ASSETS = new Set([`${ENGINE_BASE}engine.js`, `${ENGINE_BASE}engine.css`]);

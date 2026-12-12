@@ -112,48 +112,158 @@
     return studioAssets;
   }
 
-  function installStudioAction(anchorId, label, needsCard) {
-    const anchor = document.getElementById(anchorId);
+  function readerTarget() {
+    const params = new URLSearchParams(location.search);
+    return {
+      slug: params.get("show"), cardId: params.get("card"),
+      variantId: document.querySelector("#ch-m-variants .active")?.dataset.variant,
+      label: document.getElementById("ch-m-title")?.textContent.trim(),
+    };
+  }
+
+  async function editReader(target, trigger, full = false) {
+    if (!studioRole || !target.slug || trigger.disabled) return;
+    trigger.disabled = true;
+    try {
+      await loadStudio();
+      if (!studioRole || !trigger.isConnected || (!target.personId &&
+          (target.cardId !== readerTarget().cardId || target.slug !== readerTarget().slug))) return;
+      if (window.LoreStudio.editReader) {
+        const modal = document.getElementById("ch-modal");
+        const flipped = modal?.classList.contains("is-flipped");
+        const actorTab = modal?.querySelector(".modal-flip-actor-tab.active")?.textContent;
+        const profile = document.querySelector("#ch-person-modal:not(.hidden) .person-name");
+        const restore = () => {
+          if (!studioRole || !target.personId) return;
+          if (flipped && readerTarget().cardId === target.cardId && !modal.classList.contains("hidden")) {
+            if (!modal.classList.contains("is-flipped")) modal.querySelector("#ch-m-flip-btn:not(.hidden)")?.click();
+            if (actorTab) [...modal.querySelectorAll(".modal-flip-actor-tab")].find(el => el.textContent === actorTab)?.click();
+          }
+          if (!profile?.isConnected || !profile.closest("#ch-person-modal:not(.hidden)")) return;
+          // Reopen the same identity through the renderer to refresh the shared profile.
+          if (document.getElementById("ch-m-flip-follow")?.dataset.personId === target.personId) {
+            document.getElementById("ch-m-flip-profile")?.click();
+          } else {
+            const credit = [...document.querySelectorAll(".credit-card")].find(el => el.dataset.personId === target.personId);
+            const person = window.LORE_DIRECTORY?.people.find(row => row.id === target.personId);
+            const card = [...document.querySelectorAll(".person-card")].find(el =>
+              el.querySelector(".person-card-name")?.textContent === person?.name);
+            (credit || card)?.click();
+          }
+        };
+        await window.LoreStudio.editReader(studioRole, { ...target, restore }, trigger, full);
+      } else if (target.personId || full) {
+        await window.LoreStudio.manageArchive(studioRole, target.slug, null, trigger);
+      } else {
+        await window.LoreStudio.togglePublished(studioRole, target.slug, target.cardId, trigger);
+      }
+    } catch {
+      status.textContent = "Could not load the editor. Try again.";
+      dialog.showModal();
+    } finally {
+      trigger.disabled = false;
+    }
+  }
+
+  function installCastActions() {
+    const body = document.getElementById("ch-person-body");
+    const back = document.getElementById("ch-modal-back");
+    function add(parent, target, label) {
+      if (!parent || !target || parent.querySelector(".lore-edit-credit")) return;
+      const edit = document.createElement("button");
+      edit.className = "util-btn lore-edit-credit";
+      edit.type = "button";
+      edit.textContent = "✎ " + label;
+      edit.title = label + " · E / Shift+E for full editor";
+      edit.setAttribute("aria-keyshortcuts", "E Shift+E");
+      edit.onclick = event => editReader(target, edit, event.shiftKey);
+      parent.append(edit);
+    }
+    function sync() {
+      if (!studioRole) {
+        document.querySelectorAll(".lore-edit-credit").forEach(el => el.remove());
+        return;
+      }
+      const flip = document.getElementById("ch-m-flip-follow");
+      if (flip?.dataset.personId) add(flip.parentElement, {
+        ...readerTarget(), personId: flip.dataset.personId, flipped: true,
+        label: back.querySelector(".modal-back-name")?.textContent.trim(),
+      }, "Edit cast");
+      const name = body?.querySelector(".person-name")?.textContent;
+      if (!name) return;
+      const directory = window.LORE_DIRECTORY;
+      // The renderer exposes IDs on credits and the flip, but only a name on a standalone profile.
+      const matches = directory?.people.filter(person => person.name === name) || [];
+      if (matches.length !== 1) return;
+      const personId = matches[0].id;
+      const targets = [];
+      for (const row of body.querySelectorAll(".person-credit-row")) {
+        const jump = row.querySelector(".person-jump-dossier");
+        const slug = row.querySelector(".person-jump-show")?.dataset.showId;
+        const credits = directory.itemIndex[slug]?.credits?.cast?.filter(c =>
+          c.personId === personId && (c.dossierId || "") === (jump?.dataset.dossierId || "") &&
+          (c.variantId || "") === (jump?.dataset.variantId || ""));
+        if (credits?.length !== 1) continue;
+        const credit = credits[0];
+        const role = [credit.character && "as " + credit.character, credit.role].filter(Boolean).join(" · ");
+        if (role && row.querySelector(".person-credit-role").textContent !== role) continue;
+        const target = { slug, personId, label: name, cardId: credit.dossierId, variantId: credit.variantId };
+        targets.push(target);
+        add(row.querySelector(".person-credit-actions"), target, "Edit credit");
+      }
+      add(body.querySelector(".person-follow-wrap"),
+        targets.find(t => t.slug === readerTarget().slug) || targets[0], "Edit profile");
+    }
+    contextButtons.push(sync);
+    const observer = new MutationObserver(sync);
+    for (const node of [body, back]) if (node) observer.observe(node, { childList: true, subtree: true });
+    sync();
+  }
+
+  function installDossierEdit() {
+    const label = "Edit dossier";
+    const anchor = document.getElementById("ch-m-share");
     if (!anchor) return;
     const button = document.createElement("button");
     button.type = "button";
     button.className = "util-btn lore-studio-context";
-    if (needsCard) {
-      button.textContent = "✎";
-      button.classList.add("lore-studio-pencil");
-      button.setAttribute("aria-label", label);
-      button.title = label + " · E";
-      button.setAttribute("aria-keyshortcuts", "E");
-      button.setAttribute("aria-expanded", "false");
-      document.addEventListener("lore:editor-toggle", event => {
-        button.setAttribute("aria-expanded", String(event.detail.open));
-      });
-      const modal = document.getElementById("ch-modal");
-      const title = document.getElementById("ch-m-title");
-      const followCard = () => {
-        if (!studioRole || !button.isConnected || button.getAttribute("aria-expanded") !== "true") return;
-        const params = new URLSearchParams(location.search);
-        const active = modal && !modal.classList.contains("hidden") && !modal.classList.contains("is-closing");
-        window.LoreStudio?.followPublished?.(studioRole, active ? params.get("show") : null,
-          active ? params.get("card") : null, button);
-      };
-      const navigation = new MutationObserver(followCard);
-      if (modal) navigation.observe(modal, { attributes: true, attributeFilter: ["class"] });
-      if (title) navigation.observe(title, { childList: true });
-      window.addEventListener("popstate", () => queueMicrotask(followCard));
-      document.addEventListener("keydown", event => {
-        if (!studioRole || event.key.toLowerCase() !== "e" || event.repeat ||
-            event.ctrlKey || event.metaKey || event.altKey || event.defaultPrevented ||
-            event.target?.closest?.("input, textarea, select, [contenteditable]:not([contenteditable='false'])") ||
-            document.querySelector("dialog[open]") || button.disabled || !button.getClientRects().length ||
-            !new URLSearchParams(location.search).has("card")) return;
-        event.preventDefault();
-        event.stopPropagation();
-        button.click();
-      }, true);
-    } else {
-      button.textContent = label;
-    }
+    button.textContent = "✎";
+    button.classList.add("lore-studio-pencil");
+    button.setAttribute("aria-label", label);
+    button.title = label + " · E / Shift+E for full editor";
+    button.setAttribute("aria-keyshortcuts", "E Shift+E");
+    button.setAttribute("aria-expanded", "false");
+    document.addEventListener("lore:editor-toggle", event => {
+      button.setAttribute("aria-expanded", String(event.detail.open));
+    });
+    const modal = document.getElementById("ch-modal");
+    const title = document.getElementById("ch-m-title");
+    const followCard = () => {
+      if (!studioRole || !button.isConnected || button.getAttribute("aria-expanded") !== "true") return;
+      const params = new URLSearchParams(location.search);
+      const active = modal && !modal.classList.contains("hidden") && !modal.classList.contains("is-closing");
+      window.LoreStudio?.followPublished?.(studioRole, active ? params.get("show") : null,
+        active ? params.get("card") : null, button);
+    };
+    const navigation = new MutationObserver(followCard);
+    if (modal) navigation.observe(modal, { attributes: true, attributeFilter: ["class"] });
+    if (title) navigation.observe(title, { childList: true });
+    window.addEventListener("popstate", () => queueMicrotask(followCard));
+    document.addEventListener("keydown", event => {
+      if (!studioRole || event.key.toLowerCase() !== "e" || event.repeat ||
+          event.ctrlKey || event.metaKey || event.altKey || event.defaultPrevented ||
+          event.target?.closest?.("input, textarea, select, [contenteditable]:not([contenteditable='false'])") ||
+          document.querySelector("dialog[open]:not(.lc-quick)")) return;
+      const profile = document.querySelector("#ch-person-modal:not(.hidden)");
+      const edit = profile ? profile.querySelector(".lore-edit-credit")
+        : document.querySelector("#ch-modal.is-flipped:not(.hidden) .lore-edit-credit");
+      const action = edit || button;
+      if (action.disabled || !action.getClientRects().length ||
+          (!edit && (!readerTarget().cardId || document.querySelector('#ch-person-modal:not(.hidden)')))) return;
+      event.preventDefault();
+      event.stopPropagation();
+      action.dispatchEvent(new MouseEvent("click", { shiftKey: event.shiftKey }));
+    }, true);
     const syncVisibility = () => {
       button.hidden = !studioRole || anchor.classList.contains("hidden") || anchor.hidden;
     };
@@ -161,25 +271,7 @@
     contextButtons.push(syncVisibility);
     syncVisibility();
     new MutationObserver(syncVisibility).observe(anchor, { attributes: true, attributeFilter: ["class", "hidden"] });
-    button.onclick = async () => {
-      const params = new URLSearchParams(location.search);
-      const slug = params.get("show");
-      const card = params.get("card");
-      if (!studioRole || !slug || (needsCard && !card)) return;
-      button.disabled = true;
-      try {
-        await loadStudio();
-        if (studioRole) {
-          if (needsCard) await window.LoreStudio.togglePublished(studioRole, slug, card, button);
-          else await window.LoreStudio.manageArchive(studioRole, slug);
-        }
-      } catch {
-        dialog.showModal();
-        status.textContent = "Could not open AI Studio. Try again.";
-      } finally {
-        button.disabled = false;
-      }
-    };
+    button.onclick = event => editReader(readerTarget(), button, event.shiftKey);
   }
 
   async function openStudio(role, fromAccount = true) {
@@ -328,7 +420,8 @@
     }
   });
   window.LORE_READY.then(() => {
-    installStudioAction("ch-m-share", "Edit dossier", true);
+    installCastActions();
+    installDossierEdit();
     const anchor = document.getElementById("ch-open-about") || document.getElementById("ch-open-picker");
     if (anchor) {
       const accountTools = document.createElement("div");
