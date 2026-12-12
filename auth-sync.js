@@ -24,6 +24,7 @@
   function updateStudioRole(role) {
     clearInterval(studioTimer);
     studioRole = role;
+    window.LoreStudio?.setRole?.(role);
     shortcut.hidden = !role;
     window.LORE_HUB.setCatalogItemAction?.(role ? buildCatalogAction : undefined);
     contextButtons.forEach(refresh => refresh());
@@ -83,6 +84,7 @@
     });
     studioAssets = Promise.all([loaded(style), loaded(script)]).then(() => {
       if (typeof window.LoreStudio?.open !== "function") throw new Error("Studio unavailable");
+      window.LoreStudio.setRole?.(studioRole);
     }).catch(error => {
       style.remove();
       script.remove();
@@ -290,8 +292,25 @@
   document.addEventListener("lore:library-status", event => {
     if (dialog.open && !pending) status.textContent = event.detail;
   });
+  document.addEventListener("contextmenu", async event => {
+    if (!studioRole) return;
+    const target = event.target.closest?.(".dossier-card[data-dossier-id], .timeline-item[data-dossier-id], .board-node[data-id]:not(.is-spoiled)");
+    const slug = new URLSearchParams(location.search).get("show");
+    const cardId = target?.dataset.dossierId || target?.dataset.id;
+    if (!slug || !cardId || target.hidden) return;
+    event.preventDefault();
+    try {
+      await loadStudio();
+      if (studioRole && target.isConnected && new URLSearchParams(location.search).get("show") === slug) {
+        window.LoreStudio.openContextMenu(event.clientX, event.clientY, slug, cardId);
+      }
+    } catch {
+      status.textContent = "Could not open the dossier editor. Try again.";
+      dialog.showModal();
+    }
+  });
   window.LORE_READY.then(() => {
-    installStudioAction("ch-m-share", "Research & edit", true);
+    installStudioAction("ch-m-share", "Edit dossier", true);
     document.getElementById("ch-open-about")?.before(shortcut);
     document.getElementById("ch-open-about")?.before(button);
     button.hidden = false;
