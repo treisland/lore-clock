@@ -267,6 +267,8 @@
           event.target?.closest?.("input, textarea, select, [contenteditable]:not([contenteditable='false'])") ||
           document.querySelector("dialog[open]:not(.lc-quick)")) return;
       const profile = document.querySelector("#ch-person-modal:not(.hidden)");
+      // E belongs to the board until a dossier or cast profile is open.
+      if (!profile && !document.querySelector("#ch-modal:not(.hidden):not(.is-closing)")) return;
       const edit = profile ? profile.querySelector(".lore-edit-credit")
         : document.querySelector("#ch-modal.is-flipped:not(.hidden) .lore-edit-credit");
       const action = edit || button;
