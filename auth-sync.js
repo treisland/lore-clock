@@ -6,6 +6,7 @@
   const button = document.getElementById("lore-account");
   const shortcut = document.getElementById("lore-studio-shortcut");
   const jobCount = shortcut.querySelector("[data-studio-count]");
+  const runningDot = shortcut.querySelector("[data-studio-running]");
   const nameLabel = button.querySelector("[data-account-name]");
   const roleLabel = button.querySelector("[data-account-role]");
   const dialog = document.getElementById("lore-account-dialog");
@@ -19,27 +20,64 @@
   let studioAssets;
   let studioRole;
   let studioTimer;
+  const contextButtons = [];
+
+  function setStudioActivity(active = 0, review = 0) {
+    const needsReview = Number.isInteger(review) && review > 0;
+    const running = Number.isInteger(active) && active > 0;
+    jobCount.textContent = needsReview ? String(review) : "";
+    jobCount.hidden = !needsReview;
+    runningDot.hidden = needsReview || !running;
+    const label = ["AI Studio"];
+    if (needsReview) label.push(review + (review === 1 ? " item needs review" : " items need review"));
+    if (running) label.push(active + (active === 1 ? " job active" : " jobs active"));
+    shortcut.setAttribute("aria-label", label.join(", "));
+    shortcut.title = label.join(" · ");
+  }
 
   function updateStudioRole(role) {
     clearInterval(studioTimer);
     studioRole = role;
+    window.LoreStudio?.setRole?.(role);
     shortcut.hidden = !role;
-    jobCount.hidden = true;
+    window.LORE_HUB.setCatalogItemAction?.(role ? buildCatalogAction : undefined);
+    contextButtons.forEach(refresh => refresh());
+    setStudioActivity();
     if (!role) return;
     const check = async () => {
       if (document.hidden) return;
       try {
         const response = await request("/api/admin/jobs?count=1");
         if (!response.ok || studioRole !== role) return;
-        const { active } = await response.json();
-        jobCount.textContent = String(active);
-        jobCount.hidden = !Number.isInteger(active) || active < 1;
+        const { active, review = 0 } = await response.json();
+        setStudioActivity(active, review);
       } catch {
-        jobCount.hidden = true;
+        setStudioActivity();
       }
     };
     check();
     studioTimer = setInterval(check, 20000);
+  }
+
+  function buildCatalogAction(item) {
+    if (item.isExternal) return;
+    const control = document.createElement("button");
+    control.type = "button";
+    control.className = "util-btn lore-tile-manage";
+    control.textContent = "⋯";
+    control.title = "Manage catalog item";
+    control.setAttribute("aria-label", "Manage catalog item: " + item.title);
+    control.onclick = async () => {
+      if (!studioRole) return;
+      try {
+        await loadStudio();
+        if (studioRole) window.LoreStudio.manageArchive(studioRole, item.id, item, control);
+      } catch {
+        status.textContent = "Could not open AI Studio. Try again.";
+        dialog.showModal();
+      }
+    };
+    return control;
   }
 
   function loadStudio() {
@@ -58,6 +96,7 @@
     });
     studioAssets = Promise.all([loaded(style), loaded(script)]).then(() => {
       if (typeof window.LoreStudio?.open !== "function") throw new Error("Studio unavailable");
+      window.LoreStudio.setRole?.(studioRole);
     }).catch(error => {
       style.remove();
       script.remove();
@@ -65,6 +104,76 @@
       throw error;
     });
     return studioAssets;
+  }
+
+  function installStudioAction(anchorId, label, needsCard) {
+    const anchor = document.getElementById(anchorId);
+    if (!anchor) return;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "util-btn lore-studio-context";
+    if (needsCard) {
+      button.textContent = "✎";
+      button.classList.add("lore-studio-pencil");
+      button.setAttribute("aria-label", label);
+      button.title = label + " · E";
+      button.setAttribute("aria-keyshortcuts", "E");
+      button.setAttribute("aria-expanded", "false");
+      document.addEventListener("lore:editor-toggle", event => {
+        button.setAttribute("aria-expanded", String(event.detail.open));
+      });
+      const modal = document.getElementById("ch-modal");
+      const title = document.getElementById("ch-m-title");
+      const followCard = () => {
+        if (!studioRole || !button.isConnected || button.getAttribute("aria-expanded") !== "true") return;
+        const params = new URLSearchParams(location.search);
+        const active = modal && !modal.classList.contains("hidden") && !modal.classList.contains("is-closing");
+        window.LoreStudio?.followPublished?.(studioRole, active ? params.get("show") : null,
+          active ? params.get("card") : null, button);
+      };
+      const navigation = new MutationObserver(followCard);
+      if (modal) navigation.observe(modal, { attributes: true, attributeFilter: ["class"] });
+      if (title) navigation.observe(title, { childList: true });
+      window.addEventListener("popstate", () => queueMicrotask(followCard));
+      document.addEventListener("keydown", event => {
+        if (!studioRole || event.key.toLowerCase() !== "e" || event.repeat ||
+            event.ctrlKey || event.metaKey || event.altKey || event.defaultPrevented ||
+            event.target?.closest?.("input, textarea, select, [contenteditable]:not([contenteditable='false'])") ||
+            document.querySelector("dialog[open]") || button.disabled || !button.getClientRects().length ||
+            !new URLSearchParams(location.search).has("card")) return;
+        event.preventDefault();
+        event.stopPropagation();
+        button.click();
+      }, true);
+    } else {
+      button.textContent = label;
+    }
+    const syncVisibility = () => {
+      button.hidden = !studioRole || anchor.classList.contains("hidden") || anchor.hidden;
+    };
+    anchor.after(button);
+    contextButtons.push(syncVisibility);
+    syncVisibility();
+    new MutationObserver(syncVisibility).observe(anchor, { attributes: true, attributeFilter: ["class", "hidden"] });
+    button.onclick = async () => {
+      const params = new URLSearchParams(location.search);
+      const slug = params.get("show");
+      const card = params.get("card");
+      if (!studioRole || !slug || (needsCard && !card)) return;
+      button.disabled = true;
+      try {
+        await loadStudio();
+        if (studioRole) {
+          if (needsCard) await window.LoreStudio.togglePublished(studioRole, slug, card, button);
+          else await window.LoreStudio.manageArchive(studioRole, slug);
+        }
+      } catch {
+        dialog.showModal();
+        status.textContent = "Could not open AI Studio. Try again.";
+      } finally {
+        button.disabled = false;
+      }
+    };
   }
 
   async function openStudio(role, fromAccount = true) {
@@ -133,6 +242,7 @@
     if (pending) return;
     busy(true);
     try {
+      await window.LORE_LIBRARY?.flush();
       const res = await request("/api/auth/sign-out", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -156,6 +266,7 @@
       if (res.status === 404) res = await request("/api/auth/get-session");
       if (!res.ok) throw new Error("Account unavailable");
       const { user, role, providers: connected = [] } = await res.json() || {};
+      window.LORE_LIBRARY?.useAccount(user?.id || null);
       const name = user?.displayName || user?.name || "Account";
       const roleName = user && Object.hasOwn(roles, role) ? roles[role] : "";
       updateStudioRole(user && (role === "curator" || role === "admin") ? role : null);
@@ -169,7 +280,7 @@
         const providers = connected.filter(provider => Object.hasOwn(labels, provider)).map(provider => labels[provider]);
         providerValue.textContent = providers.join(", ");
         providerList.hidden = providers.length === 0;
-        status.textContent = "";
+        status.textContent = window.LORE_LIBRARY?.getStatus() || "";
         if (role === "curator" || role === "admin") action("Open AI Studio", () => openStudio(role));
         action("Sign out", signOut);
       } else if (dialog.open) {
@@ -190,8 +301,35 @@
     }
   }
 
+  document.addEventListener("lore:library-status", event => {
+    if (dialog.open && !pending) status.textContent = event.detail;
+  });
+  document.addEventListener("contextmenu", async event => {
+    if (!studioRole) return;
+    const target = event.target.closest?.(".dossier-card[data-dossier-id], .timeline-item[data-dossier-id], .board-node[data-id]:not(.is-spoiled)");
+    const slug = new URLSearchParams(location.search).get("show");
+    const cardId = target?.dataset.dossierId || target?.dataset.id;
+    if (!slug || !cardId || target.hidden) return;
+    event.preventDefault();
+    try {
+      await loadStudio();
+      if (studioRole && target.isConnected && new URLSearchParams(location.search).get("show") === slug) {
+        window.LoreStudio.openContextMenu(event.clientX, event.clientY, slug, cardId);
+      }
+    } catch {
+      status.textContent = "Could not open the dossier editor. Try again.";
+      dialog.showModal();
+    }
+  });
   window.LORE_READY.then(() => {
-    document.getElementById("ch-open-about")?.before(button);
+    installStudioAction("ch-m-share", "Edit dossier", true);
+    const anchor = document.getElementById("ch-open-about") || document.getElementById("ch-open-picker");
+    if (anchor) {
+      const accountTools = document.createElement("div");
+      accountTools.className = "lore-account-tools";
+      accountTools.append(button, shortcut);
+      anchor.before(accountTools);
+    }
     button.hidden = false;
     refresh();
   });
