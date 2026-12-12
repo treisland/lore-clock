@@ -5,6 +5,12 @@
   const roles = { member: "Member", curator: "Curator", admin: "Admin" };
   const button = document.getElementById("lore-account");
   const shortcut = document.getElementById("lore-studio-shortcut");
+  const manage = document.createElement("button");
+  manage.type = "button";
+  manage.className = "util-btn";
+  manage.id = "lore-manage-catalog";
+  manage.textContent = "Manage catalog";
+  manage.hidden = true;
   const jobCount = shortcut.querySelector("[data-studio-count]");
   const runningDot = shortcut.querySelector("[data-studio-running]");
   const nameLabel = button.querySelector("[data-account-name]");
@@ -39,7 +45,7 @@
     clearInterval(studioTimer);
     studioRole = role;
     window.LoreStudio?.setRole?.(role);
-    shortcut.hidden = !role;
+    shortcut.hidden = manage.hidden = !role;
     window.LORE_HUB.setCatalogItemAction?.(role ? buildCatalogAction : undefined);
     contextButtons.forEach(refresh => refresh());
     setStudioActivity();
@@ -327,7 +333,8 @@
     if (anchor) {
       const accountTools = document.createElement("div");
       accountTools.className = "lore-account-tools";
-      accountTools.append(button, shortcut);
+      accountTools.append(manage, shortcut);
+      anchor.parentElement.append(button);
       anchor.before(accountTools);
     }
     button.hidden = false;
@@ -337,6 +344,19 @@
     dialog.showModal();
     if (pending) status.textContent = "Checking your account…";
     else refresh();
+  };
+  manage.onclick = async () => {
+    if (!studioRole || pending) return;
+    manage.disabled = true;
+    try {
+      await loadStudio();
+      if (studioRole) await window.LoreStudio.manageArchive(studioRole, new URLSearchParams(location.search).get("show"), null, manage);
+    } catch {
+      status.textContent = "Could not open Manage catalog. Try again.";
+      dialog.showModal();
+    } finally {
+      manage.disabled = false;
+    }
   };
   shortcut.onclick = () => { if (studioRole && !pending) openStudio(studioRole, false); };
 })();

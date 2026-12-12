@@ -1000,6 +1000,8 @@ html[data-theme="marvel-legacy"] {
   margin-block-start: 1rem;
 }
 
+#lore-manage-catalog[hidden],
+.lore-account-tools:has(#lore-manage-catalog[hidden]),
 #lore-studio-shortcut[hidden],
 #lore-studio-shortcut [hidden] {
   display: none;
