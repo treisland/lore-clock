@@ -6116,4 +6116,216 @@ window.LORE_PEOPLE = [
       }
     ]
   },
+  {
+    "id": "michael-johnston",
+    "name": "Michael Johnston",
+    "roles": [
+      "Actor",
+      "Voice actor"
+    ],
+    "bio": "Johnston played Corey Bryant on Teen Wolf and voiced young Nathan Summers in X-Men ’97.",
+    "bioSource": "https://www.peacocktv.com/blog/obsession-cast",
+    "creditsLens": [
+      {
+        "title": "Lead performance · Obsession",
+        "summary": "He plays Baron “Bear” Bailey, the music-store employee who makes the wish.",
+        "showId": "obsession-2025",
+        "source": "https://www.peacocktv.com/blog/obsession-cast"
+      }
+    ]
+  },
+  {
+    "id": "inde-navarrette",
+    "name": "Inde Navarrette",
+    "roles": [
+      "Actor"
+    ],
+    "bio": "Navarrette appeared as Estela de la Cruz in 13 Reasons Why and Sarah Cortez in Superman & Lois.",
+    "bioSource": "https://www.peacocktv.com/blog/obsession-cast",
+    "creditsLens": [
+      {
+        "title": "Lead performance · Obsession",
+        "summary": "She plays Nikki Freeman, Bear’s longtime friend and coworker.",
+        "showId": "obsession-2025",
+        "source": "https://www.peacocktv.com/blog/obsession-cast"
+      }
+    ]
+  },
+  {
+    "id": "cooper-tomlinson",
+    "name": "Cooper Tomlinson",
+    "roles": [
+      "Actor",
+      "Producer"
+    ],
+    "bio": "Tomlinson collaborated with Curry Barker on the sketch channel that’s a bad idea and the film Milk & Serial.",
+    "bioSource": "https://www.peacocktv.com/blog/obsession-cast",
+    "creditsLens": [
+      {
+        "title": "Supporting performance · Obsession",
+        "summary": "He plays Ian, a mutual friend of Bear and Nikki.",
+        "showId": "obsession-2025",
+        "source": "https://www.peacocktv.com/blog/obsession-cast"
+      }
+    ]
+  },
+  {
+    "id": "megan-lawless",
+    "name": "Megan Lawless",
+    "roles": [
+      "Actor"
+    ],
+    "bio": "Lawless plays Sarah in Obsession, a friend of Bear and Nikki and the daughter of their boss.",
+    "bioSource": "https://www.peacocktv.com/blog/obsession-cast",
+    "creditsLens": [
+      {
+        "title": "Supporting performance · Obsession",
+        "summary": "Her character Sarah is part of the music-store group.",
+        "showId": "obsession-2025",
+        "source": "https://www.peacocktv.com/blog/obsession-cast"
+      }
+    ]
+  },
+  {
+    "id": "andy-richter",
+    "name": "Andy Richter",
+    "roles": [
+      "Actor",
+      "Comedian",
+      "Writer"
+    ],
+    "bio": "Richter is a comedian and performer known for Elf and his work with Conan O’Brien.",
+    "bioSource": "https://www.peacocktv.com/blog/obsession-cast",
+    "creditsLens": [
+      {
+        "title": "Supporting performance · Obsession",
+        "summary": "He plays Carter Harper, Sarah’s father and the group’s boss.",
+        "showId": "obsession-2025",
+        "source": "https://www.peacocktv.com/blog/obsession-cast"
+      }
+    ]
+  },
+  {
+    "id": "curry-barker",
+    "name": "Curry Barker",
+    "roles": [
+      "Director",
+      "Screenwriter",
+      "Editor"
+    ],
+    "bio": "Barker wrote, directed, and edited Obsession. He previously made Milk & Serial with Cooper Tomlinson.",
+    "bioSource": "https://www.focusfeatures.com/article/obsession-s-filmmaker-takes-horror-to-the-next-scary-level",
+    "creditsLens": [
+      {
+        "title": "Writing, directing, and editing · Obsession",
+        "summary": "Focus Features interviewed Barker about how the script developed and how he shaped the finished cut.",
+        "showId": "obsession-2025",
+        "source": "https://www.focusfeatures.com/article/obsession-s-filmmaker-takes-horror-to-the-next-scary-level"
+      }
+    ],
+    "image": "images/people/curry-barker.jpg",
+    "imageSource": "https://www.focusfeatures.com/article/obsession-s-filmmaker-takes-horror-to-the-next-scary-level"
+  },
+  {
+    "id": "taylor-clemons",
+    "name": "Taylor Clemons",
+    "roles": [
+      "Cinematographer"
+    ],
+    "bio": "Clemons served as director of photography on Obsession. In the distributor interview, he discusses lighting the house and finding detail in darker scenes.",
+    "bioSource": "https://www.focusfeatures.com/article/obsession-cinematographer-looks-beyond-the-darkness-to-what-lies-beneath",
+    "creditsLens": [
+      {
+        "title": "Cinematography · Obsession",
+        "summary": "The interview discusses using lighting and camera position to make familiar rooms feel different as the story develops.",
+        "showId": "obsession-2025",
+        "source": "https://www.focusfeatures.com/article/obsession-cinematographer-looks-beyond-the-darkness-to-what-lies-beneath"
+      }
+    ]
+  },
+  {
+    "id": "rock-burwell",
+    "name": "Rock Burwell",
+    "roles": [
+      "Composer"
+    ],
+    "bio": "Burwell composed the original score for Obsession.",
+    "bioSource": "https://focusfeaturesguilds.com/obsession/music/score",
+    "creditsLens": [
+      {
+        "title": "Original score · Obsession",
+        "summary": "The official awards site presents selections from Burwell’s score.",
+        "showId": "obsession-2025",
+        "source": "https://focusfeaturesguilds.com/obsession/music/score"
+      }
+    ]
+  },
+  {
+    "id": "james-harris-obsession",
+    "name": "James Harris",
+    "roles": [
+      "Producer"
+    ],
+    "bio": "James Harris is credited as a producer on Obsession.",
+    "bioSource": "https://www.focusfeatures.com/obsession",
+    "creditsLens": [
+      {
+        "title": "Production · Obsession",
+        "summary": "Focus Features lists this production credit in the film’s official credits.",
+        "showId": "obsession-2025",
+        "source": "https://www.focusfeatures.com/obsession"
+      }
+    ]
+  },
+  {
+    "id": "haley-nicole-johnson",
+    "name": "Haley Nicole Johnson",
+    "roles": [
+      "Producer"
+    ],
+    "bio": "Haley Nicole Johnson is credited as a producer on Obsession.",
+    "bioSource": "https://www.focusfeatures.com/obsession",
+    "creditsLens": [
+      {
+        "title": "Production · Obsession",
+        "summary": "Focus Features lists this production credit in the film’s official credits.",
+        "showId": "obsession-2025",
+        "source": "https://www.focusfeatures.com/obsession"
+      }
+    ]
+  },
+  {
+    "id": "christian-mercuri",
+    "name": "Christian Mercuri",
+    "roles": [
+      "Producer"
+    ],
+    "bio": "Christian Mercuri is credited as a producer on Obsession.",
+    "bioSource": "https://www.focusfeatures.com/obsession",
+    "creditsLens": [
+      {
+        "title": "Production · Obsession",
+        "summary": "Focus Features lists this production credit in the film’s official credits.",
+        "showId": "obsession-2025",
+        "source": "https://www.focusfeatures.com/obsession"
+      }
+    ]
+  },
+  {
+    "id": "roman-viaris",
+    "name": "Roman Viaris",
+    "roles": [
+      "Producer"
+    ],
+    "bio": "Roman Viaris is credited as a producer on Obsession.",
+    "bioSource": "https://www.focusfeatures.com/obsession",
+    "creditsLens": [
+      {
+        "title": "Production · Obsession",
+        "summary": "Focus Features lists this production credit in the film’s official credits.",
+        "showId": "obsession-2025",
+        "source": "https://www.focusfeatures.com/obsession"
+      }
+    ]
+  },
 ];

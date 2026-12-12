@@ -1048,3 +1048,13 @@ html[data-theme="marvel-legacy"] {
   .lore-studio-label { display: none; }
   #lore-studio-shortcut { min-width: 2.75rem; min-height: 2.75rem; justify-content: center; }
 }
+
+html[data-theme="obsession-willow"] {
+  --bg-void: #070b12;
+  --accent-red: #ef4444;
+  --accent-red-glow: rgba(239, 68, 68, 0.55);
+  --accent-primary: #10b981;
+  --accent-primary-glow: rgba(16, 185, 129, 0.45);
+  --accent-gold: #f59e0b;
+  --accent-gold-glow: rgba(245, 158, 11, 0.42);
+}
