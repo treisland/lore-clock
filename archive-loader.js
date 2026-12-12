@@ -148,11 +148,21 @@
     Object.assign(directory.itemIndex, next.itemIndex);
     directory.catalog.splice(0, directory.catalog.length, ...next.catalog);
     directory.folders.splice(0, directory.folders.length, ...next.folders);
-    directory.people.splice(0, directory.people.length, ...next.people);
+    // The hub indexes performers by object reference at startup.
+    const existing = new Map(directory.people.map(person => [person.id, person]));
+    const people = next.people.map(profile => {
+      const person = existing.get(profile.id);
+      if (!person) return profile;
+      for (const key of Object.keys(person)) {
+        if (!Object.hasOwn(profile, key)) delete person[key];
+      }
+      return Object.assign(person, profile);
+    });
+    directory.people.splice(0, directory.people.length, ...people);
     directory.release = next.release;
     rememberSuppressed(next);
     try { localStorage.setItem("loreclock:catalog-source", "api"); } catch {}
-    hub.refreshArchive(archive, next.people);
+    hub.refreshArchive(archive, people);
     hub.refreshLibrary?.();
     return archive;
   }
