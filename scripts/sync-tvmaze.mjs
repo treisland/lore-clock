@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Scheduled TVMaze Sync Script for Lore-Clock
+ * TVMaze Sync Script for Lore-Clock
  *
  * Queries TVMaze for each TV series in shows/registry.js (using TVMAZE_API_KEY
  * if set in process.env, or public TVMaze endpoints with polite rate limiting).
@@ -9,7 +9,9 @@
  * Usage:
  *   node scripts/sync-tvmaze.mjs           # Dry-run structured sync report
  *   node scripts/sync-tvmaze.mjs --json    # Output raw JSON report
- *   node scripts/sync-tvmaze.mjs --write   # Safely update seasons metadata in shows/<id>.js
+ *   node scripts/sync-tvmaze.mjs --premieres         # Read-only countdown report
+ *   node scripts/sync-tvmaze.mjs --premieres --json  # Machine-readable countdown report
+ *   node scripts/sync-tvmaze.mjs --write   # Legacy manual season metadata rewrite
  */
 
 import fs from "node:fs";
@@ -27,10 +29,30 @@ const TVMAZE_QUERY_OVERRIDES = {
   "the-good-place": "The Good Place",
 };
 
+// Verified show IDs keep the scheduled report independent of fuzzy matching.
+const PREMIERE_SHOW_IDS = {
+  yellowjackets: 36672,
+  from: 54723,
+  foundation: 35951,
+  "for-all-mankind": 41414,
+  invincible: 37196,
+  "reggie-dinkins": 84605,
+  severance: 44933,
+  silo: 38052,
+  "the-last-of-us": 46562,
+};
+
+const PREMIERE_TARGETS = {
+  "reggie-dinkins": { s2finale: "S2E10" },
+};
+
 const args = new Set(process.argv.slice(2));
 const WRITE_MODE = args.has("--write");
 const JSON_MODE = args.has("--json");
+const PREMIERE_MODE = args.has("--premieres");
 const RATE_LIMIT_MS = 350;
+const PREMIERE_REQUEST_SPACING_MS = 600;
+const DATE_PREFIX = /^\d{4}-\d{2}-\d{2}/;
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -63,6 +85,90 @@ async function fetchShowEpisodes(query) {
     throw new Error(`TVMaze HTTP ${res.status} for query "${query}"`);
   }
   return res.json();
+}
+
+async function fetchPremiereEpisodes(tvmazeId) {
+  const url = `https://api.tvmaze.com/shows/${tvmazeId}/episodes`;
+  const getEpisodes = () => fetch(url, {
+    headers: { Accept: "application/json", "User-Agent": "Lore-Clock-Premiere-Report" },
+    signal: AbortSignal.timeout(10_000),
+  });
+  let response = await getEpisodes();
+  if (response.status === 429) {
+    await response.body?.cancel();
+    await sleep(5_000);
+    response = await getEpisodes();
+  }
+  if (!response.ok) throw new Error(`TVMaze returned HTTP ${response.status}`);
+  const data = await response.json();
+  if (!Array.isArray(data)) throw new Error("Expected a TVMaze episode list");
+  return data;
+}
+
+function premiereTarget(id, presetKey, presetLabel) {
+  const reference = PREMIERE_TARGETS[id]?.[presetKey] ?? presetKey;
+  const match = /^s(\d+)(?:e(\d+))?$/i.exec(reference)
+    ?? /\bs(\d+)e(\d+)\b/i.exec(presetLabel || "");
+  return match ? { season: Number(match[1]), episode: Number(match[2] || 1) } : null;
+}
+
+function premiereComparison(id, presetKey, preset, episodes, today) {
+  const target = premiereTarget(id, presetKey, preset.label);
+  const localDate = DATE_PREFIX.exec(preset.iso)?.[0] ?? null;
+  const remoteEpisode = target && episodes.find(ep => ep.season === target.season && ep.number === target.episode);
+  const remoteDate = DATE_PREFIX.exec(remoteEpisode?.airdate)?.[0] ?? null;
+  let status = "manual-review";
+  if (target && localDate) {
+    status = remoteDate ? (remoteDate === localDate ? "matches" : "date-drift") : "provider-date-unavailable";
+  }
+  return { preset: presetKey, target, localDate, remoteDate, status, localDatePassed: localDate !== null && localDate < today };
+}
+
+async function reportPremieres(catalog, shows) {
+  const timestamp = new Date().toISOString();
+  const today = timestamp.slice(0, 10);
+  const rows = [];
+  for (const entry of catalog) {
+    if (entry.isExternal || entry.medium !== "tv") continue;
+    const show = shows[entry.id];
+    if (!show) throw new Error(`Local archive missing for ${entry.id}`);
+    if (show.mode === "archive") continue;
+    const presets = Object.entries(show.presets || {});
+    if (!presets.length) continue;
+    const tvmazeId = entry.tvmazeId ?? PREMIERE_SHOW_IDS[entry.id];
+    if (!Number.isSafeInteger(tvmazeId) || tvmazeId <= 0) {
+      rows.push({ id: entry.id, tvmazeId: null, status: "unmapped" });
+      continue;
+    }
+
+    try {
+      const episodes = await fetchPremiereEpisodes(tvmazeId);
+      for (const [key, preset] of presets) {
+        rows.push({ id: entry.id, tvmazeId, ...premiereComparison(entry.id, key, preset, episodes, today) });
+      }
+    } catch (error) {
+      rows.push({ id: entry.id, tvmazeId, status: "provider-error", error: error.message });
+    }
+    await sleep(PREMIERE_REQUEST_SPACING_MS);
+  }
+
+  const source = "https://www.tvmaze.com/api";
+  if (JSON_MODE) {
+    console.log(JSON.stringify({ timestamp, source, shows: rows }, null, 2));
+  } else {
+    console.log(`## TV countdown date review\n\nChecked ${timestamp} against [TVMaze](${source}). Dates are compared by calendar day. Git provides the published countdowns.\n`);
+    console.log("| Archive | Preset | Target | Git date | TVMaze date | Result |");
+    console.log("| --- | --- | --- | --- | --- | --- |");
+    for (const row of rows) {
+      const archive = row.tvmazeId ? `[${row.id}](https://api.tvmaze.com/shows/${row.tvmazeId}/episodes)` : row.id;
+      const target = row.target ? `S${row.target.season}E${row.target.episode}` : "—";
+      const result = row.localDatePassed ? `${row.status} (Git date passed)` : row.status;
+      console.log(`| ${archive} | ${row.preset || "—"} | ${target} | ${row.localDate || "—"} | ${row.remoteDate || "—"} | ${result} |`);
+      if (row.error) console.error(`${row.id}: ${row.error}`);
+    }
+    console.log("\nReview drift and unavailable dates against official releases before editing a preset.");
+  }
+  if (rows.some(row => row.status === "provider-error")) process.exitCode = 1;
 }
 
 function indexLocalEpisodes(show) {
@@ -124,7 +230,9 @@ function applyWrite(showId, showObj, remoteEpisodes) {
 }
 
 async function main() {
+  if (PREMIERE_MODE && WRITE_MODE) throw new Error("--premieres is read-only and cannot be combined with --write");
   const { LORE_CATALOG, LORE_SHOWS } = loadRegistryAndShows();
+  if (PREMIERE_MODE) return reportPremieres(LORE_CATALOG, LORE_SHOWS);
   const tvShows = LORE_CATALOG.filter((c) => !c.isExternal && c.medium === "tv");
 
   const report = {
@@ -215,4 +323,7 @@ async function main() {
   }
 }
 
-main();
+main().catch(error => {
+  console.error(error.message);
+  process.exitCode = 1;
+});

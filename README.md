@@ -57,10 +57,44 @@ docker compose up -d --build
 # Open http://localhost:8080
 ```
 
-### Validate All Show, People & Folder Data
+### Rebuild the Archive Index and Validate
 ```bash
+node scripts/build-archive-index.mjs
 node scripts/validate-shows.mjs
 ```
+
+### Test on-demand archive loading
+
+1. Open the local storefront in a fresh browser profile. In the Network panel, verify the catalog is usable before any individual archive script loads. Open Fringe and verify its archive script loads on demand. Check the title overview and Episodes view.
+2. Open `?show=fringe&card=olivia-dunham` in a fresh tab. Confirm the dossier opens directly and that lowering the Spoiler Guard still redacts later-season content.
+3. Open the MCU Watch Guide, follow its Iron Man archive link, then use browser Back. Verify both archive navigation and the original URL.
+4. With the service worker active, load an archive online before trying to reopen it offline. Try a different archive that has never been loaded to exercise the unavailable-archive state.
+
+### Test sign-in and PostgreSQL-backed archives
+
+Set `apiBase` in `lore-config.js` to the trusted backend origin, or leave it empty for a same-origin API proxy. When the app runs on `localhost`, it defaults to `http://localhost:3001`. Configure the frontend origin on the server and register the server's OAuth callback with your provider. A same-origin proxy is recommended for production session cookies.
+
+1. Leave `archiveSource` set to `static` to test sign-in separately from the catalog. Open **Sign in**, choose a configured provider, and confirm **Account** appears after the callback. Sign out, reload, and confirm the guest catalog is still usable.
+2. Import a validated catalog into a staging database and set `archiveSource` to `api`. Verify the browser requests `/api/v1/catalog` at startup and `/api/v1/archive/<slug>?release=<release>` when opening a title. Repeat the Fringe and MCU checks above and compare the same routes in static mode.
+3. Stop the API and reload. Verify the versioned static catalog remains available. If an individual API archive fails after the catalog has loaded, the app can use its static counterpart when the archive versions match.
+
+Account requests use session cookies. Public archive reads omit them. Sign-in is independent of watchlist, pin, and progress sync.
+
+The header shows the account name and role, and the account dialog lists connected sign-in providers. With
+a curator or admin account, open **Account → Open AI Studio** to review recent
+archive jobs. Admins can enqueue new archives. Run the backend worker separately
+with `npm run worker` in the server checkout to process jobs. Studio drafts can
+be reviewed in the drawer. Public archive releases still use the snapshot
+publisher.
+
+On a published archive, use **Manage archive** to find dossiers and manage
+visibility. Open a dossier and select **Research & edit** for a before/after
+proposal. Admins publish selected fields after review. Catalog edits appear in
+API mode; the static files remain the source for the standalone catalog.
+
+### Check TV premiere dates
+
+Run `node scripts/sync-tvmaze.mjs --premieres` to compare configured TV countdowns with TVMaze. The daily GitHub Actions report flags differences and missing source dates for review. Verify changes against official release information before editing the countdown in Git.
 
 ---
 
@@ -71,7 +105,7 @@ See [AGENTS.md](AGENTS.md) for the full authoring & multi-agent architecture gui
   ```bash
   node scripts/new-show.mjs --slug <slug> --title "<TITLE>" --medium tv|film|universe --folders sci-fi,mystery --theme <theme-id>
   ```
-  This creates `shows/<slug>.js` and `images/<slug>/` and idempotently wires `index.html`, `sw.js`, `shows/registry.js`, and `themes.css` (supports `--wire-only` for integrator merges).
+  This creates `shows/<slug>.js` and `images/<slug>/`, adds the catalog entry and theme, and regenerates the archive index. Use `--wire-only` to register an existing archive. Rebuild the index after editing archive or catalog data.
 - **Season overviews and credits:** Keep synopsis and artwork metadata in the season’s `overview` and sourced career bios and `creditsLens` in `shows/people.js`.
 - **In-Universe Only:** Keep `dossiers`, `lens`, `seasons`, and `installments` strictly in-universe; real-world cast/crew belong exclusively in `credits` and `shows/people.js` (which powers the `R` / corner 3D card flip).
 - **Official Images First:** Store official promotional/publicity images locally under `images/<slug>/` or `images/people/` (only generate art if official images don't exist).

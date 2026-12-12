@@ -6,6 +6,7 @@
  */
 
 import fs from "node:fs";
+import { archiveIndexIsCurrent } from "./build-archive-index.mjs";
 import path from "node:path";
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
@@ -148,6 +149,9 @@ function validateIntel(entry, context, errors) {
 function validate() {
   const errors = [];
   const warnings = [];
+  if (!archiveIndexIsCurrent()) {
+    errors.push("Archive index is stale. Run node scripts/build-archive-index.mjs.");
+  }
   const { LORE_CATALOG, LORE_SHOWS, LORE_PEOPLE, LORE_FOLDERS } = loadLoreData();
   const themeBlocks = parseThemesCss();
 

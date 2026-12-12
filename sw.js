@@ -1,79 +1,98 @@
-const CACHE_NAME = "lore-clock-v47";
+const CACHE_PREFIX = `lore-clock-static:${self.registration.scope}:`;
+const CACHE_NAME = `${CACHE_PREFIX}v70`;
+const SCOPE_URL = new URL(self.registration.scope);
+const ENGINE_BASE = "https://cdn.jsdelivr.net/gh/treisland/clock-engine@9c07d72ae1d312c0840e593987bc61357d851081/";
+const ENGINE_ASSETS = new Set([`${ENGINE_BASE}engine.js`, `${ENGINE_BASE}engine.css`]);
 const ASSETS = [
-  "./",
   "./index.html",
   "./themes.css",
   "./show-intro.js",
+  "./lore-config.js",
+  "./auth-sync.js",
+  "./archive-loader.js",
+  "./library-sync.js",
+  "./archive-index.js",
   "./manifest.json",
   "./icon.svg",
-  "./shows/yellowjackets.js",
-  "./shows/from.js",
-  "./shows/avengers-doomsday.js",
-  "./shows/mcu.js",
-  "./shows/silo.js",
-  "./shows/severance.js",
-  "./shows/the-last-of-us.js",
-  "./shows/foundation.js",
-  "./shows/for-all-mankind.js",
-  "./shows/evil.js",
-  "./shows/the-good-place.js",
-  "./shows/reggie-dinkins.js",
-  "./shows/halloween.js",
-  "./shows/halloween-1978.js",
-  "./shows/halloween-3-1982.js",
   "./shows/people.js",
-  "./shows/supernatural.js",
-  "./images/supernatural/cover.jpg",
-  "./shows/eureka.js",
-  "./shows/fringe.js",
-  "./shows/invincible.js",
-  "./shows/house-of-the-dragon.js",
-  "./shows/black-monday.js",
-  "./shows/the-secret-lives-of-mormon-wives.js",
-  "./shows/attack-on-titan.js",
-  "./shows/scrooged.js",
-  "./shows/memento.js",
-  "./shows/clue.js",
-  "./shows/attack-the-block.js",
-  "./shows/halloween-2018.js",
-  "./shows/the-fifth-element.js",
-  "./shows/warehouse-13.js",
-  "./shows/battlestar-galactica-1978.js",
-  "./shows/battlestar-galactica-2004.js",
-  "./shows/iron-man.js",
-  "./shows/the-avengers-2012.js",
-  "./shows/avengers-infinity-war.js",
-  "./shows/marvel-legacy.js",
   "./shows/registry.js",
 ];
 
+const shellAssets = new Set(ASSETS.map((asset) => new URL(asset, SCOPE_URL).href));
+const shellUrl = new URL("./index.html", SCOPE_URL).href;
+const archivePath = /^shows\/[a-z0-9]+(?:-[a-z0-9]+)*\.js$/;
+const archiveVersion = /^\?v=[a-f0-9]{16}$/;
+
 self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))
-  );
-  self.skipWaiting();
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    await cache.addAll(ASSETS);
+    // The immutable engine is needed offline, but a CDN failure should not block installation.
+    await Promise.allSettled([...ENGINE_ASSETS].map((url) => cache.add(
+      new Request(url, { mode: "cors", credentials: "omit" })
+    )));
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
-    )
-  );
-  self.clients.claim();
+  event.waitUntil((async () => {
+    const cacheNames = await caches.keys();
+    await Promise.all(cacheNames
+      .filter((name) => name !== CACHE_NAME && (name.startsWith(CACHE_PREFIX) || name === "lore-clock-v47"))
+      .map((name) => caches.delete(name)));
+    await self.clients.claim();
+  })());
 });
 
+function isCacheable(response, type) {
+  if (!response.ok || response.redirected ||
+      /\b(?:private|no-store)\b/i.test(response.headers.get("Cache-Control") ?? "")) {
+    return false;
+  }
+  if (type === "archive") {
+    return /javascript|ecmascript/i.test(response.headers.get("Content-Type") ?? "");
+  }
+  return true;
+}
+
 self.addEventListener("fetch", (event) => {
-  if (event.request.method !== "GET") return;
-  event.respondWith(
-    fetch(event.request)
-      .then((res) => {
-        if (res && res.status === 200 && res.type === "basic") {
-          const copy = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-        }
-        return res;
-      })
-      .catch(() => caches.match(event.request))
-  );
+  const { request } = event;
+  if (request.method !== "GET" || request.headers.has("Authorization")) return;
+
+  const url = new URL(request.url);
+  const isEngine = ENGINE_ASSETS.has(url.href);
+  const isLocal = url.origin === SCOPE_URL.origin && url.pathname.startsWith(SCOPE_URL.pathname);
+  if (!isEngine && !isLocal) return;
+
+  const path = url.pathname.slice(SCOPE_URL.pathname.length);
+  const isNavigation = request.mode === "navigate" && (path === "" || path === "index.html");
+  const isArchive = request.destination === "script" && archivePath.test(path) &&
+    !shellAssets.has(url.origin + url.pathname) && (!url.search || archiveVersion.test(url.search));
+  const isImage = request.destination === "image" && path.startsWith("images/") && !url.search;
+  if (!isNavigation && !isArchive && !isEngine && !isImage && !shellAssets.has(url.href)) return;
+
+  const networkRequest = isEngine
+    ? new Request(url, { mode: "cors", credentials: "omit" })
+    : request;
+  const cache = caches.open(CACHE_NAME);
+  const cacheKey = isNavigation ? shellUrl : networkRequest;
+  const cached = cache.then((storage) => storage.match(cacheKey)).catch(() => undefined);
+  const network = fetch(networkRequest, isArchive ? { cache: "no-cache" } : undefined)
+    .then((response) => {
+      // The generic offline shell is installed separately from potentially customized navigations.
+      if (!isNavigation && isCacheable(response, isArchive ? "archive" : "asset")) {
+        const copy = response.clone();
+        event.waitUntil(cache.then((storage) => storage.put(cacheKey, copy)).catch(() => {}));
+      }
+      return response;
+    });
+
+  if (isArchive) {
+    // Cache the archive after its first visit while checking for updates on later visits.
+    event.waitUntil(network.catch(() => {}));
+    event.respondWith(cached.then((response) => response || network));
+  } else {
+    event.respondWith(network.catch(() => cached.then((response) => response || Response.error())));
+  }
 });
