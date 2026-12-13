@@ -1,3 +1,11 @@
+/* Keep the engine credit readable on dark About surfaces. */
+.hub-about-desc a,
+.about-modal-lead a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 html[data-theme="varsity"] {
   --bg-void: #07090f;
   --accent-red: #dc2626;
