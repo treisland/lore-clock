@@ -1,6 +1,6 @@
 # LORE-CLOCK // Multi-Show, Film & Universe Dossier Hub
 
-An interactive, spoiler-safe countdown clock, conspiracy board, and dossier archive for mystery, sci-fi, horror, comedy, and lore-heavy TV series, films, and connected universes — powered by [`clock-engine`](https://github.com/treisland/clock-engine).
+An interactive, spoiler-safe countdown clock, conspiracy board, and dossier archive for mystery, sci-fi, horror, comedy, and lore-heavy TV series, films, and connected universes — powered by [Loregonize Engine](https://github.com/treisland/clock-engine).
 
 **Live Site:** https://treisland.github.io/lore-clock/  
 **Full Feature Guide:** [FEATURES.md](FEATURES.md)
