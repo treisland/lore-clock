@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Scaffolds a new Lore-Clock show/film/universe and idempotently wires it into
- * index.html, sw.js, shows/registry.js, and themes.css.
+ * shows/registry.js, themes.css, and the archive index.
  *
  * Usage:
  *   node scripts/new-show.mjs --slug dark --title "DARK" --medium tv --folders sci-fi,mystery --theme dark-sic
@@ -9,6 +9,7 @@
  */
 
 import fs from "node:fs";
+import { buildArchiveIndex } from "./build-archive-index.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -35,7 +36,7 @@ function parseArgs(argv) {
 const args = parseArgs(process.argv.slice(2));
 const slug = String(args.slug || "").trim().toLowerCase();
 
-if (!slug || !/^[a-z0-9-]+$/.test(slug)) {
+if (!slug || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
   console.error("Error: --slug <lowercase-kebab-case> is required (e.g. --slug dark).");
   process.exit(1);
 }
@@ -48,13 +49,17 @@ const folders = String(args.folders || "sci-fi")
   .filter(Boolean);
 const themeId = String(args.theme || `${slug}-primary`).trim();
 const wireOnly = Boolean(args["wire-only"]);
+const showFile = path.join(ROOT, "shows", `${slug}.js`);
+if (wireOnly && !fs.existsSync(showFile)) {
+  console.error("--wire-only requires an existing archive: " + showFile);
+  process.exit(1);
+}
 
 // 1. Ensure images/<slug>/ exists
 const imgDir = path.join(ROOT, "images", slug);
 fs.mkdirSync(imgDir, { recursive: true });
 
 // 2. Create shows/<slug>.js from template unless --wire-only or already exists
-const showFile = path.join(ROOT, "shows", `${slug}.js`);
 if (!wireOnly && !fs.existsSync(showFile)) {
   const tplPath = path.join(ROOT, "templates", "show-template.js");
   let content = fs.readFileSync(tplPath, "utf8");
@@ -77,35 +82,7 @@ if (!wireOnly && !fs.existsSync(showFile)) {
   console.log(`Skipped shows/${slug}.js (${fs.existsSync(showFile) ? "already exists" : "--wire-only"})`);
 }
 
-// 3. Wire into index.html before shows/registry.js
-const indexPath = path.join(ROOT, "index.html");
-let indexHtml = fs.readFileSync(indexPath, "utf8");
-const scriptTag = `  <script src="shows/${slug}.js"></script>`;
-if (!indexHtml.includes(`shows/${slug}.js`)) {
-  const anchor = `  <script src="shows/registry.js"></script>`;
-  if (!indexHtml.includes(anchor)) {
-    throw new Error("Could not find shows/registry.js anchor in index.html");
-  }
-  indexHtml = indexHtml.replace(anchor, `${scriptTag}\n${anchor}`);
-  fs.writeFileSync(indexPath, indexHtml, "utf8");
-  console.log(`Wired shows/${slug}.js into index.html`);
-}
-
-// 4. Wire into sw.js ASSETS
-const swPath = path.join(ROOT, "sw.js");
-let swJs = fs.readFileSync(swPath, "utf8");
-const swAsset = `  "./shows/${slug}.js",`;
-if (!swJs.includes(`./shows/${slug}.js`)) {
-  const swAnchor = `  "./shows/registry.js",`;
-  if (!swJs.includes(swAnchor)) {
-    throw new Error("Could not find ./shows/registry.js anchor in sw.js");
-  }
-  swJs = swJs.replace(swAnchor, `${swAsset}\n${swAnchor}`);
-  fs.writeFileSync(swPath, swJs, "utf8");
-  console.log(`Wired ./shows/${slug}.js into sw.js`);
-}
-
-// 5. Wire starter entry into shows/registry.js
+// 3. Wire starter entry into shows/registry.js
 const regPath = path.join(ROOT, "shows", "registry.js");
 let regJs = fs.readFileSync(regPath, "utf8");
 if (!regJs.includes(`id: "${slug}"`) && !regJs.includes(`id: '${slug}'`)) {
@@ -130,7 +107,7 @@ if (!regJs.includes(`id: "${slug}"`) && !regJs.includes(`id: '${slug}'`)) {
   console.log(`Registered "${slug}" in shows/registry.js`);
 }
 
-// 6. Wire starter theme block into themes.css
+// 4. Wire starter theme block into themes.css
 const themesPath = path.join(ROOT, "themes.css");
 let themesCss = fs.readFileSync(themesPath, "utf8");
 if (!themesCss.includes(`data-theme="${themeId}"`)) {
@@ -140,4 +117,6 @@ if (!themesCss.includes(`data-theme="${themeId}"`)) {
   console.log(`Added theme "${themeId}" to themes.css`);
 }
 
-console.log(`\nDone! Next steps:\n  1. Add official local images under images/${slug}/\n  2. Author dossiers, LENS cards, seasons/installments, and credits in shows/${slug}.js\n  3. Run: node scripts/validate-shows.mjs`);
+fs.writeFileSync(path.join(ROOT, "archive-index.js"), buildArchiveIndex());
+
+console.log(`\nDone! Next steps:\n  1. Add official local images under images/${slug}/\n  2. Author dossiers, LENS cards, seasons/installments, and credits in shows/${slug}.js\n  3. Run: node scripts/build-archive-index.mjs, then node scripts/validate-shows.mjs`);

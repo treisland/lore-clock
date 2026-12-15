@@ -1,4 +1,4 @@
-(() => {
+window.LORE_READY.then(() => {
   "use strict";
 
   // Lore Clock owns this catalog layer; Clock Hub still handles archives,
@@ -9,8 +9,8 @@
 
   const byTitle = new Map();
   const byId = new Map();
-  for (const entry of window.LORE_CATALOG || []) {
-    const show = window.LORE_SHOWS?.[entry.id];
+  for (const entry of window.LORE_DIRECTORY.catalog) {
+    const show = window.LORE_DIRECTORY.itemIndex[entry.id];
     if (entry.isExternal || !show || !(entry.overviewSynopsis || show.synopsis)) continue;
     const data = {
       ...entry,
@@ -22,6 +22,8 @@
     byId.set(entry.id, data);
   }
 
+  const status = dialog.querySelector('[data-intro-status]');
+  let pendingArchive = null;
   const img = dialog.querySelector('img');
   const overview = dialog.querySelector('.lore-intro-grid');
   const panel = dialog.querySelector('.lore-intro-panel');
@@ -427,9 +429,81 @@
     });
   }
 
+  const cast = dialog.querySelector('.lore-intro-cast');
+  let castOrigin;
+  function renderCast(entry) {
+    const rows = window.LORE_HUB?.catalogCredits?.(entry.id) || [];
+    cast.replaceChildren();
+    cast.hidden = !rows.length;
+    if (!rows.length) return;
+    function action(personId) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.setAttribute('aria-haspopup', 'dialog');
+      button.onclick = () => {
+        if (!window.LORE_HUB.openCatalogCredits(entry.id, personId)) return;
+        castOrigin = { index: [...cast.children].indexOf(button), top: dialog.scrollTop };
+        dialog.close();
+        document.getElementById(personId ? 'ch-person-close' : 'ch-credit-search')?.focus({preventScroll:true});
+      };
+      cast.append(button);
+      return button;
+    }
+    const all = action();
+    all.className = 'util-btn';
+    all.textContent = 'Cast & crew · ' + rows.length + ' →';
+    const seen = new Set();
+    for (const {section, personId, person, character, followed} of rows) {
+      if (section !== 'cast' || seen.has(personId)) continue;
+      seen.add(personId);
+      const button = action(personId);
+      button.className = 'lore-featured-person';
+      const avatar = document.createElement('span');
+      avatar.textContent = person.name.split(/\s+/).slice(0,2).map(part => part[0]).join('');
+      avatar.setAttribute('aria-hidden', 'true');
+      if (person.image) {
+        const portrait = new Image();
+        portrait.alt = '';
+        portrait.loading = 'lazy';
+        portrait.onerror = () => portrait.remove();
+        portrait.src = person.image;
+        avatar.append(portrait);
+      }
+      const name = document.createElement('strong');
+      name.textContent = (followed ? '★ ' : '') + person.name;
+      const role = document.createElement('small');
+      role.textContent = character || '';
+      button.title = [name.textContent, character].filter(Boolean).join(' · ');
+      button.append(avatar, name, role);
+      if (seen.size === 5) break;
+    }
+  }
+
+  // Suspend the native dialog while the engine's profile or credits overlay is open.
+  const overlays = ['ch-person-modal', 'ch-credits-modal'].map(id => document.getElementById(id)).filter(Boolean);
+  const restoreOverview = new MutationObserver(() => {
+    if (!castOrigin || overlays.some(el => !el.classList.contains('hidden'))) return;
+    const {index, top} = castOrigin;
+    castOrigin = null;
+    if (!homeVisible() || history.state?.loreIntro !== marker) return;
+    renderCast(current);
+    dialog.showModal();
+    dialog.scrollTop = top;
+    (cast.children[index] || heading).focus({preventScroll:true});
+  });
+  for (const overlay of overlays) {
+    restoreOverview.observe(overlay, {attributes:true, attributeFilter:['class']});
+    overlay.addEventListener('click', event => {
+      if (event.target.closest('.person-jump-show,.person-jump-dossier,.credit-dossier-btn,[data-lens-show]')) castOrigin = null;
+    }, true);
+  }
+
   function render(entry) {
+    pendingArchive = null;
+    status.textContent = '';
     current = entry;
     renderExtras(entry);
+    renderCast(entry);
     trailerButton.hidden = !theater || !theaterClose || !catalogTrailer(entry.id);
     img.style.setProperty('--lore-overview-cover-position', entry.coverPos || 'center 18%');
     if (entry.coverImage) {
@@ -486,7 +560,7 @@
     restore(origin);
   }
 
-  function exploreArchive(season) {
+  async function exploreArchive(season) {
     if (!dialog.open || !current || !origin || !homeVisible()) return;
     const tile = triggerAt({
       id: current.id,
@@ -494,6 +568,26 @@
       kind: origin.kind
     })?.closest('.show-tile');
     if (!tile) return;
+
+    const entry = current;
+    if (pendingArchive?.entry === entry) return;
+    if (!window.LORE_SHOWS[entry.id]) {
+      const request = { entry };
+      pendingArchive = request;
+      status.textContent = 'Loading archive…';
+      try {
+        await window.LORE_ARCHIVE_SOURCE.fetchShow(entry.id);
+      } catch {
+        if (pendingArchive === request) {
+          pendingArchive = null;
+          status.textContent = 'Could not load this archive. Select Explore dossier or View episodes to retry.';
+        }
+        return;
+      }
+      if (pendingArchive !== request || !dialog.open || current !== entry || !homeVisible()) return;
+      pendingArchive = null;
+      status.textContent = '';
+    }
 
     archiveReturn = origin;
     closeOverviewTheater();
@@ -519,6 +613,8 @@
   trailerButton.addEventListener('click', openOverviewTheater);
   dialog.addEventListener('close', () => {
     if (!dialog.open) {
+      pendingArchive = null;
+      status.textContent = '';
       closeOverviewTheater();
       closePanel({ restoreFocus: false, immediate: true });
     }
@@ -551,6 +647,10 @@
 
   // The engine's listener runs first and recreates catalog tiles on Back.
   window.addEventListener('popstate', event => {
+    if (castOrigin) {
+      castOrigin = null;
+      for (const el of overlays) el.classList.add('hidden');
+    }
     if (event.state?.loreIntro === marker && homeVisible()) {
       const entry = byId.get(event.state.selectedId);
       if (entry) {
@@ -568,4 +668,4 @@
   for (const id of ['ch-hub-home-btn', 'ch-hub-back-btn']) {
     document.getElementById(id)?.addEventListener('click', () => restore(archiveReturn));
   }
-})();
+});
