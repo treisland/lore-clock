@@ -182,28 +182,6 @@ window.LORE_READY.then(() => {
       }
     }
     if (triggers[1].hidden) return;
-    const layouts = ['Carousel', 'Grid', 'List'];
-    let layout = 'Carousel';
-    try {
-      const saved = localStorage.getItem('loreclock_season_layout');
-      if (layouts.includes(saved)) layout = saved;
-    } catch {}
-    const toolbar = document.createElement('div');
-    toolbar.className = 'lore-season-toolbar';
-    toolbar.setAttribute('role', 'group');
-    toolbar.setAttribute('aria-label', 'Season layout');
-    const layoutButtons = layouts.map(label => {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'util-btn';
-      button.textContent = label;
-      button.onclick = () => {
-        setLayout(label);
-        try { localStorage.setItem('loreclock_season_layout', label); } catch {}
-      };
-      toolbar.append(button);
-      return button;
-    });
     const picker = document.createElement('div');
     picker.className = 'lore-season-picker';
     const previousSeason = document.createElement('button');
@@ -231,6 +209,7 @@ window.LORE_READY.then(() => {
       const priorSeason = Math.max(1, season.season - 1);
       const cover = allows(season.overview?.coverMinSeason ?? season.overview?.minSeason ?? priorSeason)
         ? season.overview?.coverImage : "";
+      art.loading = 'lazy';
       art.src = cover || entry.coverImage;
       button.append(art, 'Season ' + season.season);
       button.onclick = () => select(season);
@@ -251,7 +230,7 @@ window.LORE_READY.then(() => {
       }).length
     ]));
     revealSelectedSeason = (smooth = false) => {
-      if (layout !== 'Carousel' || !rail.clientWidth) return;
+      if (picker.dataset.layout !== 'carousel' || !rail.clientWidth) return;
       const selected = buttons[activeSeason].getBoundingClientRect();
       const viewport = rail.getBoundingClientRect();
       rail.scrollTo({
@@ -260,11 +239,8 @@ window.LORE_READY.then(() => {
       });
     };
 
-    function setLayout(value) {
-      layout = value;
-      picker.dataset.layout = value.toLowerCase();
-      layoutButtons.forEach((button, index) => button.setAttribute('aria-pressed', String(layouts[index] === value)));
-      previousSeason.hidden = nextSeason.hidden = value !== 'Carousel' || buttons.length < 2;
+    function updateArrows() {
+      previousSeason.hidden = nextSeason.hidden = picker.dataset.layout !== 'carousel' || buttons.length < 2;
       revealSelectedSeason();
     }
 
@@ -310,20 +286,21 @@ window.LORE_READY.then(() => {
       }
     }
     rail.onkeydown = event => {
-      const row = layout === 'Grid' ? 2 : 1;
+      const row = picker.dataset.layout === 'grid' ? getComputedStyle(rail).gridTemplateColumns.split(' ').length : 1;
       const movement = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -row, ArrowDown: row };
       if (!(event.key in movement) && !['Home', 'End'].includes(event.key)) return;
-      if (layout === 'Carousel' && ['ArrowUp', 'ArrowDown'].includes(event.key)) return;
+      if (picker.dataset.layout === 'carousel' && ['ArrowUp', 'ArrowDown'].includes(event.key)) return;
       event.preventDefault();
       event.stopPropagation();
       const nextIndex = event.key === 'Home' ? 0 : event.key === 'End' ? buttons.length - 1
         : Math.min(buttons.length - 1, Math.max(0, activeSeason + movement[event.key]));
       select(entry.seasons[nextIndex]);
-      buttons[nextIndex].focus({ preventScroll: layout === 'Carousel' });
+      buttons[nextIndex].focus({ preventScroll: picker.dataset.layout === 'carousel' });
     };
     picker.append(previousSeason, rail, nextSeason);
+    const toolbar = window.LORE_HUB.layoutBar('seasons', picker, updateArrows);
     panes[1].append(toolbar, picker, panel);
-    setLayout(layout);
+    updateArrows();
     select([...entry.seasons].reverse().find(season => watchedCounts.get(season.season)) || entry.seasons[0], false);
   }
   const heading = dialog.querySelector('h2');

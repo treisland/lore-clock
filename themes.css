@@ -441,7 +441,7 @@ html[data-theme="supernatural-roadhouse"] {
 
 /* Cover-first media cards on Lore Clock's home directory only. The browse
    picker and dossier modals keep their existing dimensions. */
-#ch-hub-home .show-tile-cover {
+#ch-hub-home [data-layout=grid] .show-tile-cover {
   height: auto;
   aspect-ratio: 4 / 5;
   max-height: 365px;
@@ -453,7 +453,7 @@ html[data-theme="supernatural-roadhouse"] {
 }
 
 /* Keep the complete sentence in the DOM; clamp only its visual rendering. */
-#ch-hub-home .show-tile-desc {
+#ch-hub-home [data-layout]:not([data-layout=list]) .show-tile-desc {
   font-size: 0.875rem;
   color: #cbd6e6;
   display: -webkit-box;
@@ -467,7 +467,7 @@ html[data-theme="supernatural-roadhouse"] {
 }
 
 @media (max-width: 600px) {
-  #ch-hub-home .show-tile-cover {
+  #ch-hub-home [data-layout=grid] .show-tile-cover {
     aspect-ratio: 5 / 4;
     max-height: 300px;
   }
@@ -825,8 +825,6 @@ html[data-theme="marvel-legacy"] {
 .lore-intro-extras article { margin-top: .8rem; }
 .lore-intro-extras h3 { margin: 0 0 .3rem; }
 .lore-intro-extras a { color: #ffe19a; }
-.lore-season-toolbar { display: flex; flex-wrap: wrap; gap: .4rem; }
-.lore-season-toolbar [aria-pressed="true"] { border: 1px solid #ffc34d; color: #ffe19a; }
 .lore-season-picker { display: flex; align-items: center; gap: .35rem; }
 .lore-season-arrow { flex: none; padding: .5rem; font-size: 1rem; }
 .lore-season-rail { flex: 1; min-width: 0; display: grid; gap: .55rem; padding: .3rem; }
@@ -837,15 +835,15 @@ html[data-theme="marvel-legacy"] {
   scrollbar-width: none;
 }
 .lore-season-picker[data-layout="carousel"] .lore-season-rail::-webkit-scrollbar { display: none; }
-.lore-season-picker[data-layout="carousel"] .lore-season-rail button { flex: 0 0 calc((100% - 1.1rem) / 3); }
-.lore-season-picker[data-layout="grid"] .lore-season-rail { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lore-season-picker[data-layout="carousel"] .lore-season-rail button { flex: 0 0 max(5rem, calc(var(--slide-width) * .55)); }
+.lore-season-picker[data-layout="grid"] .lore-season-rail { grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(var(--tile-width) * .55)), 1fr)); }
 .lore-season-picker[data-layout="list"] .lore-season-rail button {
   display: flex;
   align-items: center;
   gap: .7rem;
   text-align: left;
 }
-.lore-season-picker[data-layout="list"] .lore-season-rail img { width: 3.5rem; height: 2.7rem; margin: 0; }
+.lore-season-picker[data-layout="list"] .lore-season-rail img { width: calc(var(--row-height) * .6); height: calc(var(--row-height) * .45); margin: 0; }
 .lore-season-rail img { display: block; width: 100%; height: 5rem; object-fit: cover; border-radius: .3rem; margin-bottom: .35rem; }
 .lore-season-rail button[aria-pressed="true"], .lore-season-rail button:focus-visible { outline: 2px solid #ffc34d; outline-offset: 2px; }
 .lore-season-panel a { display: inline-block; margin: .5rem; }
