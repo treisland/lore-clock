@@ -15,6 +15,8 @@ A complete reference of capabilities across **Lore-Clock** and **Clock-Engine**.
 ---
 
 ## 2. Exploration Views
+- **Shared layouts** let you switch between Grid, List and Carousel in the catalog, search results, records, credits, seasons, episodes, installments and watch order. The catalog and browse picker share preferences. Other collections remember their own layout and a size for each view.
+- **Sizing** uses the slider or minus and plus buttons. Double-click the slider to reset the current size. Ctrl + wheel over the catalog or records grid adjusts card width. Images load lazily as cards approach the viewport.
 - **3D Focus Carousel**: Drag, click, or step with `←` / `→` arrow keys (`Auto-Play` supported).
 - **Chronological Timeline**: Orders dossiers by `chronologyOrder` and season/era.
 - **Conspiracy Board**:
