@@ -74,6 +74,8 @@ node scripts/validate-shows.mjs
 
 Set `apiBase` in `lore-config.js` to the trusted backend origin, or leave it empty for a same-origin API proxy. When the app runs on `localhost`, it defaults to `http://localhost:3001`. Configure the frontend origin on the server and register the server's OAuth callback with your provider. A same-origin proxy is recommended for production session cookies.
 
+Set `accounts` to `false` where no account server runs. The **Sign in** button is then hidden and no account requests are sent.
+
 1. Leave `archiveSource` set to `static` to test sign-in separately from the catalog. Open **Sign in**, choose a configured provider, and confirm **Account** appears after the callback. Sign out, reload, and confirm the guest catalog is still usable.
 2. Import a validated catalog into a staging database and set `archiveSource` to `api`. Verify the browser requests `/api/v1/catalog` at startup and `/api/v1/archive/<slug>?release=<release>` when opening a title. Repeat the Fringe and MCU checks above and compare the same routes in static mode.
 3. Stop the API and reload. Verify the versioned static catalog remains available. If an individual API archive fails after the catalog has loaded, the app can use its static counterpart when the archive versions match.
