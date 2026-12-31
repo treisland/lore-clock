@@ -10,5 +10,6 @@
   window.LORE_CONFIG = {
     apiBase: location.hostname === "localhost" && location.port !== "3001" ? "http://localhost:3001" : "",
     archiveSource,
+    accounts: true, // Set to false where no account server is available.
   };
 })();

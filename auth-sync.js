@@ -444,6 +444,7 @@
       anchor.parentElement.append(button);
       anchor.before(accountTools);
     }
+    if (window.LORE_CONFIG.accounts === false) return;
     button.hidden = false;
     refresh();
   });
