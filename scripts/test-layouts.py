@@ -117,7 +117,11 @@ def verify(page, url):
     switch("records", "grid")
     cards.first.press("Enter")
     expect(find("#ch-modal")).to_be_visible()
+    for _ in range(40):
+        page.keyboard.press("Tab")
+        assert page.evaluate("!!document.activeElement.closest('#ch-modal')"), "focus left the dossier"
     page.keyboard.press("Escape")
+    expect(cards.first).to_be_focused()
     for view in ("timeline", "board", "episodes"):
         find("#ch-view-" + view).click()
         expect(find("#ch-" + view)).to_be_visible()
@@ -127,6 +131,16 @@ def verify(page, url):
     visit("?show=yellowjackets")
     expect(find("#ch-stage")).to_have_attribute("data-layout", "grid")
     expect(toolbar("records").locator("input")).to_have_value("100")
+    expect(find("#ch-gate-select")).to_have_value("1")
+    spoiler = page.evaluate("LORE_SHOWS.yellowjackets.dossiers.find(d => d.minSeason > 1 && !d.variants).id")
+    visit(f"?show=yellowjackets&card={spoiler}")
+    expect(find("#ch-modal")).to_be_hidden()
+    page.evaluate("Object.keys(localStorage).filter(k => k.includes('_spoiler')).forEach(k => localStorage.removeItem(k))")
+    visit(f"?show=yellowjackets&card={spoiler}")
+    expect(find("#ch-spoiler-ask")).to_be_visible()
+    expect(find("#ch-modal")).to_be_hidden()
+    page.keyboard.press("Escape")
+    expect(find("#ch-gate-select")).to_have_value("1")
     visit("?show=avengers-doomsday&view=episodes")
     cycle("watch-order")
     visit("?show=mcu&view=episodes")

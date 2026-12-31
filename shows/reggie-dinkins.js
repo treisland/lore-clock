@@ -27,7 +27,7 @@ window.LORE_SHOWS["reggie-dinkins"] = {
   eyebrow: "DISGRACED NFL LEGEND // SPORTS MOCKUMENTARY DOSSIER",
   subtitle: "Season 2 Episode Countdown & Dinkins Comeback Documentary Briefing",
   synopsis: "Disgraced former NFL running back Reggie Dinkins attempts to rehabilitate his shattered reputation and secure a long-shot Hall of Fame bid by inviting an eccentric documentary crew into his New Jersey home. Between chaotic family dynamics, dubious business schemes, and relentless cameras, every step toward redemption goes hilariously off-script.",
-  meterLabel: "ROAD TO EPISODE 2x06",
+  meterLabel: "SEASON 2 PROGRESSION",
   coverImage: "images/reggie-dinkins/cover.jpg",
   coverPos: "center center",
   tags: ["comedy", "mockumentary", "sports", "football", "nbc", "peacock"],
@@ -40,7 +40,7 @@ window.LORE_SHOWS["reggie-dinkins"] = {
   epochIso: "2026-11-02T20:30:00",
   presets: {
     s2e6: { label: "S2E06: REGGIE FINALLY KILLS DRACULA", iso: "2026-12-14T20:30:00" },
-    s2finale: { label: "SEASON 2 FINALE // JAN 25, 2027", iso: "2027-01-25T20:30:00" },
+    s2finale: { label: "SEASON 2 FINALE // JAN 11, 2027", iso: "2027-01-11T20:30:00" },
   },
   defaultPreset: "s2e6",
   phaseLabels: {
@@ -117,7 +117,7 @@ window.LORE_SHOWS["reggie-dinkins"] = {
         { episode: 7, title: "A Spaceship Full of Gold", airdate: "2026-12-21", summary: "Monica signs a demanding new client, Reggie eyes a broadcasting gig, and Brina and Rusty battle the HOA.", dossiers: ["monica-reese-dinkins", "reggie-dinkins", "rusty-boyd"] },
         { episode: 8, title: "Season 2, Episode 8", airdate: "2027-01-04", summary: "The documentary crew follows the Dinkins household into the new year as Hall of Fame campaigning intensifies.", dossiers: ["reggie-dinkins", "hall-of-fame-campaign"] },
         { episode: 9, title: "Season 2, Episode 9", airdate: "2027-01-11", summary: "Penultimate Season 2 chapter as Tobin's documentary cut approaches a make-or-break screening.", dossiers: ["arthur-tobin", "reggie-dinkins"] },
-        { episode: 10, title: "Season 2 Finale", airdate: "2027-01-25", summary: "Season 2 concludes with Reggie's reputation and family dynamics on the line.", dossiers: ["reggie-dinkins", "monica-reese-dinkins", "hall-of-fame-campaign"] },
+        { episode: 10, title: "Season 2 Finale", airdate: "2027-01-11", summary: "Season 2 concludes with Reggie's reputation and family dynamics on the line.", dossiers: ["reggie-dinkins", "monica-reese-dinkins", "hall-of-fame-campaign"] },
       ],
     },
   ],

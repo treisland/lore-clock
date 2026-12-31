@@ -70,6 +70,7 @@ A complete reference of capabilities across **Lore-Clock** and **Clock-Engine**.
 ---
 
 ## 6. Spoiler Guard, Deep Links & PWA
-- **Spoiler Guard**: Filter/redact dossiers and Lens intel by season or continuity era (`Thru S1`–`S3` or `All Seasons`).
+- **Spoiler Guard**: Filter/redact dossiers and Lens intel by season or continuity era (`Thru S1`–`S3` or `All Seasons`). The choice is remembered for each title. A shared link to a later-story dossier asks first-time visitors how far they have watched.
+- **Countdowns**: Clocks move to the next upcoming date by themselves. Once every date has passed, the title shows its release date and moves to `ARCHIVES`.
 - **Shareable URLs**: Deep-link any show/film (`?show=<id>`) or specific dossier (`?show=<id>&card=<dossier-id>`).
 - **Offline PWA**: Service worker (`sw.js`) + `manifest.json` precache core assets for offline browsing.
