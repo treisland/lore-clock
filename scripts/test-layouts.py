@@ -105,6 +105,15 @@ def verify(page, url):
     find("#ch-btn-pinned").click()
     find("#ch-next").click()
     expect(cards.nth(1)).to_have_class("dossier-card is-active")
+    active = find("#ch-track .is-active")
+    expect(active.locator(".card-summary")).to_be_visible()
+    card, media = active.bounding_box(), active.locator(".card-media").bounding_box()
+    assert card["height"] > card["width"] > media["height"] * .6, "carousel card is not portrait"
+    assert active.evaluate("""el => {
+        const row = el.querySelector(".card-actions");
+        return row.children.length === 2 && row.offsetTop + row.offsetHeight <= el.clientHeight
+            && row.offsetTop >= el.querySelector(".card-body").offsetTop + el.querySelector(".card-body").offsetHeight - 1;
+    }"""), "carousel buttons overlap the text"
     switch("records", "grid")
     cards.first.press("Enter")
     expect(find("#ch-modal")).to_be_visible()
